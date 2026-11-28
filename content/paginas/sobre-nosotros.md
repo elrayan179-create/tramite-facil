@@ -3,8 +3,6 @@ title: Sobre nosotros
 slug: sobre-nosotros
 descripcion: Qué es Trámite Fácil y cómo trabajamos.
 ---
-# Sobre nosotros
-
 ## ¿Qué es Trámite Fácil?
 
 Trámite Fácil es un portal informativo independiente en español que explica, paso a paso y con un lenguaje sencillo, cómo realizar trámites administrativos en España.
