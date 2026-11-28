@@ -1,83 +1,170 @@
 ---
 title: Cómo registrarte en Cl@ve
 slug: registrarse-en-clave
-descripcion: Qué es Cl@ve, qué formas de registro existen y para qué sirven Cl@ve PIN, permanente y móvil.
+descripcion: "Cómo registrarse en Cl@ve: requisitos, modalidades y pasos en 2026"
 categoria: tramites-online
 fecha_publicacion: 2026-10-18
 fecha_revision: 2026-10-18
-imagen: ""
-imagen_alt: ""
-destacada: true
 palabras_clave:
   - Cl@ve
   - Clave PIN
   - Clave permanente
   - identificación electrónica
   - registro
+destacada: true
+borrador: false
 ---
+Cl@ve es el sistema de identificación electrónica de las Administraciones Públicas españolas. Permite acceder a numerosos trámites por Internet sin tener que utilizar un certificado digital para cada gestión.
 
-Cl@ve es el sistema de identificación electrónica de las administraciones públicas españolas. Antes de usarlo tienes que registrarte. Esta guía resume las vías de registro que describen las fuentes oficiales y para qué sirve cada modalidad.
+Antes de utilizarlo es necesario registrarse. Existen distintas modalidades de registro, con diferentes niveles de seguridad. En esta guía explicamos cuáles son, qué necesitas y cómo completar el proceso.
 
 ## Requisitos previos
 
-- Tener DNI o NIE.
-- Disponer de un teléfono móvil. Según la Agencia Tributaria, el registro permite un único número de móvil por usuario.
-- Disponer de un correo electrónico.
+Para registrarte en Cl@ve necesitas:
 
-*Pendiente de verificación: requisitos adicionales según la vía elegida (por ejemplo, para la videoidentificación).*
+- **DNI o NIE:** un documento de identidad válido. Los datos adicionales que se soliciten dependerán del documento y de la modalidad elegida.
+- **Teléfono móvil personal:** debe poder recibir SMS. Cada DNI o NIE solo puede tener asociado un número de móvil en el sistema.
+- **Dirección de correo electrónico:** necesaria para las comunicaciones del sistema.
+- **Identificación adicional, si corresponde:** certificado electrónico, DNI electrónico o los documentos y medios técnicos que exija la modalidad de registro.
+
+Algunas vías tienen condiciones específicas. Por ejemplo, la videoidentificación automática mediante la aplicación está disponible temporalmente para ciudadanos españoles con DNI en vigor.
 
 ## Documentación necesaria
 
+Según la modalidad elegida, pueden solicitarte:
+
 - DNI o NIE.
-- Tus datos de contacto (móvil y correo electrónico).
-- Si te registras por internet con certificado: un certificado digital o el DNI electrónico.
+- Número de teléfono móvil.
+- Dirección de correo electrónico.
+- Certificado electrónico o DNI electrónico, si eliges el registro avanzado por esta vía.
+- En el caso de ciudadanos extranjeros, documentación adicional para acreditar la identidad, como el pasaporte o documento de viaje, cuando corresponda.
 
-## Formas de registro
+Si eliges la videoidentificación por Internet, también necesitarás un dispositivo con cámara, micrófono y conexión a Internet.
 
-Las fuentes oficiales describen estas vías:
+## Formas de registrarse en Cl@ve
 
-1. **Con la app Cl@ve**: da un registro de nivel básico, que no permite acceder a todos los servicios.
-2. **Por internet con certificado digital o DNI electrónico**: da un registro de nivel avanzado.
-3. **En una oficina de registro Cl@ve**: de forma presencial. Después hay que completar el alta en la página de activación de Cl@ve.
-4. **Por videoidentificación**: el Portal de la Administración la presenta como una forma nueva de registro. *Pendiente de verificación: condiciones y pasos concretos.*
+El sistema contempla dos niveles de registro:
 
-## Pasos
+- **Registro básico:** permite acceder a numerosos servicios, pero no a todos.
+- **Registro avanzado:** permite utilizar también los servicios que requieren un nivel de seguridad superior, incluida Cl@ve Firma.
 
-1. Elige la vía de registro que se ajuste a lo que tengas (certificado digital, DNI electrónico, móvil o cita en una oficina).
-2. Completa el registro con tus datos: DNI o NIE, nombre y apellidos, teléfono móvil y correo electrónico.
-3. Si te registras en una oficina, activa después tu alta en <https://www.clave.gob.es/activar>.
-4. Una vez registrado, podrás identificarte con Cl@ve en los trámites que admitan este sistema.
+Estas son las principales modalidades:
 
-## Cl@ve PIN, permanente y móvil
+### 1. Registro mediante la aplicación Cl@ve
 
-Tras el registro hay tres modalidades de uso:
+La aplicación permite realizar el registro por videoidentificación automática.
 
-- **Cl@ve PIN**: pensada para quien accede de vez en cuando.
-- **Cl@ve permanente**: pensada para quien accede con frecuencia.
-- **Cl@ve móvil**: identificación a través de la app.
+Esta modalidad proporciona inicialmente un nivel básico y, temporalmente, está disponible para ciudadanos españoles con DNI en vigor.
 
-La Agencia Tributaria indica que no utiliza Cl@ve permanente, aunque sí es un sistema válido en otros servicios electrónicos de la Administración General del Estado.
+Necesitarás:
+
+- DNI original y en vigor.
+- Teléfono móvil con cámara y micrófono.
+- Buena conexión a Internet.
+- Número de teléfono personal y correo electrónico.
+
+La aplicación te guiará durante el proceso de identificación y grabación. Si la comprobación automática es correcta, podrás obtener el registro básico.
+
+Posteriormente, las evidencias pueden ser revisadas por un empleado público autorizado para obtener el nivel avanzado.
+
+### 2. Registro por Internet con certificado digital o DNI electrónico
+
+Esta modalidad proporciona directamente un nivel avanzado.
+
+1. Accede al portal oficial de [registro en Cl@ve](https://clave.gob.es/registro).
+2. Selecciona la opción de registro con certificado electrónico o DNI electrónico.
+3. Identifícate con tu certificado o DNIe.
+4. Introduce y confirma tu número de teléfono y correo electrónico.
+5. Acepta las condiciones y completa el registro.
+
+### 3. Registro por Internet mediante carta de invitación
+
+Si no tienes certificado electrónico ni DNIe, puedes solicitar una carta de invitación a la Agencia Tributaria.
+
+1. Accede al [registro oficial de Cl@ve](https://clave.gob.es/registro).
+2. Identifícate con tu DNI o NIE y los datos de contraste que solicite el sistema.
+3. Selecciona la opción de solicitar una carta de invitación.
+4. La Agencia Tributaria enviará la carta al domicilio fiscal que conste en sus registros.
+5. Cuando la recibas, utiliza el Código Seguro de Verificación (CSV) para completar el registro por Internet.
+
+Esta modalidad proporciona un nivel básico.
+
+### 4. Registro por Internet mediante videollamada
+
+También existe la posibilidad de registrarse mediante una videollamada con un agente.
+
+Para realizarla necesitas:
+
+- DNI o NIE y los datos de identificación que solicite el sistema.
+- Teléfono móvil.
+- Correo electrónico.
+- Ordenador con cámara, micrófono y conexión a Internet, si realizas la videollamada desde el ordenador.
+
+El procedimiento se inicia desde el portal de registro de Cl@ve. La disponibilidad y las condiciones pueden depender del documento de identidad y del servicio habilitado.
+
+Esta modalidad proporciona un nivel básico.
+
+### 5. Registro presencial en una oficina
+
+También puedes registrarte acudiendo personalmente a una oficina habilitada.
+
+1. Consulta el [buscador oficial de oficinas de registro](https://administracion.gob.es/pag_Home/atencionCiudadana/encuentraTuOficina.html).
+2. Selecciona el servicio Cl@ve para localizar las oficinas disponibles.
+3. Comprueba si necesitas solicitar cita previa.
+4. Acude personalmente con tu documento de identidad, teléfono móvil y correo electrónico.
+5. Completa la acreditación de identidad y el registro.
+
+El registro presencial proporciona un nivel avanzado. No se puede realizar mediante un representante: debe acudir la persona que quiere registrarse.
+
+## Diferencias entre Cl@ve Móvil y Cl@ve Permanente
+
+Una vez registrado, puedes utilizar las modalidades de identificación que estén disponibles para tu cuenta y para el trámite que quieras realizar.
+
+- **Cl@ve Móvil:** permite confirmar el acceso desde la aplicación Cl@ve, por ejemplo, mediante un código QR o una notificación en el teléfono.
+- **Cl@ve Permanente:** utiliza un usuario y una contraseña para identificarse en los servicios que admiten esta modalidad. Algunos trámites pueden solicitar también una verificación adicional.
+
+Cl@ve PIN es la denominación de un sistema anterior que todavía puede aparecer en documentación o páginas de ayuda. La modalidad de identificación móvil actual se denomina Cl@ve Móvil.
+
+Ten en cuenta que no todos los organismos ofrecen exactamente las mismas opciones. Por ejemplo, la Agencia Tributaria tiene sus propios procedimientos de acceso y ayuda.
 
 ## Costes y plazos
 
-Pendiente de verificación en fuentes oficiales. No indicamos importes ni plazos hasta comprobarlos.
+- **Coste:** el registro en Cl@ve es gratuito.
+- **Registro mediante videoidentificación automática:** puede completarse en unos minutos si la comprobación es satisfactoria.
+- **Registro mediante certificado o DNI electrónico:** se realiza por Internet y puede completarse durante el proceso.
+- **Carta de invitación:** el tiempo depende del envío postal.
+- **Registro presencial:** depende de la disponibilidad de citas y de la oficina elegida.
+- **Revisión manual de videoidentificación:** el tiempo puede variar según la revisión administrativa.
 
-## Fuentes oficiales
-
-- [Portal de la Administración: Necesito registrarme en Cl@ve](https://administracion.gob.es/pag_Home/Tramites/ServiciosElectronicosFrecuentes/Necesito-Registrarme-en-clave.html)
-- [Agencia Tributaria: registro por internet con certificado o DNI electrónico](https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/registrarse-clave-pin/registro-internet-certificado-dni-electronico.html)
-- [DGT: registro en Cl@ve en una oficina de registro](https://sede.dgt.gob.es/es/otros-tramites/registro-clve/)
+No existe un plazo único garantizado para todas las modalidades.
 
 ## Preguntas frecuentes
 
-### ¿Puedo registrarme sin ir a una oficina?
+### ¿Puedo registrarme sin certificado digital?
 
-Sí. Las fuentes oficiales describen el registro por internet (con certificado o DNI electrónico) y el registro con la app Cl@ve, que da un nivel básico.
+Sí. Puedes utilizar la aplicación Cl@ve mediante videoidentificación, solicitar una carta de invitación, realizar una videollamada si está disponible para tu caso o acudir presencialmente a una oficina.
 
 ### ¿Cuál es la diferencia entre registro básico y avanzado?
 
-El registro básico no permite acceder a todos los servicios. El avanzado, que se obtiene por ejemplo con certificado o DNI electrónico, sí da acceso a los servicios que exigen más seguridad.
+El registro básico permite acceder a muchos servicios, pero no a todos. El avanzado permite utilizar también los trámites que exigen un nivel superior de seguridad, incluida Cl@ve Firma.
 
-### ¿Puedo usar el mismo móvil para dos personas?
+### ¿Puedo utilizar el mismo número de móvil para dos personas?
 
-Según la Agencia Tributaria, el registro permite un solo número de teléfono móvil por usuario. Comprueba en la fuente oficial qué ocurre si el número ya está asociado a otro DNI o NIE.
+El sistema permite asociar un único DNI o NIE a cada número de teléfono móvil. Si otra persona registra el mismo número, el teléfono dejará de estar asociado al registro anterior y será necesario actualizar los datos para recuperar su uso.
+
+### ¿Tengo que volver a registrarme para utilizar Cl@ve Permanente?
+
+No. Si ya estás registrado, puedes activar Cl@ve Permanente cuando necesites utilizarla, siguiendo las instrucciones del sistema.
+
+### ¿Es gratuito registrarse en Cl@ve?
+
+Sí. El registro en el sistema es gratuito. No necesitas pagar a intermediarios para darte de alta.
+
+## Fuentes oficiales
+
+- [Portal oficial de Cl@ve: cómo registrarse](https://clave.gob.es/registro/como-puedo-registrarme.html)
+- [Punto de Acceso General: registrarte en Cl@ve](https://administracion.gob.es/tramites-electronicos/servicioselectronicosfrecuentes/necesito-registrarme-en-clave)
+- [Agencia Tributaria: cómo registrarse en Cl@ve](https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/registrarse-clave-pin.html)
+- [Cl@ve: preguntas frecuentes](https://clave.gob.es/registro/preguntas-frecuentes.html)
+- [DGT: registro en Cl@ve](https://sede.dgt.gob.es/es/otros-tramites/registro-clve/)
+
