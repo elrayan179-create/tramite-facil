@@ -10,8 +10,6 @@ fecha_revision: 2026-11-11
 destacada: false
 borrador: false
 ---
-# Bono Alquiler Joven y ayudas al alquiler para jóvenes: requisitos y cómo solicitarlas en 2026
-
 Las ayudas al alquiler para jóvenes facilitan el acceso a una vivienda habitual y permanente mediante subvenciones destinadas a reducir el coste mensual del alquiler.
 
 En España existen dos referencias normativas que conviene distinguir:
