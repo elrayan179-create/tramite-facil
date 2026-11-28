@@ -3,8 +3,6 @@ title: Contacto
 slug: contacto
 descripcion: Cómo ponerte en contacto con Trámite Fácil.
 ---
-# Contacto
-
 Para consultas, sugerencias o avisos relacionados con los contenidos de Trámite Fácil, puedes ponerte en contacto con nosotros a través del siguiente correo electrónico:
 
 **Correo electrónico:** [conta.tramitefacil@outlook.com](mailto:conta.tramitefacil@outlook.com)
