@@ -9,71 +9,145 @@ fecha_revision: 2026-11-11
 destacada: false
 borrador: false
 ---
-Pedir cita previa en las oficinas del SEPE se ha vuelto difícil en muchas localidades. La OCU ha denunciado el colapso del sistema de citas, y hay denuncias públicas, como la de la actriz Cristina Castaño, tras una semana intentando pedir una cita sin éxito. Esta guía explica qué hacer en esos casos sin perder tus derechos. 
+Conseguir una cita presencial en el Servicio Público de Empleo Estatal (SEPE) puede resultar complicado cuando no hay disponibilidad en las oficinas. Sin embargo, no conseguir una cita no significa que debas dejar de informarte sobre las alternativas disponibles ni que debas esperar sin comprobar los plazos de tu trámite.
 
- **[Pedir cita, o usar la vía sin cita, en la sede electrónica del SEPE](https://sede.sepe.gob.es)**
+El SEPE permite realizar determinadas gestiones por internet, mediante formularios de pre-solicitud y a través de otros canales administrativos. Las opciones dependen del procedimiento que necesites realizar.
 
-### Requisitos previos
+Esta guía explica cómo consultar las alternativas y qué precauciones debes tomar para evitar problemas con los plazos.
 
-- Saber qué trámite necesitas hacer (solicitar o reconocer la prestación, presentar documentación, renovar la demanda de empleo, etc.), porque algunos de estos trámites tienen alternativa por internet sin necesidad de cita presencial.
-- Si tu trámite tiene un plazo (por ejemplo, los 15 días hábiles para solicitar el paro), conocerlo de antemano para no dejarlo pasar mientras buscas cita.
-- *Pendiente de verificación: listado oficial completo de qué trámites exigen cita presencial obligatoria y cuáles no.*
+**Acceso oficial:** [Sede electrónica del SEPE](https://sede.sepe.gob.es).
 
-### Documentación necesaria
+## Requisitos previos
 
-- DNI, NIE o pasaporte.
-- El formulario de tu trámite, descargado desde la sede electrónica del SEPE, si vas a usar la vía del registro público o la pre-solicitud.
-- La documentación propia de tu gestión (certificado de empresa, carta de despido, etc.), igual que si fueras con cita.
+Antes de empezar, identifica qué gestión necesitas realizar:
 
-### Formas de resolverlo sin cita presencial
+- Solicitar una prestación contributiva por desempleo.
+- Solicitar un subsidio por desempleo.
+- Reanudar una prestación suspendida.
+- Comunicar cambios o aportar documentación.
+- Consultar el estado de un expediente.
+- Obtener certificados relacionados con las prestaciones.
 
-Si no consigues cita por internet ni por teléfono, estas son las alternativas que describen el SEPE y las guías consultadas:
+Es importante distinguir entre los trámites del SEPE y la inscripción o renovación de la demanda de empleo, que corresponde normalmente al servicio público de empleo de cada comunidad autónoma.
 
-1. **Formulario de pre-solicitud**, disponible en la sede electrónica del SEPE: dejas constancia de tu solicitud sin necesidad de cita.
-2. **Presentación en un registro público**, estatal, autonómico o municipal (por ejemplo, en tu ayuntamiento), con el formulario de tu trámite ya descargado y rellenado.
-3. **Trámite completo por internet**, en la sede electrónica del SEPE, para las gestiones que lo permiten sin cita previa.
-4. **Cita en una oficina distinta** a la que te corresponde, si el sistema te la ofrece. *Pendiente de verificación: si se puede tramitar así cualquier gestión.*
+Si vas a solicitar la prestación contributiva, recuerda que el plazo general es de 15 días hábiles desde el último día trabajado o desde que finalice el periodo equivalente a las vacaciones pagadas y no disfrutadas, cuando corresponda.
 
-No existe una vía oficial de pago para conseguir cita. Han surgido webs que venden citas por hasta 99 € usando bots para acaparar los huecos del sistema; no es un servicio legal ni ofrece garantías.
+## Documentación necesaria
 
-### Pasos a seguir
+La documentación depende de la gestión. Según el trámite, pueden solicitarte:
 
-1. Comprueba primero si tu gestión se puede hacer entera por internet en la sede electrónica del SEPE, sin cita.
-2. Si necesitas cita presencial, inténtalo por internet y por teléfono en distintos momentos del día, porque el sistema libera citas de forma escalonada, no solo una vez al día.
-3. Si tu trámite tiene plazo y se acerca su vencimiento, no esperes más: descarga el formulario de tu gestión desde la sede del SEPE.
-4. Rellena el formulario con tus datos y la documentación necesaria.
-5. Preséntalo por el formulario de pre-solicitud online, o en cualquier registro público (tu ayuntamiento, por ejemplo), antes de que venza el plazo.
-6. Guarda el justificante de la pre-solicitud o del registro, porque acredita la fecha en la que actuaste dentro de plazo.
-7. Espera a que el SEPE te cite o te resuelva la gestión, aunque puede tardar más que si hubieras ido con cita presencial.
+- DNI o NIE.
+- Datos personales y de contacto.
+- Número de cuenta bancaria del que seas titular.
+- Certificado de empresa, cuando proceda.
+- Documentación que acredite la situación legal de desempleo.
+- Documentación familiar o de ingresos, cuando sea necesaria.
+- Formularios específicos de la prestación o subsidio.
 
-### Costes y plazos
+Consulta los documentos exigidos para tu procedimiento antes de presentar la solicitud.
 
-- **Coste:** ninguno. El trámite y todas sus alternativas son gratuitos.
-- **Plazo para actuar:** depende de tu gestión. Para solicitar el paro, por ejemplo, son 15 días hábiles desde que acaba tu relación laboral. *Pendiente de verificación en la web oficial del SEPE.*
-- **Plazo de resolución tras la pre-solicitud o el registro público:** suele ser más largo que si tramitas con cita o por internet. *Pendiente de verificación en fuente oficial.*
+## Alternativas si no consigues cita presencial
 
-### Fuentes oficiales
+### 1. Realizar el trámite por internet
 
-- [SEPE: sede electrónica](https://sede.sepe.gob.es)
+Si dispones de certificado digital, DNI electrónico o sistema Cl@ve con firma, puedes realizar numerosas gestiones directamente desde la sede electrónica del SEPE.
 
-### Preguntas frecuentes
+Consulta el apartado de personas y selecciona el procedimiento correspondiente.
 
-#### ¿Puedo perder mi prestación si no consigo cita a tiempo?
+### 2. Utilizar el formulario de pre-solicitud
 
-Si presentas la pre-solicitud o el formulario en un registro público dentro de plazo, no deberías perder el derecho por no haber conseguido cita presencial. *Pendiente de verificación en fuente oficial: cómo se acredita esto ante el SEPE.*
+El SEPE dispone de un formulario de pre-solicitud y trámites para determinadas gestiones.
 
-#### ¿Es seguro pagar a alguien que me consiga una cita?
+Esta opción permite iniciar determinadas solicitudes o comunicar información sin disponer de certificado digital.
 
-No. No es un servicio oficial, y según la prensa estas citas se consiguen con bots y automatización para acaparar los huecos que libera el sistema. Pagar por ello no te da ninguna garantía. [genbeta](https://www.genbeta.com/laboral/para-no-perder-su-prestacion-cada-vez-desempleados-recurren-a-venta-ilegal-citas-sepe-les-sale-99-euros)
+Sin embargo, no sustituye a todos los procedimientos ni está disponible para cualquier trámite. Comprueba que tu gestión se encuentra entre las opciones del formulario.
 
-#### ¿Por qué cuesta tanto conseguir cita?
+Guarda el justificante y cualquier comunicación posterior del SEPE.
 
-Los sindicatos y la prensa señalan la falta de personal en las oficinas del SEPE como la causa principal.
+### 3. Presentar una solicitud en un registro público
 
-#### ¿Puedo ir a la oficina sin cita si es urgente?
+La normativa administrativa permite presentar solicitudes dirigidas a organismos públicos a través de los registros admitidos legalmente.
 
-No, como norma general no atienden sin cita previa. Usa mejor el formulario de pre-solicitud o el registro público si tu caso es urgente.
+Entre las posibilidades se encuentran:
 
-### Aviso
+- Los registros electrónicos de las administraciones públicas, cuando el procedimiento lo permita.
+- Las oficinas de asistencia en materia de registros.
+- Las oficinas de Correos, mediante el procedimiento de correo administrativo.
 
-Trámite Fácil es un portal informativo y no sustituye al SEPE. La disponibilidad de citas cambia con frecuencia, así que comprueba siempre las vías disponibles en la [sede electrónica del SEPE](https://sede.sepe.gob.es) antes de actuar.
+En estos casos, identifica correctamente el organismo destinatario y conserva el justificante de presentación.
+
+No utilices esta alternativa sin comprobar antes qué formulario y documentación necesita tu procedimiento.
+
+### 4. Consultar otras oficinas de la provincia
+
+El sistema de cita previa del SEPE permite consultar la disponibilidad de distintas oficinas de la provincia, no solamente la que corresponde inicialmente al domicilio.
+
+Si tu oficina habitual no tiene citas disponibles, comprueba si existe disponibilidad en otra oficina de tu provincia.
+
+La atención presencial en las oficinas de prestaciones requiere cita previa.
+
+## Pasos para actuar si no consigues cita
+
+1. Identifica el trámite que necesitas realizar.
+2. Comprueba si puedes completarlo directamente por internet.
+3. Si no dispones de identificación electrónica, consulta si existe un formulario de pre-solicitud válido para tu gestión.
+4. Si necesitas atención presencial, consulta la disponibilidad de las oficinas de tu provincia.
+5. Si existe un plazo próximo a vencer, comprueba las vías oficiales de presentación admitidas para tu solicitud.
+6. Presenta la documentación por el procedimiento adecuado.
+7. Guarda el justificante de presentación y la fecha de registro.
+8. Consulta las notificaciones y el estado de tu expediente.
+
+**Importante:** no des por hecho que pedir una cita, rellenar un formulario o enviar una consulta equivale siempre a presentar formalmente una solicitud de prestación. Comprueba qué efecto tiene cada procedimiento sobre tu expediente y los plazos aplicables.
+
+## Costes y plazos
+
+- **Coste:** los trámites oficiales del SEPE son gratuitos.
+- **Solicitud de prestación contributiva:** el plazo general es de 15 días hábiles, con las particularidades previstas en la normativa.
+- **Pre-solicitud:** los tiempos de tramitación pueden variar según el procedimiento y la documentación necesaria.
+- **Resolución:** cuando se trata de una solicitud completa de prestación, el SEPE dispone generalmente de 15 días para resolver y de 10 días para notificar la resolución, conforme a la información oficial del organismo.
+
+No confundas el plazo de resolución con el tiempo que puede tardar en completarse un expediente cuando falta documentación o es necesario realizar comprobaciones.
+
+## Preguntas frecuentes
+
+### ¿Puedo solicitar el paro sin conseguir cita presencial?
+
+Sí. Puedes presentar la solicitud mediante la sede electrónica del SEPE si dispones de un sistema de identificación admitido. También existen otras vías de presentación previstas oficialmente, como los registros públicos.
+
+### ¿La pre-solicitud sirve para cualquier trámite?
+
+No. El formulario está disponible para determinadas gestiones. Debes comprobar que tu procedimiento aparece entre las opciones habilitadas por el SEPE.
+
+### ¿Puedo presentar documentación en un registro público?
+
+Sí, siempre que utilices un registro legalmente admitido y dirijas correctamente la documentación al organismo competente. Conserva el justificante de presentación.
+
+### ¿Puedo pedir cita en otra oficina del SEPE?
+
+Puedes consultar la disponibilidad de las distintas oficinas de tu provincia mediante el sistema de cita previa.
+
+### ¿Renovar la demanda de empleo es un trámite del SEPE?
+
+Normalmente no. La inscripción y renovación de la demanda corresponden al servicio público de empleo de la comunidad autónoma. En Ceuta y Melilla estas funciones corresponden al SEPE.
+
+### ¿Tengo que pagar para conseguir una cita?
+
+No. La cita previa y los trámites oficiales del SEPE son gratuitos. Desconfía de páginas o intermediarios que cobren por conseguir una cita y utiliza exclusivamente los canales oficiales.
+
+### ¿Qué ocurre si se acerca el plazo para solicitar el paro y no consigo cita?
+
+No esperes únicamente a conseguir una cita presencial. Comprueba las vías oficiales de presentación disponibles y presenta la solicitud dentro del plazo cuando sea posible. Recuerda que una petición de cita o una consulta no equivale necesariamente a una solicitud formal.
+
+## Fuentes oficiales
+
+- [SEPE: Sede electrónica](https://sede.sepe.gob.es).
+- [SEPE: Cita previa](https://www.sepe.es/HomeSepe/mas-informacion-contacto/contacta-redireccion.html).
+- [SEPE: Preguntas frecuentes sobre prestaciones por desempleo](https://www.sepe.es/HomeSepe/preguntas-frecuentes/preguntas-frecuentes-prestaciones-desempleo.html).
+- [SEPE: Prestación contributiva por desempleo](https://www.sepe.es/HomeSepe/prestaciones-desempleo/prestacion-contributiva/prestacion-contributiva-mas-de-un-anyo.html).
+- [BOE: Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565).
+
+## Aviso
+
+Trámite Fácil es un portal informativo independiente y no pertenece al SEPE ni a ninguna administración pública. No gestionamos prestaciones ni presentamos solicitudes en nombre de los usuarios.
+
+Los procedimientos, formularios y requisitos pueden cambiar. Antes de realizar cualquier gestión, consulta siempre la información oficial del SEPE o del servicio público de empleo autonómico correspondiente.
