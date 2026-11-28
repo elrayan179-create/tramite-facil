@@ -9,79 +9,162 @@ fecha_revision: 2026-11-07
 destacada: false
 borrador: false
 ---
-La nacionalidad española por residencia es la vía más habitual para que un extranjero se convierta en ciudadano español tras vivir un tiempo en el país. La concede el Ministerio de Justicia.
+La nacionalidad española por residencia permite que una persona extranjera adquiera la nacionalidad española después de haber residido legalmente en España durante un período determinado y cumplir otros requisitos.
 
- **[Solicitar en la sede electrónica del Ministerio de Justicia](https://sede.mjusticia.gob.es)**
+La concesión corresponde al Ministerio de Justicia. La solicitud puede presentarse a través de la [Sede Electrónica del Ministerio de Justicia](https://sede.mjusticia.gob.es/).
 
-### Requisitos previos
+## Requisitos para solicitar la nacionalidad española
 
-- **Residencia legal y continuada en España.** El plazo general es de 10 años. Se reduce a:
-  - **5 años**, para quien tenga reconocido el estatuto de refugiado.
-  - **2 años**, para nacionales de países iberoamericanos, Andorra, Filipinas, Guinea Ecuatorial, Portugal y personas de origen sefardí.
-  - **1 año**, para quien haya nacido en territorio español, esté casado con una persona española, u otros supuestos asimilados. *Pendiente de verificación: lista completa de estos supuestos.*
-- **Buena conducta cívica** y **suficiente integración** en la sociedad española.
-- **Superar dos exámenes del Instituto Cervantes:**
-  - **DELE A2**, de español. Exento para quien proceda de un país de habla hispana de origen.
-  - **CCSE**, de conocimientos constitucionales y socioculturales de España. Obligatorio para todos, salvo excepciones concretas. *Pendiente de verificación: quién está exento del CCSE.*
+El requisito general es haber residido en España de forma **legal, continuada e inmediatamente anterior a la solicitud** durante diez años.
 
-### Documentación necesaria
+Este plazo se reduce en determinados casos:
 
-- Modelo de solicitud (en la sede electrónica es el formulario online).
-- Certificado de nacimiento del país de origen, legalizado y traducido si corresponde.
-- Pasaporte completo.
-- Certificados de los exámenes DELE y CCSE, cuando correspondan.
-- Certificado de antecedentes penales español (o estatal), obtenible en la [sede del Ministerio de Justicia](https://www.mjusticia.gob.es/es/ciudadania/tramites/certificado-antecedentes).
-- Certificado de residencia del Registro Central de Extranjeros.
-- Certificado de empadronamiento actualizado.
-- Justificante del pago de la tasa.
-- *Pendiente de verificación: documentación exacta según el caso de cada solicitante.*
+- **10 años:** plazo general.
+- **5 años:** para las personas que hayan obtenido la condición de refugiado.
+- **2 años:** para nacionales de países iberoamericanos, Andorra, Filipinas, Guinea Ecuatorial y Portugal, así como para personas de origen sefardí.
+- **1 año:** para los siguientes supuestos:
+  - Personas nacidas en territorio español.
+  - Personas que no ejercieron debidamente su derecho a adquirir la nacionalidad española por opción.
+  - Personas que hayan estado sujetas legalmente a tutela, guarda o acogimiento de un ciudadano o institución españoles durante dos años consecutivos.
+  - Personas que lleven un año casadas con un ciudadano español en el momento de la solicitud, siempre que no exista separación legal o de hecho.
+  - Viudos o viudas de españoles, si en el momento del fallecimiento no existía separación legal o de hecho.
+  - Personas nacidas fuera de España de padre, madre, abuelo o abuela que hubieran sido originariamente españoles, siempre que se cumplan las condiciones legales.
 
-### Formas de solicitud
+Además, hay que acreditar buena conducta cívica y suficiente grado de integración en la sociedad española.
 
-1. **Por internet**, en la sede electrónica del Ministerio de Justicia, con certificado digital o Cl@ve.
-2. **De forma presencial**, en el Registro Civil o en cualquiera de las formas previstas en la normativa. *Pendiente de verificación: pasos concretos de esta vía.*
+## Exámenes de nacionalidad: DELE y CCSE
 
-### Pasos
+En determinados casos es necesario superar las pruebas del Instituto Cervantes:
 
-1. Comprueba que cumples el plazo de residencia legal que te corresponde.
-2. Inscríbete y aprueba el CCSE y, si no estás exento, el DELE A2, en el Instituto Cervantes.
-3. Reúne toda la documentación, legalizada y traducida si procede.
-4. Paga la tasa (modelo 790-026) en la Agencia Tributaria.
-5. Entra en la sede electrónica del Ministerio de Justicia y presenta la solicitud con tu certificado digital o Cl@ve.
-6. Consulta el estado del expediente en la misma sede electrónica.
-7. Espera la resolución. Si te la conceden, deberás jurar o prometer fidelidad al Rey y obediencia a la Constitución.
+- **DELE A2 o superior:** acredita el conocimiento del idioma español.
+- **CCSE:** evalúa los conocimientos constitucionales y socioculturales de España.
 
-### Costes y plazos
+No todas las personas tienen que realizar ambos exámenes.
 
-- **Tasa de la solicitud (modelo 790-026):** 104,05 €. *Pendiente de verificación en la fuente oficial antes de publicar esta cifra.*
-- **Examen CCSE:** una fuente no oficial indica unos 85 €. *Pendiente de verificación.*
-- **Examen DELE A2:** una fuente no oficial indica unos 124 €. *Pendiente de verificación.*
-- **Plazo de resolución:** una fuente no oficial habla de entre 12 y 18 meses. *Pendiente de verificación en fuente oficial; no lo damos como dato firme.*
+### ¿Quién está exento del DELE?
 
-### Fuentes oficiales
+Están exentos, entre otros supuestos:
 
-- [Ministerio de Justicia: sede electrónica](https://sede.mjusticia.gob.es)
-- [Ministerio de Justicia: certificado de antecedentes penales](https://www.mjusticia.gob.es/es/ciudadania/tramites/certificado-antecedentes)
-- [BOE: Real Decreto 1004/2015, procedimiento de nacionalidad por residencia](https://www.boe.es)
+- Los nacionales de países o territorios donde el español sea idioma oficial.
+- Los menores de 18 años.
+- Las personas con la capacidad modificada judicialmente.
+- Quienes ya tengan un diploma DELE A2 o superior.
+- Quienes dispongan de determinados certificados oficiales de español de las Escuelas Oficiales de Idiomas.
 
-### Preguntas frecuentes
+### ¿Quién está exento del CCSE?
 
-#### ¿Los latinoamericanos tienen que hacer el examen DELE?
+Están exentos de realizar las pruebas los menores de 18 años y las personas con la capacidad modificada judicialmente.
 
-No. Quien proceda de un país hispanohablante de origen está exento del DELE A2, pero sí debe aprobar el CCSE.
+También pueden existir dispensas, que deben acreditarse y ser aprobadas por el Ministerio de Justicia. Entre los supuestos contemplados se encuentran determinadas titulaciones oficiales cursadas en España y en español, incluida la Educación Secundaria Obligatoria española, y ciertas dificultades de aprendizaje.
 
-#### ¿Puedo tener doble nacionalidad con España?
+Las personas que no sepan leer ni escribir pueden solicitar una dispensa parcial. No debe darse por concedida automáticamente: el Ministerio debe valorar la solicitud.
 
-España tiene convenios de doble nacionalidad con varios países, sobre todo iberoamericanos. *Pendiente de verificación: lista completa y condiciones.*
+La información y las inscripciones de los exámenes están disponibles en la [web oficial del Instituto Cervantes](https://examenes.cervantes.es/).
 
-#### ¿Qué pasa si me piden de nuevo el DELE o el CCSE?
+## Documentación necesaria
 
-Puede ocurrir si el Ministerio no da por válidos los certificados aportados. En ese caso, conviene enviar la documentación de nuevo por la sede electrónica y abrir una incidencia en el portal de atención ciudadana.
+La documentación depende de la edad, nacionalidad y circunstancias de cada solicitante. Para una solicitud ordinaria de una persona adulta, el Ministerio de Justicia indica, con carácter general, los siguientes documentos:
 
-#### ¿Puedo pedir que no me exijan el examen de idioma?
+1. Formulario normalizado de solicitud.
+2. Tarjeta de identidad de extranjero (TIE), tarjeta de familiar de ciudadano de la Unión Europea o certificado de registro correspondiente.
+3. Pasaporte completo y en vigor del país de origen. También puede ser necesario aportar el pasaporte anterior según el período de residencia exigido.
+4. Certificado de nacimiento del solicitante, traducido y legalizado cuando corresponda.
+5. Certificado de antecedentes penales del país de origen, traducido y legalizado cuando corresponda, o el certificado consular admitido por la normativa.
+6. Justificantes de los exámenes DELE y CCSE, cuando sean exigibles, o autorización para que el Ministerio consulte sus resultados.
+7. Justificante del pago de la tasa administrativa.
 
-Existen dispensas para determinados casos, que se solicitan de forma justificada ante el Ministerio de Justicia. *Pendiente de verificación: quién puede pedirla y qué documentación se exige.*
+El Ministerio puede consultar determinados datos, como los antecedentes penales españoles y el empadronamiento, si el solicitante autoriza expresamente su consulta. Si no autoriza la consulta del empadronamiento, deberá aportar el certificado correspondiente.
 
-### Aviso
+También pueden solicitarse documentos adicionales para acreditar circunstancias particulares. Los documentos extranjeros deben cumplir las condiciones de legalización y traducción que correspondan.
 
-Trámite Fácil es un portal informativo y no sustituye al Ministerio de Justicia. Plazos, tasas y requisitos pueden cambiar, así que comprueba siempre los datos en la [sede electrónica](https://sede.mjusticia.gob.es) antes de iniciar el trámite.
+**Importante:** no existe una lista idéntica para todos los casos. Los menores de edad, por ejemplo, tienen requisitos documentales específicos y deben presentar documentación sobre su representación legal y, cuando corresponda, su escolarización o integración.
+
+## Cómo presentar la solicitud
+
+La vía telemática se realiza desde la Sede Electrónica del Ministerio de Justicia.
+
+Para presentar la solicitud por internet, normalmente se necesita un sistema de identificación y firma electrónica admitido, como certificado digital o Cl@ve, además de tener preparado el programa AutoFirma cuando el trámite lo requiera.
+
+El Ministerio también contempla la presentación por las vías presenciales o registrales que correspondan. Antes de utilizar una de ellas, conviene consultar las instrucciones oficiales para comprobar dónde y cómo debe presentarse la documentación.
+
+## Pasos para solicitar la nacionalidad
+
+1. **Comprueba el período de residencia.** Identifica si te corresponde el plazo general de diez años o alguno de los plazos reducidos.
+2. **Revisa los requisitos de integración y conducta cívica.** Comprueba si necesitas realizar las pruebas del Instituto Cervantes o si estás exento.
+3. **Prepara la documentación.** Reúne los documentos personales y los certificados extranjeros debidamente traducidos y legalizados cuando sea necesario.
+4. **Paga la tasa administrativa.** Utiliza el modelo 790, código 026.
+5. **Presenta la solicitud.** Accede a la Sede Electrónica del Ministerio de Justicia, completa el formulario y adjunta los documentos.
+6. **Guarda el justificante.** Conserva el número de registro y la documentación presentada.
+7. **Consulta el expediente.** Puedes comprobar su estado mediante el servicio de consulta de expedientes de nacionalidad del Ministerio.
+8. **Espera la resolución.** Si se concede la nacionalidad, todavía hay que completar los trámites posteriores para que la concesión sea efectiva.
+
+## Costes y plazos
+
+### Tasa administrativa
+
+La tasa oficial de solicitud de nacionalidad española por residencia es de **104,05 €**.
+
+Se paga mediante el modelo 790, código 026. Esta cantidad no incluye el coste de los exámenes del Instituto Cervantes.
+
+### Precio de los exámenes
+
+- **CCSE:** 85 €. El importe incluye los derechos de examen, la emisión de la calificación y los materiales de preparación.
+- **DELE A2:** el precio depende del país y del centro de examen. Hay que consultar el importe vigente en el Instituto Cervantes.
+
+### Plazo de resolución
+
+El plazo legal para resolver y notificar es de **un año**, contado desde la entrada de la solicitud en el órgano competente para tramitarla.
+
+Si transcurre ese plazo sin una resolución expresa, la solicitud se entiende desestimada por silencio administrativo. Esto no significa que el expediente desaparezca ni impide que pueda dictarse una resolución expresa posteriormente.
+
+El tiempo real puede variar. Los requerimientos de documentación y otras circunstancias del procedimiento pueden afectar a su tramitación.
+
+## Qué ocurre si conceden la nacionalidad
+
+Una vez concedida, la persona debe cumplir los requisitos legales para que la concesión sea efectiva.
+
+Con carácter general, deberá realizar ante el Registro Civil correspondiente, dentro del plazo de 180 días desde la notificación, los trámites previstos en la ley:
+
+- Jurar o prometer fidelidad al Rey y obediencia a la Constitución y a las leyes, cuando corresponda.
+- Declarar la renuncia a la nacionalidad anterior cuando sea exigible.
+- Inscribir la adquisición de la nacionalidad en el Registro Civil español.
+
+La obligación de renunciar a la nacionalidad anterior no se aplica en los mismos términos a todos los países. La legislación española contempla excepciones para nacionales de países iberoamericanos, Andorra, Filipinas, Guinea Ecuatorial y Portugal, así como para personas de origen sefardí y otros supuestos previstos legalmente.
+
+## Preguntas frecuentes
+
+### ¿Los ciudadanos latinoamericanos tienen que hacer el DELE A2?
+
+No, los nacionales de países o territorios donde el español es idioma oficial están exentos del DELE. Sin embargo, deben comprobar si tienen que realizar el CCSE o si les corresponde alguna otra exención o dispensa.
+
+### ¿Puedo conservar mi nacionalidad anterior?
+
+Depende de la nacionalidad de origen y de las excepciones previstas en la legislación española. España permite conservar determinadas nacionalidades sin exigir la renuncia formal, especialmente en los supuestos contemplados para países iberoamericanos y otros países expresamente incluidos en la normativa.
+
+También hay que comprobar las normas del país de origen, porque sus propias leyes pueden establecer condiciones diferentes.
+
+### ¿Qué ocurre si el Ministerio me pide más documentación?
+
+Si la solicitud está incompleta o necesita aclaraciones, el Ministerio puede requerir que se subsane. El plazo general concedido para aportar lo solicitado es de tres meses desde la notificación del requerimiento.
+
+Es importante responder dentro del plazo y conservar el justificante de presentación.
+
+### ¿Puedo solicitar una dispensa de los exámenes?
+
+Sí, existen supuestos en los que se puede solicitar una dispensa total o parcial. Por ejemplo, pueden solicitarla determinadas personas con dificultades de aprendizaje o que no saben leer ni escribir. El Ministerio de Justicia estudia cada caso y decide si concede la dispensa.
+
+### ¿Tengo que presentar el certificado de empadronamiento?
+
+No siempre. El Ministerio puede consultar los datos del empadronamiento si autorizas expresamente esa consulta. Si no das esa autorización, tendrás que aportar el certificado correspondiente.
+
+## Fuentes oficiales
+
+- [Ministerio de Justicia: solicitud de nacionalidad española por residencia](https://www.mjusticia.gob.es/ciudadania/tramites/solicitud-nacionalidad-espanola-residencia)
+- [Sede Electrónica del Ministerio de Justicia: nacionalidad por residencia](https://sede.mjusticia.gob.es/tramites/nacionalidad-espanola)
+- [BOE: Real Decreto 1004/2015, procedimiento de nacionalidad por residencia](https://www.boe.es/buscar/act.php?id=BOE-A-2015-12047)
+- [BOE: Orden JUS/1625/2016, sobre la tramitación del procedimiento](https://www.boe.es/buscar/act.php?id=BOE-A-2016-9314)
+- [Instituto Cervantes: exámenes DELE y CCSE](https://examenes.cervantes.es/)
+
+## Aviso
+
+Trámite Fácil es un portal informativo independiente y no pertenece al Ministerio de Justicia ni a ningún organismo público. La información de esta guía es orientativa y no sustituye las instrucciones oficiales ni el asesoramiento profesional. Los requisitos, tasas y procedimientos pueden cambiar, por lo que conviene consultar siempre las fuentes oficiales antes de presentar una solicitud.
