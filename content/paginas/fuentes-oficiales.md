@@ -3,8 +3,6 @@ title: Fuentes oficiales
 slug: fuentes-oficiales
 descripcion: Organismos y portales oficiales que enlazamos en nuestras guías.
 ---
-# Fuentes oficiales
-
 En Trámite Fácil procuramos elaborar nuestras guías a partir de información publicada por organismos públicos y administraciones oficiales.
 
 Nuestro objetivo es ofrecer explicaciones claras y facilitar el acceso a la información administrativa. Para ello, consultamos fuentes oficiales y enlazamos a los organismos competentes siempre que resulta posible.
