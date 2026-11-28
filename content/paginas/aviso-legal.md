@@ -3,8 +3,6 @@ title: Aviso legal
 slug: aviso-legal
 descripcion: Aviso legal y condiciones de uso de Trámite Fácil.
 ---
-# Aviso legal
-
 ## 1. Identificación del sitio web
 
 **Trámite Fácil** es un portal digital independiente dedicado a ofrecer información y guías orientativas sobre trámites administrativos en España.
