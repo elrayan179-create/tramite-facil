@@ -3,8 +3,6 @@ title: Política de privacidad
 slug: privacidad
 descripcion: Información sobre el tratamiento de datos personales en Trámite Fácil.
 ---
-# Política de privacidad
-
 ## 1. Introducción
 
 En Trámite Fácil nos comprometemos a respetar la privacidad de los usuarios y a tratar los datos personales de acuerdo con la normativa vigente en materia de protección de datos.
