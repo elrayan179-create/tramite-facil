@@ -24,64 +24,78 @@ También permite firmar electrónicamente documentos y realizar trámites con la
 
 Para solicitar el certificado digital de persona física de la FNMT debes cumplir estas condiciones:
 
-- **Ser mayor de edad o menor legalmente emancipado.** La FNMT no expide certificados de persona física a menores de edad que no estén emancipados.
-- **Disponer de DNI o NIE**, según tu nacionalidad y situación.
+- **Ser mayor de edad o menor legalmente emancipado.** Los menores no emancipados no pueden obtener este certificado.
+- **Disponer de DNI, NIF o NIE**, según tu nacionalidad y situación.
 - **Tener una dirección de correo electrónico** para recibir el código de solicitud y las comunicaciones.
 - **Contar con los medios técnicos necesarios** para la modalidad elegida.
 
-La FNMT establece requisitos específicos para acreditar la identidad de ciudadanos españoles, ciudadanos de la Unión Europea y ciudadanos extranjeros.
+Los menores emancipados deben acreditar legalmente su emancipación. Para los ciudadanos extranjeros, la FNMT puede exigir documentación que permita comprobar la mayoría de edad conforme a su legislación de origen.
 
 ## Documentación necesaria
 
-La documentación depende de la modalidad de obtención.
+La documentación depende de la modalidad elegida.
 
 **Para la acreditación presencial:**
 
 - Código de solicitud recibido por correo electrónico.
-- Documento de identidad válido y vigente.
+- Documento de identidad válido y vigente, en original o copia compulsada oficialmente.
 - Documentación adicional según la nacionalidad y el documento presentado.
 
 Por ejemplo:
 
-- **Ciudadanos españoles:** DNI, pasaporte o permiso de conducir, junto con el código de solicitud.
-- **Ciudadanos de la Unión Europea:** documento en el que conste el NIE y pasaporte o documento de identidad del país de origen, según las opciones admitidas por la FNMT.
-- **Ciudadanos extranjeros:** documentación que acredite el NIE y pasaporte, según los requisitos de la FNMT.
+- **Ciudadanos españoles:** DNI, pasaporte o permiso de conducir.
+- **Ciudadanos de la Unión Europea:** documento donde conste el NIE o certificado de registro de ciudadano de la Unión, junto con pasaporte o documento de identidad del país de origen.
+- **Ciudadanos extranjeros:** tarjeta de identificación de extranjero donde conste el NIE y pasaporte, o documento oficial de concesión del NIE junto con el pasaporte.
+
+Los menores emancipados también deben aportar la documentación que acredite su emancipación.
 
 **Para otras modalidades:**
 
-Si utilizas el DNI electrónico, necesitarás que esté vigente y disponer de los medios necesarios para utilizarlo. En la identificación por vídeo se aplican los requisitos específicos indicados por la FNMT.
+- Si utilizas el DNI electrónico, necesitarás el DNIe vigente, sus certificados no revocados y el PIN.
+- Para la identificación por vídeo, debes cumplir los requisitos de documentación y disponer de un teléfono móvil compatible.
+- Para la aplicación móvil, debes seguir las instrucciones y condiciones específicas indicadas por la FNMT.
 
 ## Formas de obtener el certificado digital
 
-La FNMT contempla cuatro modalidades principales:
+La FNMT ofrece cuatro modalidades principales para obtener el certificado de persona física:
 
 ### 1. Acreditación presencial en una oficina
 
 Permite solicitar el certificado por Internet y acreditar posteriormente tu identidad en una oficina autorizada.
 
-Es una opción adecuada si no dispones de DNI electrónico o no quieres utilizar la identificación por vídeo.
+Es una opción adecuada si no dispones de DNI electrónico o prefieres realizar la identificación presencialmente.
 
 ### 2. Vídeo identificación
 
 Permite acreditar tu identidad a distancia mediante un procedimiento de identificación por vídeo.
 
-La FNMT indica que este servicio tiene un coste de **2,99 euros más impuestos**. El certificado digital no tiene coste.
+La FNMT indica que este servicio tiene un coste de **2,99 euros más impuestos**. El certificado digital en sí es gratuito.
 
-Actualmente, la disponibilidad está sujeta a las condiciones técnicas y de identificación establecidas por la FNMT.
+La identificación por vídeo requiere actualmente un DNI vigente. La FNMT indica un plazo aproximado de 48 horas hábiles para atender la comprobación y comunicar si ha sido aprobada o rechazada.
 
 ### 3. Obtención mediante DNI electrónico
 
-Si tienes un DNI electrónico válido y no revocado, puedes utilizarlo para obtener el certificado sin acudir a una oficina.
+Si dispones de un DNI electrónico válido, no revocado, y conoces su PIN, puedes utilizarlo para obtener el certificado sin desplazarte a una oficina.
 
 Necesitarás los medios técnicos necesarios para leer el DNI electrónico y seguir las instrucciones de configuración de la FNMT.
+
+**Importante:** la FNMT ha advertido de que la obtención mediante DNI electrónico con NFC puede presentar problemas de funcionamiento. Comprueba el aviso oficial antes de elegir esta modalidad.
 
 ### 4. Obtención mediante dispositivo móvil
 
 La FNMT dispone de una aplicación móvil para realizar el proceso de obtención del certificado.
 
-El procedimiento se inicia desde la aplicación y permite seguir las instrucciones para solicitarlo, acreditar la identidad y descargarlo.
+El procedimiento se divide en estas fases:
 
-La modalidad de vídeo identificación mediante la aplicación está actualmente limitada a documentos DNI vigentes, según la información publicada por la FNMT.
+1. Descarga la aplicación oficial de la FNMT.
+2. Inicia la solicitud del certificado desde la aplicación.
+3. Selecciona una de las modalidades de acreditación disponibles.
+4. Completa la identificación siguiendo las instrucciones.
+5. Descarga el certificado desde la aplicación cuando el procedimiento haya finalizado.
+
+La aplicación permite utilizar la vídeo identificación, la acreditación presencial o el DNI electrónico, según las condiciones disponibles.
+
+**Importante:** si ya tienes un certificado de persona física de la FNMT y solicitas otro mediante la aplicación móvil, el anterior se revocará automáticamente. La FNMT permite disponer de un único certificado de persona física por ciudadano, aunque puede instalarse en distintos dispositivos mediante una copia de seguridad.
 
 ## Pasos para obtenerlo mediante acreditación presencial
 
@@ -91,7 +105,7 @@ Entra en la página de la FNMT:
 
 [Certificado electrónico de persona física](https://www.sede.fnmt.gob.es/certificados/persona-fisica)
 
-Selecciona la opción de obtención presencial.
+Selecciona la opción de obtención mediante acreditación presencial.
 
 ### 2. Realiza la configuración previa
 
@@ -107,7 +121,7 @@ Al finalizar, recibirás un código de solicitud en tu correo electrónico. Guá
 
 ### 4. Acredita tu identidad
 
-Acude personalmente a una oficina de acreditación de identidad de la FNMT o a otra oficina autorizada.
+Acude personalmente a una oficina de acreditación de identidad autorizada.
 
 Lleva:
 
@@ -115,19 +129,17 @@ Lleva:
 - Tu documento de identidad original y vigente.
 - La documentación adicional que corresponda a tu nacionalidad.
 
-Antes de acudir, comprueba si la oficina requiere cita previa.
+Puedes consultar las oficinas disponibles en el [localizador oficial de la FNMT](https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-software/acreditar-identidad).
 
-Puedes consultar las oficinas disponibles desde la página oficial de la FNMT.
+Antes de acudir, comprueba si la oficina requiere cita previa. En las oficinas de la Agencia Tributaria, Seguridad Social y otras entidades puede ser necesaria.
 
 ### 5. Descarga el certificado
 
-Una vez acreditada tu identidad, podrás descargar el certificado desde la página de la FNMT.
+Una vez acreditada tu identidad, tendrás disponible la descarga del certificado.
 
-En el procedimiento presencial, la descarga suele estar disponible aproximadamente una hora después de completar la acreditación.
+La FNMT indica que queda disponible inmediatamente después de la acreditación presencial. Es recomendable descargarlo cuanto antes y realizar una copia de seguridad.
 
-Debes realizarla desde el mismo ordenador, navegador y usuario utilizados durante la solicitud.
-
-Después de descargarlo, sigue las instrucciones para realizar una copia de seguridad.
+Debes seguir las instrucciones técnicas del procedimiento y utilizar el mismo equipo, navegador y usuario empleados durante la solicitud.
 
 ## ¿Cuánto cuesta el certificado digital?
 
@@ -137,21 +149,21 @@ Sin embargo, hay que distinguir entre el certificado y los servicios adicionales
 
 - **Acreditación presencial:** gratuita.
 - **Obtención mediante DNI electrónico:** gratuita.
-- **Obtención mediante dispositivo móvil:** el certificado es gratuito; pueden existir condiciones específicas para determinados servicios de identificación.
+- **Obtención mediante dispositivo móvil:** el certificado es gratuito.
 - **Vídeo identificación:** 2,99 euros más impuestos.
 
-Consulta siempre la lista de precios oficial antes de iniciar el procedimiento.
+Consulta siempre la información oficial antes de iniciar el procedimiento, ya que las condiciones de los servicios pueden cambiar.
 
 ## ¿Cuánto tarda en obtenerse?
 
 El plazo depende de la modalidad elegida:
 
-- **Acreditación presencial:** la descarga suele estar disponible aproximadamente una hora después de acreditar la identidad.
-- **Vídeo identificación:** la FNMT indica un plazo aproximado de 48 horas hábiles para atender la comprobación, aunque puede variar.
-- **DNI electrónico:** depende de completar correctamente la solicitud y la configuración técnica.
+- **Acreditación presencial:** la descarga queda disponible inmediatamente después de acreditar la identidad.
+- **Vídeo identificación:** aproximadamente 48 horas hábiles para revisar el procedimiento y comunicar el resultado.
+- **DNI electrónico:** la FNMT indica que la descarga suele estar disponible aproximadamente una hora después de completar la solicitud.
 - **Dispositivo móvil:** depende de la modalidad de acreditación y de las comprobaciones necesarias.
 
-Estos plazos son orientativos y pueden cambiar según el procedimiento y la disponibilidad del servicio.
+Estos plazos son orientativos y pueden variar según el procedimiento y la disponibilidad del servicio.
 
 ## Recomendaciones de seguridad
 
@@ -160,6 +172,7 @@ Estos plazos son orientativos y pueden cambiar según el procedimiento y la disp
 - Guarda una copia de seguridad en un lugar seguro.
 - No instales certificados enviados por personas desconocidas.
 - Consulta las instrucciones oficiales para renovar o revocar el certificado si es necesario.
+- Si pierdes el control del certificado o sospechas que otra persona puede utilizarlo, consulta el procedimiento oficial de revocación.
 
 ## Preguntas frecuentes
 
@@ -173,7 +186,7 @@ Sí. La FNMT dispone de modalidades mediante DNI electrónico, dispositivo móvi
 
 ### ¿Puede solicitarlo un menor de edad?
 
-La FNMT establece que únicamente pueden solicitarlo las personas mayores de 18 años o los menores legalmente emancipados. Los menores que no estén emancipados no pueden obtener este certificado de persona física.
+La FNMT expide certificados de persona física a mayores de edad y menores legalmente emancipados. Los menores que no estén emancipados no pueden obtener este certificado.
 
 ### ¿Puedo utilizarlo para realizar trámites con Hacienda?
 
@@ -182,6 +195,10 @@ Sí. Puedes utilizarlo para acceder a los servicios de la Agencia Tributaria que
 ### ¿Es lo mismo el certificado digital que Cl@ve?
 
 No. Son sistemas diferentes de identificación electrónica. Ambos permiten acceder a determinados servicios públicos, pero funcionan de manera distinta y no todos los trámites admiten las mismas opciones.
+
+### ¿Cuánto tiempo es válido el certificado?
+
+El certificado de persona física tiene una vigencia de cuatro años, según las condiciones generales de expedición de la FNMT. Comprueba la fecha de caducidad de tu certificado y las condiciones de renovación.
 
 ## Conclusión
 
@@ -200,6 +217,5 @@ Trámite Fácil es un sitio web independiente y no pertenece a la FNMT ni a ning
 - [FNMT: Obtener certificado mediante vídeo identificación](https://www.sede.fnmt.gob.es/ca/certificados/persona-fisica/obtener-certificado-video-identificacion)
 - [FNMT: Obtener certificado mediante DNI electrónico](https://www.sede.fnmt.gob.es/es/certificados/persona-fisica/obtener-certificado-con-dnie)
 - [FNMT: Obtener certificado mediante dispositivo móvil](https://www.sede.fnmt.gob.es/certificados/persona-fisica/certificado-con-dispositivo-movil)
-- [FNMT: Lista oficial de precios](https://www.sede.fnmt.gob.es/es/certificados/persona-fisica/lista-de-precios)
 - [FNMT: Preguntas frecuentes sobre certificados de persona física](https://www.sede.fnmt.gob.es/preguntas-frecuentes/certificado-de-persona-fisica/)
 
