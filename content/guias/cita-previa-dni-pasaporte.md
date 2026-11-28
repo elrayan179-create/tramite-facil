@@ -9,74 +9,186 @@ fecha_revision: 2026-11-07
 destacada: false
 borrador: false
 ---
-Para tramitar o renovar el DNI y el pasaporte en España es obligatorio pedir cita previa. La gestiona el Cuerpo Nacional de Policía, a través de un único portal oficial.
+Para obtener o renovar el Documento Nacional de Identidad (DNI) o el pasaporte español es necesario acudir presencialmente a una oficina de expedición de la Policía Nacional. Como norma general, hay que reservar cita previa antes de acudir.
 
-👉 **[Pedir cita previa en citapreviadnie.es](http://citapreviadnie.es)**
+La cita se solicita mediante el sistema oficial de la Policía Nacional, que permite elegir el trámite, la oficina y el horario disponible.
 
-La propia Policía advierte de que **[citapreviadnie.es](http://citapreviadnie.es) es la única web oficial** para este trámite. Hay webs que cobran por dar cita y no son oficiales.
+**Acceso oficial:** [Cita previa para DNI y pasaporte](https://www.citapreviadnie.es/citaPreviaDni/).
 
-### Requisitos previos
+La Policía Nacional advierte de que esta es la única página oficial para solicitar cita previa. El servicio es gratuito por internet. Desconfía de páginas que cobran por realizar una reserva.
 
-- Ser titular del DNI o del pasaporte que vas a tramitar, o acudir con quien lo sea (por ejemplo, un menor con su padre, madre o tutor).
-- Tener a mano tus datos y los de tu documento actual, si ya tenías uno.
-- *Pendiente de verificación: requisitos concretos para el primer DNI de un menor.*
+## Requisitos previos
 
-### Documentación necesaria
+Antes de solicitar la cita, prepara lo siguiente:
 
-- **Para renovar el DNI:** el DNI anterior, si lo conservas.
-- **Para el pasaporte:** el DNI en vigor; si es la primera vez o cambiaste algún dato, también el impreso EX-15 y el justificante del motivo (como un contrato o una escritura de compraventa). *Pendiente de verificación: impreso exacto y casos en que se exige.*
-- Una fotografía reciente, si en la comisaría no te la hacen en el momento. *Pendiente de verificación.*
+- Tener los datos del DNI o NIE de la persona que necesita el documento, según el procedimiento de acceso.
+- Conocer el trámite que vas a realizar: primera expedición, renovación o duplicado.
+- Tener disponibles los datos del documento anterior, si existe.
+- Elegir la provincia y la oficina de expedición donde deseas acudir.
+- Si el trámite corresponde a un menor de edad, tener en cuenta las condiciones de acompañamiento y autorización de sus representantes legales.
 
-### Formas de pedir cita
+La obtención y renovación de estos documentos requiere la presencia física de la persona titular.
 
-1. **Por internet**, en [citapreviadnie.es](http://citapreviadnie.es).
-2. **Por teléfono**, llamando al 060. No es un número gratuito.
+## Documentación necesaria
 
-### Pasos para pedir la cita por internet
+Los documentos dependen de si vas a solicitar el DNI o el pasaporte.
+
+### Para renovar el DNI
+
+Normalmente necesitarás:
+
+- DNI anterior.
+- Una fotografía reciente en color, de 32 × 26 milímetros, con fondo blanco y liso.
+- Certificado o volante de empadronamiento, si has cambiado de domicilio y no se pueden consultar los datos electrónicamente.
+- Documentación acreditativa del cambio, si han variado tus datos personales.
+
+En caso de pérdida o sustracción, deberás comunicarlo y aportar la denuncia cuando corresponda.
+
+### Para obtener el DNI por primera vez
+
+Se requiere:
+
+- Certificación literal de nacimiento expedida por el Registro Civil, con una antigüedad máxima de seis meses y expedida expresamente para obtener el DNI.
+- Una fotografía reciente en color.
+- Certificado o volante de empadronamiento expedido durante los tres meses anteriores.
+- Presencia física de la persona solicitante.
+
+Si el solicitante es menor de edad, deberá acudir acompañado por quien tenga atribuida la patria potestad o tutela, que tendrá que identificarse.
+
+### Para obtener o renovar el pasaporte
+
+Con carácter general, se necesita:
+
+- DNI en vigor, en formato físico o digital.
+- Una fotografía reciente en color, de 32 × 26 milímetros, con fondo blanco y liso.
+- Pasaporte anterior, si se encuentra en vigor y se solicita su renovación.
+- Justificante del pago de la tasa correspondiente.
+
+No es necesario aportar una fotografía para el pasaporte cuando se obtiene o renueva el DNI el mismo día.
+
+### Pasaporte para menores de edad
+
+Cuando el solicitante es menor, se exige el consentimiento expreso de todas las personas que tengan atribuida la patria potestad o tutela.
+
+Si ambos progenitores tienen la patria potestad, deben prestar su consentimiento los dos, aunque pueden hacerlo en momentos distintos y ante el organismo habilitado.
+
+En determinados casos también puede ser necesaria una autorización judicial o documentación adicional.
+
+## Formas de pedir cita previa
+
+Existen dos vías principales:
+
+1. **Por internet:** mediante el portal oficial [citapreviadnie.es](http://citapreviadnie.es).
+2. **Por teléfono:** llamando al 060. La llamada tiene un coste que depende del operador y equivale al de una llamada nacional desde fijo o al de una llamada de móvil a fijo nacional desde móvil.
+
+La opción por internet permite gestionar la reserva sin pagar por el servicio de cita.
+
+## Pasos para pedir cita por internet
 
 1. Entra en [citapreviadnie.es](http://citapreviadnie.es).
-2. Elige el trámite: DNI, pasaporte, o ambos a la vez si tu comisaría lo permite.
-3. Indica tus datos y el documento que tienes en este momento (DNI, NIE o ninguno, si es la primera vez).
-4. Elige la provincia y la comisaría donde quieres acudir.
-5. Selecciona el día y la hora disponibles.
-6. Confirma la cita. Guarda el justificante, porque lo necesitarás en la comisaría.
+2. Accede al sistema de solicitud de cita.
+3. Introduce los datos identificativos del documento de la persona que realizará el trámite.
+4. Selecciona la operación que necesitas: DNI, pasaporte o ambos, según las opciones disponibles.
+5. Elige la provincia y la oficina de expedición.
+6. Consulta los días y horarios disponibles.
+7. Selecciona la fecha y hora que prefieras.
+8. Confirma la reserva.
+9. Guarda los datos de la cita y comprueba que la solicitud se ha registrado correctamente.
 
-### Cómo consultar, modificar o anular la cita
+Si vas a realizar los dos documentos, comprueba que la oficina y la reserva permiten efectuar ambos trámites en la misma visita.
 
-Puedes consultar tu cita en el mismo portal, identificándote con tu DNI electrónico, certificado digital o introduciendo los datos de tu documento a mano. También puedes hacerlo llamando al 060. *Pendiente de verificación: pasos exactos para modificar o anular.*
+## Cómo consultar, modificar o anular una cita
 
-### Costes y plazos
+Si ya tienes una reserva, puedes gestionarla desde el mismo portal oficial.
 
-- **DNI:** una fuente no oficial indica una tasa de 12 €, que se paga en la comisaría o con tarjeta al pedir la cita. Sería gratis para familias numerosas y si solo cambias algún dato con el DNI en vigor. *Pendiente de verificación en fuente oficial antes de publicar el importe.*
-- **Pasaporte:** *pendiente de verificación.* Una fuente no oficial indica que es gratuito para familias numerosas.
-- **Entrega:** según varias fuentes, la Policía suele entregar el DNI y el pasaporte en el momento, en la misma cita. *Pendiente de verificación en fuente oficial.*
+El sistema dispone de una opción de gestión de citas que permite:
 
-### Fuentes oficiales
+- Consultar una cita existente.
+- Modificar la fecha, la hora o la oficina.
+- Anular una reserva.
 
-- [Cita previa DNI y pasaporte (Policía Nacional)](https://www.citapreviadnie.es/citaPreviaDni/)
+Para acceder, tendrás que identificarte mediante el DNI electrónico o introducir los datos identificativos que solicite el sistema.
 
-### Preguntas frecuentes
+La opción de modificación y anulación está disponible para citas individuales a través de la web.
 
-#### ¿Puedo pedir el DNI y el pasaporte en la misma cita?
+Si finalmente no puedes acudir, es recomendable anular la cita para que otra persona pueda aprovechar ese horario.
 
-Algunas comisarías lo permiten en una sola visita. *Pendiente de verificación: en qué comisarías.*
+## Costes y tasas en 2026
 
-#### ¿Hay un teléfono gratuito para pedir la cita?
+La expedición del DNI y del pasaporte tiene las siguientes tasas:
 
-No. El teléfono es el 060, que no es gratuito.
 
-#### ¿Qué pasa si no hay citas disponibles?
+| Documento | Tasa |
+| --------- | ---- |
+| DNI | 12 € |
+| Pasaporte | 30 € |
 
-Se recomienda revisar el portal varias veces al día, porque se liberan nuevas citas cuando alguien cancela. *Pendiente de verificación: si existen otras vías.*
 
-#### ¿Es necesaria la cita para renovar solo el certificado electrónico del DNI?
+### ¿Cuándo es gratuito?
 
-No siempre. Si la tarjeta está en buen estado, puedes renovar los certificados electrónicos o usar la app MiDNI sin cita previa. *Pendiente de verificación: requisitos exactos.*
+**DNI:**
 
-#### ¿Puedo tramitar el NIE en el mismo portal?
+- Para las personas beneficiarias de la condición de familia numerosa.
+- Para renovaciones por cambio de datos de filiación o domicilio cuando el documento todavía está en vigor.
+- Para determinados menores de 14 años integrados en unidades de convivencia que soliciten el Ingreso Mínimo Vital, si cumplen las condiciones legales.
 
-El NIE tiene su propio sistema de cita, distinto al del DNI y el pasaporte. Prepararemos una guía específica.
+**Pasaporte:**
 
-### Aviso
+- Para las personas que acrediten la condición de familia numerosa.
 
-Trámite Fácil es un portal informativo y no sustituye a la Policía Nacional. Precios, plazos y requisitos pueden cambiar, así que comprueba siempre los datos en [citapreviadnie.es](http://citapreviadnie.es) antes de acudir a la cita.
+El pago puede realizarse en la oficina de expedición o por vía telemática durante la solicitud de cita, cuando el sistema lo permita.
+
+## Plazos y entrega de los documentos
+
+- **Renovación del DNI:** puede realizarse durante los últimos 180 días de vigencia.
+- **Pasaporte:** puede solicitarse con hasta un año de antelación a su caducidad.
+- **Entrega:** normalmente, el DNI y el pasaporte se expiden durante la misma comparecencia, una vez comprobada la documentación y completado el procedimiento.
+
+La fecha de la cita dependerá de la disponibilidad de cada oficina.
+
+## Preguntas frecuentes
+
+### ¿Puedo pedir el DNI y el pasaporte en la misma cita?
+
+Puedes solicitar ambos documentos en una misma visita si la oficina y el sistema de reservas permiten seleccionar los dos trámites. Comprueba las opciones disponibles antes de confirmar.
+
+### ¿Hay un teléfono gratuito para pedir cita?
+
+El número oficial es el 060. No es un servicio gratuito universal: su coste depende del operador y de si llamas desde un teléfono fijo o móvil.
+
+### ¿Qué pasa si no hay citas disponibles?
+
+Puedes consultar periódicamente el portal oficial para comprobar si aparecen nuevas fechas disponibles. También puedes consultar otras oficinas de expedición de la provincia.
+
+Si tienes una situación especial, consulta directamente con la Policía Nacional las posibilidades de atención.
+
+### ¿Puedo renovar los certificados electrónicos del DNI sin renovar la tarjeta?
+
+Sí. Los certificados electrónicos incorporados al DNI pueden renovarse en los Puntos de Actualización del DNIe habilitados en las oficinas de expedición, sin que sea necesario renovar la tarjeta física cuando siga vigente y en buen estado.
+
+### ¿Es necesario pedir cita para utilizar MiDNI?
+
+La fase de registro de MiDNI en los Puestos de Actualización de Documentación habilitados no requiere cita previa. Esto no sustituye al procedimiento de expedición o renovación física del DNI.
+
+### ¿Puedo solicitar el NIE en el mismo portal?
+
+No. El NIE y los trámites de extranjería utilizan procedimientos de cita diferentes. El portal de cita previa del DNI y pasaporte está destinado a los documentos expedidos por la Policía Nacional para ciudadanos españoles.
+
+### ¿Es obligatorio llevar una fotografía?
+
+Sí, como norma general. Para el DNI y el pasaporte se exige una fotografía reciente con las características establecidas por la Policía Nacional. Existe una excepción para el pasaporte cuando se obtiene o renueva el DNI el mismo día.
+
+## Fuentes oficiales
+
+- [Policía Nacional: cita previa para DNI y pasaporte](https://www.citapreviadnie.es/citaPreviaDni/).
+- [DNI electrónico: obtención y renovación del DNI](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1002).
+- [DNI electrónico: tasas de expedición del DNI](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?id_menu=6&pag=REF_480).
+- [DNI electrónico: requisitos para obtener el pasaporte](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1084).
+- [DNI electrónico: tasas del pasaporte](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?id_menu=56&pag=REF_1086).
+- [Policía Nacional: autorización de pasaporte para menores](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?id_menu=56&pag=REF_1082).
+
+## Aviso
+
+Trámite Fácil es un portal informativo independiente y no pertenece a la Policía Nacional ni al Ministerio del Interior. No gestionamos citas ni expedimos documentos.
+
+Los requisitos, tasas y procedimientos pueden cambiar. Antes de acudir a una oficina, consulta siempre la información publicada por la Policía Nacional y lleva la documentación correspondiente a tu caso.
