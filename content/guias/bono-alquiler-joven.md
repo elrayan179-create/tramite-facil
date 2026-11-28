@@ -10,78 +10,148 @@ fecha_revision: 2026-11-11
 destacada: false
 borrador: false
 ---
-El Bono Alquiler Joven es una ayuda para facilitar que los jóvenes se independicen pagando menos alquiler. Puede llegar a 250 euros al mes, durante un máximo de 24 meses, hasta 6.000 euros en total. 
+# Bono Alquiler Joven y ayudas al alquiler para jóvenes: requisitos y cómo solicitarlas en 2026
 
-**Aviso importante:** no existe un portal único para pedirlo. Hay que entrar en la sede electrónica de la consejería de vivienda de la comunidad autónoma correspondiente, que es quien gestiona la convocatoria, resuelve las solicitudes y paga la ayuda. Los requisitos, la cuantía y los plazos cambian de una comunidad a otra, así que esta guía explica lo general y te remite a tu comunidad para los detalles concretos. 
+Las ayudas al alquiler para jóvenes facilitan el acceso a una vivienda habitual y permanente mediante subvenciones destinadas a reducir el coste mensual del alquiler.
 
-**Dato relevante:** ya se aprobó un nuevo Bono Alquiler Joven dentro del Plan 2026-2030, con una cuantía de hasta 300 € al mes, pero su aplicación depende todavía de que cada comunidad autónoma publique su propia convocatoria. Mientras tanto, varias comunidades siguen con las convocatorias del plan anterior, de 250 €. 
+En España existen dos referencias normativas que conviene distinguir:
 
-### Requisitos previos
+- **Antiguo Bono Alquiler Joven:** regulado por el Real Decreto 42/2022, establecía una ayuda de hasta 250 euros mensuales durante un máximo de 24 meses.
+- **Nueva ayuda para la emancipación de las personas jóvenes:** regulada por el Plan Estatal de Vivienda 2026-2030, establece una ayuda de hasta 300 euros mensuales para el alquiler de una vivienda y hasta 200 euros para una habitación.
 
-- Tener entre 18 y 35 años.
-- Tener ingresos por debajo de 25.200 € al año. 
-- Disponer de un contrato de alquiler o cesión de uso de la vivienda o habitación donde vayas a residir.
-- Que el alquiler no supere los 600 euros mensuales, aunque en zonas de precios elevados, como Madrid o Barcelona, el límite puede ampliarse hasta 900 euros según decida cada comunidad. 
-- *Pendiente de verificación: requisitos adicionales de tu comunidad autónoma, porque cada una puede añadir condiciones propias.*
+La gestión de estas ayudas corresponde a las comunidades autónomas y a las ciudades de Ceuta y Melilla. Por tanto, las solicitudes, los plazos y los procedimientos concretos deben consultarse en la administración de vivienda correspondiente.
 
-### Documentación necesaria
+## Requisitos para acceder a la nueva ayuda de 2026-2030
+
+El Real Decreto 326/2026 establece los siguientes requisitos generales:
+
+- Tener 18 años o más y no superar los 35 años, incluidos los 35, en el momento de solicitar la ayuda.
+- Ser titular de un contrato de alquiler o cesión de uso, o estar en condiciones de suscribirlo.
+- Destinar la vivienda o habitación a residencia habitual y permanente.
+- Tener unos ingresos anuales iguales o inferiores a cinco veces el IPREM.
+- No ser propietario o usufructuario de una vivienda en España, salvo las excepciones previstas en la normativa.
+- No tener parentesco de primer o segundo grado con la persona arrendadora o cedente.
+- No ser socio o partícipe de la persona física o jurídica que actúe como arrendadora, con las excepciones legales.
+
+El límite de ingresos puede elevarse a 5,5 veces el IPREM para determinados supuestos de discapacidad igual o superior al 33 % o para hijos e hijas de víctimas de violencia de género. Para determinados casos de discapacidad igual o superior al 65 %, puede alcanzar seis veces el IPREM.
+
+### Límites del precio del alquiler
+
+La normativa establece estos límites generales:
+
+- Vivienda completa: hasta 1.000 euros mensuales.
+- Habitación: hasta 600 euros mensuales.
+- En municipios de 10.000 habitantes o menos: hasta 500 euros para vivienda y 250 euros para habitación.
+
+Las comunidades autónomas pueden modificar determinados límites cuando se cumplan las condiciones y autorizaciones previstas en el Real Decreto.
+
+## Documentación necesaria
+
+La documentación concreta depende de la convocatoria autonómica. Habitualmente, pueden solicitarse:
 
 - DNI o NIE.
-- Contrato de alquiler o cesión de uso en vigor.
-- Justificante de tus ingresos (declaración de la renta, nóminas o certificado de situación laboral).
-- Certificado de empadronamiento, si tu comunidad lo exige.
-- Datos bancarios (IBAN) para el pago de la ayuda.
-- *Pendiente de verificación: documentación exacta, que varía según la convocatoria de cada comunidad.*
+- Contrato de alquiler o cesión de uso, cuando ya exista.
+- Certificado o volante de empadronamiento.
+- Documentación que acredite los ingresos anuales.
+- Justificantes de la situación personal o familiar, cuando corresponda.
+- Datos bancarios para recibir el pago de la ayuda.
+- Formularios y declaraciones responsables exigidos por la convocatoria.
 
-### Formas de solicitud
+Si la persona todavía no tiene contrato, la normativa contempla la posibilidad de solicitar la ayuda estando en condiciones de suscribirlo. En ese caso, deberá formalizarlo dentro del plazo establecido y acreditar posteriormente el empadronamiento.
 
-Localiza primero la convocatoria de tu comunidad autónoma: entra en la web de vivienda correspondiente (Comunidad de Madrid, Junta de Andalucía, Generalitat de Catalunya, etc.) y busca “Bono Alquiler Joven”. La solicitud se presenta siempre por internet, con certificado digital, Cl@ve o DNI electrónico, en la sede de tu comunidad. 
+Consulta siempre la lista oficial de documentos de tu comunidad autónoma antes de presentar la solicitud.
 
-### Pasos
+## Cómo solicitar la ayuda
 
-1. Comprueba si tu comunidad autónoma tiene abierta la convocatoria en este momento, porque algunas cierran el plazo al agotar los fondos presupuestados.
-2. Reúne la documentación: contrato de alquiler, justificante de ingresos y empadronamiento.
-3. Entra en la sede electrónica de la consejería de vivienda de tu comunidad.
-4. Identifícate con tu sistema electrónico (certificado digital, Cl@ve o DNI electrónico).
-5. Rellena el formulario de solicitud y adjunta la documentación.
+No existe un único formulario nacional para presentar todas las solicitudes. La gestión corresponde a la comunidad autónoma o ciudad competente.
+
+Estos son los pasos generales:
+
+1. Identifica la consejería u organismo de vivienda de tu comunidad autónoma.
+2. Busca la convocatoria correspondiente a la ayuda al alquiler para jóvenes del Plan Estatal de Vivienda 2026-2030.
+3. Comprueba los requisitos, límites de alquiler, ingresos y documentación.
+4. Prepara los documentos exigidos.
+5. Presenta la solicitud mediante la sede electrónica o el registro indicado en la convocatoria.
 6. Guarda el justificante de presentación.
-7. Si la Administración necesita algún documento adicional, te enviará una notificación electrónica para que lo aportes dentro del plazo establecido. 
-8. Consulta el estado de tu solicitud en la misma sede electrónica de tu comunidad.
+7. Consulta las notificaciones y el estado del expediente.
+8. Si la Administración solicita documentación adicional, preséntala dentro del plazo indicado.
 
-### Cuantía y plazos
+Las comunidades autónomas deben realizar convocatorias de esta ayuda, que la normativa prevé abiertas de forma continuada y permanente, siempre dentro de las disponibilidades presupuestarias.
 
-- **Cuantía:** hasta 250 € al mes (algunas convocatorias nuevas podrían llegar a 300 €, según la comunidad).
-- **Duración:** hasta 24 meses, lo que supone un máximo de 6.000 euros en total. 
-- **Pago:** suele hacerse por trimestres, aunque cada comunidad autónoma puede gestionarlo de forma distinta. 
-- **Plazo de solicitud:** varía según comunidad. *Pendiente de verificación: fecha concreta de tu comunidad, porque cambia cada convocatoria.*
+## Cuantía y duración de la ayuda
 
-### ¿Es compatible con otras ayudas?
+Según el Real Decreto 326/2026:
 
-Quienes reciban el bono también pueden solicitar otras ayudas del Plan Estatal de Vivienda, y es compatible con el Ingreso Mínimo Vital (IMV). *Pendiente de verificación: compatibilidad exacta con otras ayudas autonómicas.* 
+- **Vivienda completa:** hasta 300 euros mensuales, con el límite del 60 % del alquiler.
+- **Habitación:** hasta 200 euros mensuales, con el límite del 60 % del precio.
+- **Duración inicial:** dos años.
+- **Prórroga:** puede ampliarse hasta otros dos años, previo acuerdo de la comunidad autónoma y siempre que se mantengan los requisitos.
 
-### Fuentes oficiales
+La cuantía concedida no tiene por qué coincidir con el máximo. Dependerá del alquiler, de los límites establecidos y de las condiciones de la convocatoria.
 
-- Busca “Bono Alquiler Joven” en la web de la consejería de vivienda de tu comunidad autónoma.
-- [BOE: Real Decreto 42/2022, por el que se regula el Bono Alquiler Joven](https://www.boe.es)
+El pago se realizará, con carácter general, de forma periódica por el órgano competente. La convocatoria puede establecer los detalles del procedimiento.
 
-### Preguntas frecuentes
+## ¿Es compatible con otras ayudas?
 
-#### ¿Dónde solicito el bono si vivo en Madrid, Cataluña o Andalucía?
+La nueva ayuda para la emancipación de jóvenes no puede combinarse, con carácter general, con otras ayudas destinadas al pago del alquiler o de la cesión de uso concedidas por administraciones públicas.
 
-En la web de vivienda de tu propia comunidad, no en un portal nacional. Cada una tiene su sede electrónica y su convocatoria propia.
+La normativa contempla excepciones para determinados colectivos especialmente vulnerables, como víctimas de violencia de género, familias monoparentales o personas en situación de emergencia habitacional.
 
-#### ¿El bono tributa en la declaración de la renta?
+Si recibes otra prestación o ayuda pública, consulta las condiciones de compatibilidad con el organismo que gestione tu expediente antes de solicitarla.
 
-Es una ayuda pública y, como tal, puede tener efectos en tu IRPF. *Pendiente de verificación: tratamiento fiscal exacto.*
+## ¿Qué ocurre con el antiguo Bono Alquiler Joven de 250 euros?
 
-#### ¿Qué pasa si mi comunidad ya cerró la convocatoria?
+El antiguo Bono Alquiler Joven estaba regulado por el Real Decreto 42/2022.
 
-Tendrás que esperar a la siguiente, ya sea del plan anterior (si tu comunidad sigue gestionándolo) o del nuevo Plan de Vivienda 2026-2030.
+Sus condiciones generales incluían:
 
-#### ¿Puedo compartir piso y pedir el bono?
+- Hasta 250 euros mensuales.
+- Un periodo máximo de 24 meses.
+- Un límite de ingresos de tres veces el IPREM, con las particularidades previstas en la normativa.
+- Límites de alquiler y otras condiciones que podían variar según la comunidad autónoma.
 
-Sí, el bono también cubre el alquiler de una habitación, no solo una vivienda completa. *Pendiente de verificación: requisitos específicos para esta modalidad.*
+Estas condiciones corresponden al programa anterior y no deben confundirse con los requisitos de la nueva ayuda del Plan Estatal de Vivienda 2026-2030.
 
-### Aviso
+Para saber si una convocatoria anterior sigue abierta o si existe un nuevo procedimiento, consulta siempre la administración autonómica correspondiente.
 
-Trámite Fácil es un portal informativo y no sustituye a las consejerías de vivienda autonómicas. Requisitos, cuantías y plazos cambian con frecuencia y dependen de cada comunidad, así que comprueba siempre los datos en la web de vivienda de tu comunidad autónoma antes de solicitar la ayuda.
+## Preguntas frecuentes
+
+### ¿Dónde se solicita la ayuda al alquiler para jóvenes?
+
+En la consejería u organismo de vivienda de la comunidad autónoma donde se encuentre la vivienda. Cada administración publica sus convocatorias y establece el procedimiento de presentación.
+
+### ¿La nueva ayuda es de 300 euros al mes?
+
+Puede alcanzar los 300 euros mensuales para una vivienda completa, pero está limitada al 60 % del alquiler. Para una habitación, el máximo es de 200 euros mensuales, también con el límite del 60 % del precio.
+
+### ¿Se puede recibir durante cuatro años?
+
+La duración inicial es de dos años. Puede prorrogarse hasta otros dos años si la comunidad autónoma lo acuerda y se siguen cumpliendo los requisitos.
+
+### ¿Puedo solicitarla si comparto piso?
+
+Sí. La normativa contempla el alquiler o cesión de uso de habitaciones. En ese caso, el límite general del precio es de 600 euros mensuales, con las condiciones especiales previstas para municipios pequeños.
+
+### ¿Tengo que tener ya firmado el contrato de alquiler?
+
+No necesariamente. La normativa contempla la posibilidad de solicitar la ayuda si se está en condiciones de suscribir el contrato. Si se concede en esas condiciones, deberá formalizarse dentro del plazo establecido.
+
+### ¿Puedo solicitarla si tengo más de 35 años?
+
+No. El requisito general establece que la persona solicitante debe tener menos de 35 años, incluyendo a quienes tienen exactamente 35 años, en el momento de la solicitud.
+
+### ¿Cuándo puedo presentar la solicitud?
+
+Depende de la convocatoria publicada por cada comunidad autónoma. Consulta su sede electrónica para comprobar si el procedimiento está abierto y cuáles son sus plazos.
+
+## Fuentes oficiales
+
+- [BOE: Real Decreto 326/2026, Plan Estatal de Vivienda 2026-2030](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8872).
+- [BOE: Real Decreto 42/2022, antiguo Bono Alquiler Joven](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-802).
+- [Ministerio de Vivienda y Agenda Urbana](https://www.mivau.gob.es/).
+
+## Aviso
+
+Trámite Fácil es un portal informativo independiente y no pertenece a ninguna administración pública. No gestionamos solicitudes ni concedemos ayudas.
+
+Los requisitos, plazos, límites y procedimientos pueden depender de la convocatoria de cada comunidad autónoma. Antes de presentar una solicitud, comprueba siempre la información publicada por el organismo oficial competente.
