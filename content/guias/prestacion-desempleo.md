@@ -8,7 +8,7 @@ descripcion: >-
   documentación y plazos en 2026
 categoria: empleo
 fecha_publicacion: 2026-11-06
-fecha_revision: 2026-11-06
+fecha_revision: 2026-12-10
 destacada: true
 borrador: false
 ---
