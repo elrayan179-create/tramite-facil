@@ -3,8 +3,6 @@ title: Política de cookies
 slug: cookies
 descripcion: Información sobre el uso de cookies en Trámite Fácil.
 ---
-# Política de cookies
-
 ## 1. ¿Qué son las cookies?
 
 Las cookies son pequeños archivos de texto que algunos sitios web pueden almacenar en el navegador del usuario cuando visita una página desde un ordenador, teléfono móvil o tableta.
