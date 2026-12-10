@@ -6,7 +6,7 @@ descripcion: >-
   plazos en 2026
 categoria: identidad-documentacion
 fecha_publicacion: 2026-10-28
-fecha_revision: 2026-10-28
+fecha_revision: 2026-12-10
 destacada: false
 borrador: false
 ---
