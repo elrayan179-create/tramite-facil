@@ -6,7 +6,7 @@ descripcion: >-
   pedirlos en tu ayuntamiento.
 categoria: empadronamiento
 fecha_publicacion: 2026-11-05
-fecha_revision: 2026-12-12
+fecha_revision: 2026-12-10
 destacada: false
 borrador: false
 ---
