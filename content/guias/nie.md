@@ -8,7 +8,7 @@ descripcion: >-
   requisitos, documentación y tasa.
 categoria: identidad-documentacion
 fecha_publicacion: 2026-11-07
-fecha_revision: 2026-11-07
+fecha_revision: 2026-12-10
 destacada: false
 borrador: false
 ---
