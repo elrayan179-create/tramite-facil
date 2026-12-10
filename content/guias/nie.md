@@ -1,146 +1,275 @@
 ---
-title: NIE
+title: >-
+  Cómo solicitar el NIE en España en 2026: requisitos, documentos, tasa y cita
+  previa
 slug: nie
-descripcion: "Guía para solicitar el NIE por primera vez con cita previa en
-  extranjería: requisitos, documentación y tasa."
+descripcion: >-
+  Guía para solicitar el NIE por primera vez con cita previa en extranjería:
+  requisitos, documentación y tasa.
 categoria: identidad-documentacion
 fecha_publicacion: 2026-11-07
 fecha_revision: 2026-11-07
 destacada: false
 borrador: false
 ---
-El Número de Identidad de Extranjero (NIE) es un número personal, único y exclusivo que identifica a las personas extranjeras que se relacionan con España por motivos económicos, profesionales, sociales o de otra índole.
+El Número de Identidad de Extranjero (NIE) es un número personal, único y exclusivo que identifica a las personas extranjeras que mantienen relaciones con España por motivos económicos, profesionales, sociales o de otra naturaleza.
 
-El NIE no es un permiso de residencia ni acredita por sí mismo que una persona tenga autorización para vivir o trabajar en España. Es un número de identificación que puede aparecer en documentos como la Tarjeta de Identidad de Extranjero (TIE).
+Este número permite identificar a una persona extranjera en sus relaciones con las administraciones y aparece en distintos documentos oficiales. Sin embargo, **tener un NIE no significa disponer de un permiso de residencia o de trabajo en España**.
 
-La asignación del NIE corresponde a la Dirección General de la Policía.
+La asignación del NIE corresponde a la Dirección General de la Policía. Puede solicitarse en España o, si la persona interesada se encuentra fuera del país, a través de la Oficina Consular española correspondiente a su lugar de residencia.
 
-**[Consultar la información oficial del Ministerio del Interior sobre el NIE](https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/ciudadanos-de-la-union-europea/numero-de-Identidad-de-extranjero-nie/index.html)**
+En esta guía explicamos quién puede solicitarlo, qué documentos se necesitan, dónde se presenta la solicitud, cuánto cuesta y qué plazo establece la normativa.
+
+**Información oficial:** [Ministerio del Interior: Número de Identidad de Extranjero (NIE)](https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/ciudadanos-de-la-union-europea/numero-de-Identidad-de-extranjero-nie/index.html).
+
+## Qué diferencia hay entre el NIE, la TIE y el permiso de residencia
+
+Aunque estos conceptos están relacionados, no significan lo mismo:
+
+- **NIE:** es el número personal que identifica a una persona extranjera ante las administraciones españolas.
+- **TIE:** es la Tarjeta de Identidad de Extranjero, un documento físico que acredita la situación administrativa de determinadas personas extranjeras en España.
+- **Permiso de residencia:** es la autorización administrativa que permite residir en España en las condiciones establecidas por la normativa.
+
+Por ejemplo, una persona puede tener asignado un NIE para realizar una operación económica en España sin que eso le conceda autorización para vivir o trabajar en el país.
+
+Por tanto, antes de iniciar el trámite conviene comprobar si lo que se necesita es únicamente un número de identificación o una autorización de residencia.
 
 ## Requisitos para solicitar el NIE
 
-Para solicitar la asignación de un NIE por intereses económicos, profesionales o sociales, deben cumplirse estas condiciones:
+Para solicitar la asignación de un NIE por intereses económicos, profesionales, sociales o de otra índole, el Ministerio del Interior establece dos condiciones principales:
 
-- No encontrarse en España en situación irregular, cuando la solicitud se presenta desde territorio español.
-- Comunicar los motivos que justifican la necesidad de obtener el número.
-- Presentar la documentación exigida por la Administración.
+1. No encontrarse en España en situación irregular, cuando la solicitud se presenta desde territorio español.
+2. Comunicar los motivos por los que se necesita la asignación del número.
 
-Algunos motivos habituales pueden ser realizar una operación económica, comprar un inmueble, desarrollar una actividad profesional o llevar a cabo gestiones ante organismos españoles.
+La persona solicitante también debe aportar el formulario y la documentación exigidos para el procedimiento.
 
-**Importante:** tener un motivo para solicitar el NIE no significa que se obtenga automáticamente un permiso de residencia o de trabajo.
+Entre los motivos que pueden justificar la solicitud se encuentran:
 
-## Documentación necesaria
+- Realizar una operación económica en España.
+- Comprar o vender un inmueble.
+- Desarrollar una actividad profesional o empresarial.
+- Realizar gestiones ante organismos públicos españoles.
+- Atender otros intereses económicos, sociales o profesionales relacionados con España.
 
-Para una solicitud ordinaria de asignación de NIE, el Ministerio del Interior establece la siguiente documentación:
+No basta con indicar que se desea obtener un NIE: es necesario explicar el motivo concreto de la solicitud y aportar la documentación que corresponda.
 
-1. **Formulario EX-15:** impreso oficial de solicitud, cumplimentado y firmado.
-2. **Pasaporte o documento de identidad en vigor:** original y copia completa del pasaporte, o del documento de identidad, título de viaje o cédula de inscripción admitidos.
-3. **Justificación del motivo:** escrito o documentación que explique los motivos económicos, profesionales, sociales o de otra índole por los que se solicita el NIE.
-4. **Tasa administrativa:** justificante del pago del modelo 790, código 012.
+**Importante:** la asignación del NIE no sustituye los trámites de residencia, trabajo o visado que puedan ser necesarios en cada situación.
 
-Si la solicitud se presenta mediante representante, este debe acreditar que dispone de poder suficiente y que está expresamente autorizado para realizar el trámite.
+## Documentación necesaria para solicitar el NIE
 
-Los documentos extranjeros pueden necesitar traducción o legalización, según el país de expedición y las normas aplicables.
+Para una solicitud ordinaria de asignación de NIE se debe preparar la siguiente documentación:
 
-## Dónde se puede solicitar
+### 1. Formulario EX-15
 
-Existen dos vías principales:
+Es el impreso oficial de solicitud del Número de Identidad de Extranjero y otros certificados.
 
-### Desde España
+Debe cumplimentarse correctamente y firmarse. El Ministerio del Interior establece su presentación por duplicado.
 
-La solicitud puede presentarse personalmente ante una Oficina de Extranjería o una Comisaría de Policía habilitada para este trámite.
+### 2. Pasaporte o documento de identidad
 
-También puede presentarse mediante representante legal debidamente acreditado.
+Se debe aportar el original y una copia completa del pasaporte en vigor.
 
-Antes de acudir, hay que comprobar si la oficina correspondiente exige cita previa y qué procedimiento utiliza para recibir la documentación.
+También pueden admitirse otros documentos de identidad, títulos de viaje o cédulas de inscripción en vigor, según corresponda.
 
-### Desde fuera de España
+### 3. Justificación del motivo de la solicitud
 
-Si la persona solicitante se encuentra fuera del territorio español, puede presentar la solicitud a través de la Oficina Consular española correspondiente a su lugar de residencia.
+Hay que comunicar las razones económicas, profesionales, sociales o de otra naturaleza que justifican la asignación del NIE.
 
-Cada consulado puede establecer instrucciones propias sobre citas, presentación de documentos, pago de tasas y recepción del certificado. Por eso, es necesario consultar la página del consulado que corresponda.
+Puede acompañarse de documentación que permita acreditar el motivo, por ejemplo, información relacionada con una operación económica, una actividad profesional o una gestión administrativa.
 
-El NIE solicitado desde un consulado sirve para identificarse ante las administraciones españolas, pero no concede autorización para residir en España.
+### 4. Justificante del pago de la tasa
 
-## Cómo pedir cita previa en España
+Debe abonarse la tasa correspondiente mediante el modelo 790, código 012.
 
-Cuando la oficina competente exija cita previa, se puede consultar el portal oficial de cita previa de extranjería:
+El concepto que hay que seleccionar es:
 
-**[Acceder al portal de cita previa de extranjería](https://icp.administracionelectronica.gob.es/)**
+**Asignación de Número de Identidad de Extranjero (NIE) a instancia del interesado.**
+
+### 5. Documentación del representante, si corresponde
+
+Cuando la solicitud se presenta mediante representante, este debe acreditar que dispone de poder suficiente y que está expresamente autorizado para presentar la solicitud.
+
+También deberá aportar la documentación identificativa que corresponda.
+
+Los documentos expedidos en otros países pueden necesitar traducción o legalización. Los requisitos dependen del país de origen y del tipo de documento.
+
+## Dónde se solicita el NIE
+
+Existen dos vías principales, dependiendo de dónde se encuentre la persona interesada.
+
+### Solicitar el NIE desde España
+
+La solicitud puede presentarse ante la Dirección General de la Policía, directamente o a través de:
+
+- Una Oficina de Extranjería.
+- Una Comisaría de Policía habilitada para el trámite.
+- Un representante legal debidamente acreditado, cuando proceda.
+
+La presentación se realiza de forma presencial. Antes de acudir, conviene comprobar qué oficina recibe las solicitudes y si exige cita previa.
+
+### Solicitar el NIE desde el extranjero
+
+Si la persona interesada no se encuentra en España, debe solicitar la asignación del NIE a través de la Oficina Consular española correspondiente a su lugar de residencia.
+
+Cada consulado puede establecer instrucciones concretas sobre:
+
+- La forma de solicitar cita.
+- La presentación de los documentos.
+- El pago de la tasa.
+- La identificación del solicitante o de su representante.
+- La comunicación y entrega de la resolución.
+
+Por eso, antes de preparar la documentación, es recomendable consultar la página del consulado correspondiente.
+
+**Recuerda:** el NIE obtenido mediante una solicitud consular sirve para identificar a su titular ante las administraciones españolas, pero no concede por sí mismo autorización para residir o trabajar en España.
+
+## Cómo pedir cita previa para solicitar el NIE en España
+
+Cuando la oficina competente exige cita previa, se debe utilizar el sistema oficial de cita de extranjería.
+
+[Acceder al portal oficial de cita previa de extranjería](https://icp.administracionelectronica.gob.es/).
 
 Los pasos generales son:
 
-1. Accede al portal oficial.
-2. Selecciona la provincia en la que se realizará el trámite.
-3. Comprueba las opciones disponibles y busca el procedimiento de asignación de NIE.
-4. Sigue las instrucciones para solicitar la cita.
-5. Guarda el justificante si el sistema permite reservarla.
+1. Acceder al portal de cita previa.
+2. Seleccionar la provincia donde se realizará el trámite.
+3. Consultar los procedimientos disponibles.
+4. Comprobar si aparece la opción correspondiente a la asignación de NIE.
+5. Seguir las instrucciones del sistema y guardar el justificante de la cita, si se obtiene.
 
-La disponibilidad de citas y los trámites ofrecidos pueden variar según la provincia. Si no aparece la opción de asignación de NIE, consulta con la oficina competente para conocer la vía de presentación.
+La disponibilidad de citas y los procedimientos ofrecidos pueden variar según la provincia y la oficina.
+
+Si no aparece la opción de asignación de NIE, no debe seleccionarse otro trámite parecido sin comprobar antes que sea el correcto. Lo adecuado es consultar con la Oficina de Extranjería o la Comisaría competente.
 
 ## Pasos para solicitar el NIE
 
-1. **Comprueba que necesitas una asignación de NIE.** Si ya tienes un número asignado, normalmente no debes solicitar otro.
-2. **Descarga el formulario EX-15.** Utiliza el modelo oficial y completa los datos solicitados.
-3. **Prepara la documentación.** Reúne el documento de identidad, la justificación del motivo y, si corresponde, la documentación del representante.
-4. **Paga la tasa.** Utiliza el modelo 790, código 012, seleccionando el concepto de asignación de NIE a instancia del interesado.
-5. **Presenta la solicitud.** Hazlo ante la oficina competente en España o ante el consulado correspondiente si estás en el extranjero.
-6. **Conserva el justificante.** Guarda el resguardo de presentación y el comprobante del pago.
-7. **Espera la asignación.** La Administración comunicará el resultado y la forma de obtener el documento acreditativo.
+Una vez comprobado que se necesita una asignación de NIE, el procedimiento general es el siguiente:
 
-La entrega del certificado puede variar según la oficina o el consulado. No debe suponerse que siempre se entrega en el mismo momento de presentar la solicitud.
+**Paso 1. Comprobar el motivo de la solicitud**
 
-## Costes y plazos
+Identifica la razón económica, profesional o social por la que necesitas el número y prepara la documentación que permita explicarla.
 
-### ¿Cuánto cuesta solicitar el NIE?
+**Paso 2. Descargar el formulario EX-15**
 
-La tasa oficial por la asignación del Número de Identidad de Extranjero a instancia del interesado es de **9,84 €**.
+Utiliza el modelo oficial y cumplimenta los datos solicitados. Revisa que no haya errores y firma el documento.
 
-Se abona mediante el modelo 790, código 012. Este importe corresponde a la asignación del número y no debe confundirse con las tasas de expedición o renovación de una TIE u otros documentos de extranjería.
+**Paso 3. Preparar la documentación**
 
-Puedes consultar los importes vigentes en la [página oficial de tasas del Ministerio del Interior](https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/tasas/extranjeria/).
+Reúne el pasaporte o documento de identidad, la justificación del motivo y, si corresponde, los documentos del representante.
 
-### ¿Cuánto tarda?
+**Paso 4. Pagar la tasa**
 
-No conviene dar un plazo único para todos los casos. El tiempo puede variar según el lugar de presentación y la carga de trabajo de la oficina o del consulado.
+Descarga el modelo 790, código 012, y selecciona el concepto de asignación de NIE a instancia del interesado.
 
-La solicitud de asignación de NIE tiene un procedimiento administrativo propio. Para conocer el plazo aplicable y la forma de notificación, hay que consultar la información de la oficina competente.
+**Paso 5. Presentar la solicitud**
 
-## Preguntas frecuentes
+Acude a la oficina competente en España o sigue las instrucciones de la Oficina Consular correspondiente si estás en el extranjero.
+
+**Paso 6. Guardar el justificante**
+
+Conserva una copia de la solicitud presentada y el comprobante del pago. Estos documentos pueden ser necesarios para consultar el estado del trámite.
+
+**Paso 7. Esperar la resolución**
+
+La Dirección General de la Policía es el órgano competente para resolver la asignación. La comunicación y entrega del documento acreditativo dependerán de la vía de presentación y de las instrucciones de la oficina correspondiente.
+
+## Cuánto cuesta solicitar el NIE en 2026
+
+La tasa oficial por la asignación del Número de Identidad de Extranjero a instancia del interesado es de:
+
+**9,84 €**
+
+El pago se realiza mediante el modelo 790, código 012.
+
+Es importante seleccionar el concepto correcto, ya que existen otras tasas de extranjería con importes diferentes.
+
+Este importe corresponde exclusivamente a la asignación del NIE. No debe confundirse con las tasas de expedición o renovación de una TIE, un certificado de registro u otros documentos.
+
+Puedes consultar el importe actualizado en la [página oficial de tasas de extranjería del Ministerio del Interior](https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/tasas/extranjeria/).
+
+## Cuánto tarda la asignación del NIE
+
+El artículo 205 del Reglamento de Extranjería establece que el procedimiento debe resolverse en un **plazo máximo de cinco días desde la entrada de la solicitud en el registro del órgano competente para tramitarla**.
+
+La resolución debe notificarse dentro de ese plazo.
+
+Si transcurre el plazo sin recibir respuesta, el silencio administrativo tiene efecto desestimatorio. Esto significa que la falta de respuesta no debe interpretarse como una concesión automática del NIE.
+
+Hay que distinguir entre el plazo legal de resolución y el tiempo total necesario para completar el trámite. Conseguir una cita, preparar los documentos o remitir una solicitud desde un consulado puede alargar el proceso antes de que comience a contar el plazo de resolución.
+
+La información sobre el procedimiento está disponible en la [Sede Electrónica de la Policía Nacional](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php/index.php).
+
+## Casos especiales que conviene conocer
+
+### Si ya tienes un NIE
+
+El NIE es un número personal, único y permanente. No se asigna otro número por el simple hecho de que caduque una tarjeta o un documento donde aparece.
+
+Si ya tienes un NIE, normalmente debes utilizar el mismo en tus gestiones posteriores.
+
+### Si eres ciudadano de la Unión Europea
+
+La asignación de un NIE por intereses económicos o profesionales no debe confundirse con la inscripción como residente comunitario.
+
+Los ciudadanos de la Unión Europea que vayan a residir en España durante más de tres meses deben comprobar los requisitos para inscribirse en el Registro Central de Extranjeros. El certificado de registro incluye el NIE.
+
+Por tanto, si el objetivo es establecer la residencia en España, puede que el trámite adecuado no sea una solicitud ordinaria de NIE mediante EX-15.
+
+### Si solicitas el NIE desde un consulado
+
+Debes seguir las instrucciones del consulado correspondiente a tu lugar de residencia. No todos utilizan el mismo sistema de cita, pago o presentación de documentos.
+
+La información publicada por un consulado de otro país puede no coincidir con la que se aplica en tu demarcación consular.
+
+## Preguntas frecuentes sobre el NIE
 
 ### ¿El NIE es lo mismo que la TIE?
 
-No. El NIE es un número de identificación personal. La TIE es una tarjeta física que acredita la situación administrativa de la persona extranjera cuando corresponde. La tarjeta puede incluir el NIE, pero ambos conceptos no son lo mismo.
+No. El NIE es un número de identificación personal, mientras que la TIE es una tarjeta física que acredita la situación administrativa de determinadas personas extranjeras en España. La TIE puede incluir el NIE.
 
-### ¿Necesito estar en España para solicitarlo?
+### ¿Puedo solicitar el NIE si estoy fuera de España?
 
-No. Si te encuentras fuera de España, puedes solicitarlo a través de la Oficina Consular española correspondiente a tu lugar de residencia.
+Sí. Puedes solicitarlo a través de la Oficina Consular española correspondiente a tu lugar de residencia. Debes consultar sus instrucciones específicas.
 
-La solicitud consular no concede un permiso para vivir o trabajar en España.
+### ¿El NIE permite vivir o trabajar en España?
+
+No. El NIE identifica a una persona extranjera, pero no concede por sí mismo autorización para residir o trabajar. Para ello pueden ser necesarios otros permisos o trámites.
+
+### ¿Cuánto cuesta solicitar el NIE?
+
+La tasa oficial de asignación de NIE a instancia del interesado es de 9,84 €, mediante el modelo 790, código 012.
+
+### ¿Cuánto tarda en concederse?
+
+El plazo legal máximo de resolución es de cinco días desde la entrada de la solicitud en el registro del órgano competente. El tiempo total puede ser mayor por las gestiones previas, como la cita o la presentación consular.
 
 ### ¿Qué ocurre si no encuentro cita previa?
 
-La disponibilidad depende de la provincia y de la oficina competente. Comprueba las instrucciones del portal oficial y consulta con la Oficina de Extranjería o Comisaría correspondiente si no aparece el trámite.
+Debes comprobar las instrucciones de la oficina competente y consultar si existe otra vía de presentación. No conviene seleccionar un procedimiento diferente sin confirmar que sirve para tu caso.
 
-No recurras a intermediarios que prometan citas garantizadas o cobren por una gestión que puedes consultar en los canales oficiales.
+Evita intermediarios que prometan citas garantizadas o cobren por acceder a un sistema oficial de citas.
 
 ### ¿El NIE caduca?
 
-El número de NIE es personal, único y permanente: no se renueva ni se asigna uno nuevo por el simple hecho de que caduque una tarjeta.
-
-Lo que sí puede tener una fecha de caducidad es el documento donde aparece, como la TIE o un certificado de registro. La renovación de esos documentos es un trámite distinto.
+El número de NIE es permanente y no se renueva. Lo que puede caducar es el documento donde aparece, como una TIE o un certificado de registro.
 
 ### ¿Puedo solicitar el NIE mediante un representante?
 
-Sí. El Ministerio del Interior admite la presentación mediante representante legal, siempre que se acredite que dispone de poder suficiente y que está expresamente facultado para presentar la solicitud.
+Sí. La solicitud puede presentarse mediante representante legal debidamente acreditado, que debe disponer de poder suficiente y estar expresamente autorizado para realizar el trámite.
 
 ## Fuentes oficiales
 
-- [Ministerio del Interior: Número de Identidad de Extranjero (NIE)](https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/ciudadanos-de-la-union-europea/numero-de-Identidad-de-extranjero-nie/index.html)
-- [Ministerio del Interior: tasas de extranjería](https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/tasas/extranjeria/)
-- [Portal oficial de cita previa de extranjería](https://icp.administracionelectronica.gob.es/)
-- [Ministerio de Asuntos Exteriores: servicios consulares](https://www.exteriores.gob.es/)
+Para comprobar los requisitos, formularios, tasas y procedimientos, consulta las siguientes fuentes:
 
-## Aviso
+- [Ministerio del Interior: Número de Identidad de Extranjero (NIE)](https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/ciudadanos-de-la-union-europea/numero-de-Identidad-de-extranjero-nie/index.html).
+- [Policía Nacional: asignación de NIE a instancia del interesado](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php/index.php).
+- [Ministerio del Interior: tasas de extranjería](https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/tasas/extranjeria/).
+- [BOE: Real Decreto 1155/2024, artículo 205](https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099).
+- [Portal oficial de cita previa de extranjería](https://icp.administracionelectronica.gob.es/).
+- [Ministerio de Asuntos Exteriores: servicios consulares](https://www.exteriores.gob.es/).
 
-Trámite Fácil es un portal informativo independiente y no pertenece al Ministerio del Interior ni a ningún organismo público. La información de esta guía es orientativa y no sustituye las instrucciones oficiales. Los requisitos, tasas y procedimientos pueden cambiar, por lo que conviene consultar siempre las fuentes oficiales antes de iniciar el trámite.
+## Aviso informativo
+
+Trámite Fácil es un portal informativo independiente y no pertenece al Ministerio del Interior, a la Policía Nacional ni a ningún organismo público.
+
+Esta guía tiene carácter orientativo y no sustituye las instrucciones de la Administración. Los requisitos y procedimientos pueden variar según la situación de la persona solicitante y la oficina competente. Antes de iniciar el trámite, comprueba siempre la información oficial.
