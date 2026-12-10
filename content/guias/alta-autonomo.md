@@ -1,141 +1,295 @@
 ---
 title: "Alta como autónomo: cómo darte de alta en Hacienda y en la Seguridad Social"
 slug: alta-autonomo
-descripcion: "Cómo darse de alta como autónomo en España: pasos, requisitos y
-  costes en 2026"
+descripcion: "Cómo darse de alta como autónomo en España: pasos, requisitos y costes en 2026"
 categoria: empleo
 fecha_publicacion: 2026-11-02
-fecha_revision: 2026-11-02
+fecha_revision: 2026-12-10
 destacada: true
 borrador: false
 ---
-Para trabajar por cuenta propia en España, por regla general, hay que realizar dos trámites ante administraciones distintas:
+Para trabajar por cuenta propia en España, con carácter general, es necesario realizar dos trámites ante administraciones diferentes:
 
-- **Alta censal en Hacienda**, mediante el modelo 036, para comunicar el inicio de la actividad económica y las obligaciones fiscales correspondientes.
-- **Alta en el Régimen Especial de Trabajadores Autónomos (RETA)**, gestionada por la Tesorería General de la Seguridad Social, para comenzar a cotizar como trabajador por cuenta propia.
+- **Alta en Hacienda:** mediante el modelo 036, para comunicar el inicio de la actividad económica y las obligaciones fiscales correspondientes.
+- **Alta en la Seguridad Social:** en el Régimen Especial de Trabajadores Autónomos (RETA), para comenzar a cotizar por la actividad por cuenta propia.
 
-Ambas altas deben estar coordinadas y reflejar la misma fecha de inicio de actividad. Deben realizarse antes de empezar a trabajar o, en los términos admitidos por la Seguridad Social, como máximo el mismo día del inicio.
+Ambos trámites deben estar coordinados y reflejar la fecha real de inicio de la actividad. El alta en Hacienda debe presentarse antes de comenzar y el alta en el RETA también debe estar tramitada antes del inicio, aunque puede solicitarse con una antelación máxima de 60 días naturales.
 
-👉 [Alta censal: Agencia Tributaria – Modelo 036](https://sede.agenciatributaria.gob.es/Sede/procedimientos/G322.shtml)
+En esta guía explicamos cómo realizar las dos altas, qué documentación necesitas, cuánto cuesta ser autónomo y qué beneficios existen para quienes empiezan una actividad.
 
-👉 [Alta en el RETA: Importass – Seguridad Social](https://portal.seg-social.gob.es/wps/wcm/connect/importass/importass_contenidos/categorias/altas%2C%2Bbajas%2By%2Bmodificaciones/altas%2By%2Bafiliacion%2Bde%2Btrabajadores/alta_trabajo_autonomo)
+**Accesos oficiales:**
 
-## Requisitos previos
+- [Agencia Tributaria: alta censal mediante el modelo 036](https://sede.agenciatributaria.gob.es/Sede/procedimientos/G322.shtml).
+- [Importass: alta en trabajo autónomo](https://portal.seg-social.gob.es/wps/wcm/connect/importass/importass_contenidos/categorias/altas%2C%2Bbajas%2By%2Bmodificaciones/altas%2By%2Bafiliacion%2Bde%2Btrabajadores/alta_trabajo_autonomo).
 
-Antes de iniciar los trámites, conviene comprobar que se cumplen las condiciones para desarrollar la actividad:
+## Requisitos para darse de alta como autónomo
 
-- **Edad:** el trámite ordinario de alta en el RETA está dirigido a personas de 18 años o más. La Ley del Estatuto del Trabajo Autónomo prohíbe que los menores de 16 años realicen trabajo autónomo, salvo la excepción legal prevista para determinados espectáculos públicos. Existen supuestos específicos para personas de 16 y 17 años, por lo que deben consultarse con la Seguridad Social antes de iniciar cualquier actividad.
-- **Autorización para trabajar:** si eres extranjero, debes disponer de la autorización que permita trabajar por cuenta propia cuando sea necesaria.
-- **Identificación electrónica:** para realizar los trámites por internet necesitarás un sistema admitido, como certificado digital, DNI electrónico o Cl@ve.
-- **Actividad económica:** debes identificar qué actividad vas a desarrollar y su epígrafe del Impuesto sobre Actividades Económicas (IAE).
-- **Código CNAE:** también debes conocer el código correspondiente de la Clasificación Nacional de Actividades Económicas.
-- **Previsión de ingresos:** tendrás que estimar los rendimientos netos que esperas obtener para determinar el tramo de cotización correspondiente.
+Antes de iniciar los trámites, conviene comprobar que se cumplen las condiciones para desarrollar una actividad por cuenta propia.
 
-La obligación de alta en el RETA se aplica, con carácter general, cuando se desarrolla una actividad económica por cuenta propia de forma personal y habitual. No existe una exención automática por cobrar menos del salario mínimo interprofesional.
+### 1. Tener la edad necesaria
+
+El trámite ordinario de alta en el RETA está dirigido a personas de **18 años o más**, según la información de la Seguridad Social.
+
+La Ley del Estatuto del Trabajo Autónomo prohíbe que los menores de 16 años realicen trabajo autónomo, salvo las condiciones excepcionales previstas para determinadas intervenciones en espectáculos públicos.
+
+No debe interpretarse esta excepción como una autorización general para que cualquier menor de edad pueda darse de alta como autónomo. Las personas menores de 18 años deben comprobar su situación jurídica antes de realizar una actividad profesional.
+
+### 2. Disponer de autorización para trabajar
+
+Las personas extranjeras deben contar con la autorización administrativa que les permita desarrollar una actividad por cuenta propia en España, cuando sea necesaria.
+
+Los requisitos pueden variar según la nacionalidad y la situación administrativa.
+
+### 3. Identificar la actividad económica
+
+Antes de presentar el modelo 036 y solicitar el alta en el RETA, debes conocer:
+
+- La actividad económica que vas a desarrollar.
+- El epígrafe correspondiente del Impuesto sobre Actividades Económicas (IAE).
+- El código CNAE de la actividad.
+- La fecha prevista de inicio.
+- El domicilio donde se desarrollará la actividad.
+
+El epígrafe del IAE identifica y clasifica la actividad. Estar incluido en un epígrafe no significa necesariamente que tengas que pagar el impuesto, ya que existen exenciones, entre ellas la aplicable con carácter general a las personas físicas.
+
+### 4. Estimar los rendimientos netos
+
+La Seguridad Social utiliza los rendimientos netos previstos para determinar el tramo de cotización correspondiente.
+
+Por eso, antes de tramitar el alta, conviene calcular cuánto esperas obtener de la actividad y qué gastos deducibles pueden influir en ese cálculo.
+
+### 5. Disponer de identificación electrónica
+
+Para realizar los trámites por internet necesitarás alguno de los sistemas de identificación admitidos, como:
+
+- Certificado digital.
+- DNI electrónico.
+- Cl@ve.
 
 ## Documentación y datos necesarios
 
-Para completar el alta pueden solicitarse los siguientes datos:
+Para completar las altas, conviene preparar la siguiente información:
 
 - DNI o NIE.
 - Número de la Seguridad Social (NUSS o NAF).
 - Fecha prevista de inicio de la actividad.
-- Domicilio donde se desarrollará la actividad.
-- Epígrafe del IAE y código CNAE.
-- Previsión de rendimientos netos mensuales.
-- Base de cotización que corresponda según los rendimientos previstos.
-- Datos de la mutua colaboradora que se seleccionará durante el trámite.
-- Número de cuenta bancaria (IBAN) para domiciliar el pago de las cuotas.
+- Domicilio fiscal y domicilio de la actividad, cuando corresponda.
+- Epígrafe del IAE.
+- Código CNAE.
+- Previsión de rendimientos netos.
+- Datos bancarios para domiciliar las cuotas.
+- Mutua colaboradora que se seleccionará durante el alta en el RETA.
+- Información sobre las obligaciones fiscales de la actividad.
 
-La Seguridad Social puede solicitar información adicional según la actividad y las circunstancias personales.
+La Agencia Tributaria y la Seguridad Social pueden solicitar datos adicionales dependiendo de la actividad y de las circunstancias personales.
 
-## Paso 1: Alta en Hacienda mediante el modelo 036
+## Paso 1. Darse de alta en Hacienda mediante el modelo 036
 
-El alta censal debe presentarse antes de iniciar la actividad económica.
+El primer trámite consiste en comunicar a la Agencia Tributaria el inicio de la actividad económica mediante la declaración censal de alta.
 
-1. Accede a la [Sede electrónica de la Agencia Tributaria](https://sede.agenciatributaria.gob.es).
-2. Busca el trámite del modelo 036 o el servicio de asistencia censal disponible para personas físicas.
-3. Identifícate mediante uno de los sistemas admitidos.
+El modelo 036 permite informar de los datos personales, fiscales y económicos necesarios para determinar las obligaciones tributarias.
+
+### Cómo presentar el modelo 036
+
+1. Accede a la [Sede Electrónica de la Agencia Tributaria](https://sede.agenciatributaria.gob.es/).
+2. Busca el trámite correspondiente al modelo 036.
+3. Identifícate mediante un sistema admitido.
 4. Introduce tus datos personales y fiscales.
-5. Indica la actividad que vas a desarrollar, su epígrafe del IAE y la fecha de inicio.
-6. Completa la información correspondiente a tus obligaciones tributarias, como el IVA y el IRPF, según tu actividad y situación.
-7. Revisa los datos y presenta la declaración.
-8. Guarda el justificante de presentación.
+5. Indica la actividad económica y su epígrafe del IAE.
+6. Comunica la fecha de inicio de la actividad.
+7. Completa los apartados correspondientes a las obligaciones tributarias.
+8. Revisa la declaración y presenta el modelo.
+9. Descarga y conserva el justificante de presentación.
 
-**Importante:** desde el 3 de febrero de 2025, el modelo 037 dejó de utilizarse como declaración censal simplificada independiente. El modelo de referencia para estas altas es el 036.
+### ¿Qué obligaciones fiscales hay que indicar?
 
-## Paso 2: Alta en el RETA mediante Importass
+Depende de la actividad que vayas a desarrollar.
 
-El alta en la Seguridad Social también debe solicitarse antes de comenzar a trabajar. Puede tramitarse con una antelación máxima de 60 días naturales respecto a la fecha de inicio.
+Entre otras cuestiones, el modelo permite comunicar:
 
-1. Accede a [Importass](https://portal.seg-social.gob.es).
-2. Busca el trámite «Alta en trabajo autónomo».
-3. Identifícate mediante uno de los sistemas admitidos.
-4. Introduce los datos de tu actividad, incluidos el IAE, el CNAE, la fecha de inicio y el domicilio profesional.
-5. Indica la previsión de rendimientos netos mensuales.
-6. Selecciona la base de cotización dentro del tramo correspondiente.
-7. Elige la mutua colaboradora y las coberturas que correspondan.
-8. Facilita la cuenta bancaria para domiciliar las cuotas.
-9. Comprueba los datos y confirma la solicitud.
-10. Guarda el justificante del alta.
+- El régimen de IVA que corresponda.
+- El régimen de determinación del rendimiento en el IRPF.
+- Las obligaciones de presentar pagos fraccionados.
+- Las obligaciones de practicar retenciones, cuando proceda.
+- Otros datos censales relacionados con la actividad.
 
-Durante el trámite también puedes solicitar los beneficios en la cuota para los que cumplas los requisitos.
+No todas las actividades tienen las mismas obligaciones. Por ejemplo, el régimen de IVA y las obligaciones de retención pueden variar según el servicio prestado, el tipo de cliente y las circunstancias del negocio.
 
-## Plazos para darse de alta
+### ¿Sigue existiendo el modelo 037?
 
-- **Hacienda:** la declaración censal de alta debe presentarse antes de iniciar la actividad.
-- **Seguridad Social:** el alta en el RETA debe solicitarse antes de comenzar. Puede tramitarse con una antelación máxima de 60 días naturales.
-- **Fecha de inicio:** las altas deben estar coordinadas para que coincidan con el comienzo de la actividad.
+No. Desde el **3 de febrero de 2025**, el modelo 037 dejó de utilizarse como declaración censal simplificada independiente.
 
-No conviene dejar estos trámites para después de empezar. Un alta fuera de plazo puede tener consecuencias económicas y afectar al acceso a determinados beneficios en la cotización.
+El modelo de referencia para comunicar el alta, las modificaciones y la baja en el censo de empresarios, profesionales y retenedores es el 036.
 
-## Costes de darse de alta como autónomo
+## Paso 2. Darse de alta en el RETA mediante Importass
 
-La presentación de los modelos de alta no tiene una tasa administrativa por sí misma. Sin embargo, una vez inscrito en el RETA, tendrás que pagar una cuota mensual a la Seguridad Social.
+El segundo trámite consiste en solicitar el alta en el Régimen Especial de Trabajadores Autónomos de la Seguridad Social.
 
-**Cuota mensual**
+La solicitud debe realizarse antes de comenzar la actividad. Puede tramitarse con una antelación máxima de 60 días naturales respecto a la fecha de inicio.
 
-El importe depende de los rendimientos netos previstos y de la base de cotización elegida dentro del tramo correspondiente. La Seguridad Social dispone de una [calculadora de cuotas para autónomos](https://portal.seg-social.gob.es/wps/portal/importass/importass/tramites/simuladorRETAPublico/inicio/).
+### Cómo realizar el alta en el RETA
 
-**Cuota reducida para nuevos autónomos**
+**Paso 1. Accede a Importass**
 
-Las personas que cumplan las condiciones pueden acceder a una cuota reducida durante los primeros 12 meses. En 2026, la cuota reducida general es de 80 euros mensuales, a la que se añade la cotización correspondiente al Mecanismo de Equidad Intergeneracional. Según la información de Importass, el importe total indicado para 2026 es de 88,64 euros mensuales.
+Entra en el portal oficial de la Tesorería General de la Seguridad Social:
 
-Puede prorrogarse durante otros 12 meses si se cumplen las condiciones de ingresos previstas legalmente. También existen requisitos específicos para acceder a este beneficio, por lo que conviene comprobarlos antes de solicitarlo.
+[Importass: alta en trabajo autónomo](https://portal.seg-social.gob.es/).
 
-Puedes consultar las condiciones actualizadas en la [Guía de trabajo autónomo de la Seguridad Social](https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/trabajo%2Bautonomo/guia).
+**Paso 2. Identifícate**
 
-## Fuentes oficiales
+Accede mediante certificado digital, DNI electrónico, Cl@ve u otro sistema admitido.
 
-- [Agencia Tributaria: modelo 036](https://sede.agenciatributaria.gob.es/Sede/procedimientos/G322.shtml)
-- [Agencia Tributaria: preguntas frecuentes sobre los modelos 036 y 037](https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/tramites-censales-relacionados-empresarios-profesionales-retenedores/preguntas-frecuentes-modelos-036-037.html)
-- [Agencia Tributaria: plazo para presentar la declaración censal](https://sede.agenciatributaria.gob.es/Sede/censos/plazo-presentacion-modelo-306-037.html)
-- [Seguridad Social: alta en trabajo autónomo](https://portal.seg-social.gob.es/wps/wcm/connect/importass/importass_contenidos/categorias/altas%2C%2Bbajas%2By%2Bmodificaciones/altas%2By%2Bafiliacion%2Bde%2Btrabajadores/alta_trabajo_autonomo)
-- [Seguridad Social: guía de trabajo autónomo](https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/trabajo%2Bautonomo/guia)
-- [BOE: Ley 20/2007, del Estatuto del Trabajo Autónomo](https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409)
+**Paso 3. Selecciona el trámite**
 
-## Preguntas frecuentes
+Busca «Alta en trabajo autónomo».
 
-### ¿En qué orden debo realizar los trámites?
+**Paso 4. Introduce los datos de la actividad**
 
-Debes coordinar las dos altas para que tengan la misma fecha de inicio. Hacienda exige presentar la declaración censal antes de comenzar la actividad y la Seguridad Social permite tramitar el alta en el RETA con hasta 60 días naturales de antelación.
+Indica la información solicitada, como el epígrafe IAE, el código CNAE, la fecha de inicio y el domicilio de la actividad.
 
-### ¿Puedo realizar los trámites por internet?
+**Paso 5. Comunica tus rendimientos previstos**
 
-Sí. La Agencia Tributaria y la Seguridad Social permiten realizar estos trámites a través de sus respectivas sedes electrónicas, utilizando los sistemas de identificación admitidos.
+Indica la previsión de rendimientos netos para determinar el tramo de cotización correspondiente.
 
-### ¿Tengo que darme de alta si gano poco dinero?
+**Paso 6. Selecciona la base de cotización**
 
-La obligación de alta en el RETA depende de las características de la actividad, especialmente de que se realice de forma personal y habitual por cuenta propia. No debes considerar que existe una exención automática por ingresar menos del salario mínimo.
+Elige una base dentro de los límites establecidos para el tramo aplicable.
+
+**Paso 7. Elige una mutua colaboradora**
+
+Durante el procedimiento tendrás que seleccionar la mutua que cubrirá las contingencias correspondientes.
+
+**Paso 8. Facilita los datos bancarios**
+
+Introduce la cuenta en la que se domiciliarán las cuotas mensuales.
+
+**Paso 9. Comprueba los beneficios aplicables**
+
+Si cumples los requisitos, puedes solicitar la aplicación de la cuota reducida u otros beneficios en la cotización.
+
+**Paso 10. Presenta la solicitud**
+
+Revisa toda la información, confirma el alta y guarda el justificante.
+
+## Plazos para darse de alta como autónomo
+
+Es importante coordinar las dos declaraciones para que reflejen la misma fecha real de inicio de actividad.
+
+| Trámite | Plazo general |
+| ------------------------------------- | ------------------------------ |
+| Alta en Hacienda, modelo 036 | Antes de iniciar la actividad |
+| Alta en el RETA | Antes de comenzar la actividad |
+| Antelación máxima del alta en el RETA | 60 días naturales |
+
+No conviene esperar a emitir la primera factura para realizar los trámites.
+
+Si empiezas a trabajar sin haber comunicado el alta en la Seguridad Social, se puede considerar que te has dado de alta fuera de plazo.
+
+Esto puede provocar el pago de cuotas correspondientes al período anterior, recargos y la pérdida de determinados beneficios en la cotización.
+
+## Cuánto cuesta darse de alta como autónomo
+
+Presentar el modelo 036 y solicitar el alta en el RETA no implica, por sí mismo, pagar una tasa administrativa por realizar esos trámites.
+
+Sin embargo, una vez que comienzas a cotizar como autónomo, tendrás que abonar una cuota mensual a la Seguridad Social.
+
+### Cómo se calcula la cuota de autónomos
+
+Desde la implantación del sistema de cotización por rendimientos, la cuota depende de los rendimientos netos previstos y de la base de cotización elegida dentro del tramo correspondiente.
+
+Para calcularla se tienen en cuenta, entre otros aspectos:
+
+- Los rendimientos netos de la actividad.
+- Las deducciones aplicables según la normativa.
+- El tramo de cotización correspondiente.
+- La base elegida dentro de los límites permitidos.
+- Los tipos de cotización vigentes.
+
+La cuota puede variar durante el año si cambian tus previsiones de ingresos. También puede producirse una regularización cuando la Seguridad Social dispone de los datos definitivos de rendimientos.
+
+Puedes calcular una estimación con la herramienta oficial:
+
+[Calculadora de cuotas para autónomos 2026](https://portal.seg-social.gob.es/wps/portal/importass/importass/tramites/simuladorRETAPublico/inicio/).
+
+### Cuota reducida para nuevos autónomos en 2026
+
+Las personas que comienzan una actividad por cuenta propia pueden acceder a una cuota reducida si cumplen las condiciones legales.
+
+En 2026, la información publicada por Importass establece:
+
+- **Cuota reducida mensual:** 80 €.
+- **Cotización adicional por el MEI:** 0,9 %.
+- **Importe total indicado:** 88,64 € al mes.
+- **Duración inicial:** 12 meses naturales completos.
+
+Con carácter general, se puede acceder a este beneficio si se causa alta inicial en el RETA o no se ha estado de alta en ese régimen durante los dos años inmediatamente anteriores. Si ya se disfrutó anteriormente de esta reducción, el período exigido puede ser de tres años.
+
+La cuota reducida puede prolongarse durante otros 12 meses si se cumplen los requisitos económicos establecidos, entre ellos que los rendimientos netos anuales previstos sean inferiores al salario mínimo interprofesional correspondiente.
+
+Existen condiciones y particularidades para determinados colectivos. Antes de solicitar el beneficio, comprueba los requisitos vigentes en Importass.
+
+Más información: [Seguridad Social: guía de trabajo autónomo](https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/trabajo%2Bautonomo/guia).
+
+## Qué obligaciones tienes después de darte de alta
+
+El alta como autónomo no termina con la presentación de los dos formularios. Una vez iniciada la actividad, hay que cumplir las obligaciones fiscales y de Seguridad Social que correspondan.
+
+Entre las más habituales se encuentran:
+
+- Presentar las declaraciones de IVA cuando la actividad esté sujeta a esta obligación.
+- Realizar los pagos fraccionados del IRPF cuando proceda.
+- Presentar las declaraciones anuales correspondientes.
+- Emitir facturas conforme a la normativa.
+- Llevar los libros y registros fiscales exigidos.
+- Pagar las cuotas de autónomos.
+- Comunicar los cambios de actividad, domicilio o datos censales dentro de los plazos aplicables.
+
+Las obligaciones concretas dependen de la actividad, del régimen fiscal y de las circunstancias de cada persona.
+
+## Preguntas frecuentes sobre el alta de autónomos
+
+### ¿Tengo que darme de alta primero en Hacienda o en la Seguridad Social?
+
+Ambos trámites deben coordinarse para que reflejen la fecha real de inicio. El modelo 036 debe presentarse antes de empezar y el alta en el RETA también debe estar tramitada antes de iniciar la actividad. La Seguridad Social permite solicitarla con hasta 60 días de antelación.
+
+### ¿Puedo realizar las dos altas por internet?
+
+Sí. La Agencia Tributaria permite presentar el modelo 036 desde su sede electrónica y la Seguridad Social ofrece el alta en el RETA mediante Importass.
+
+### ¿Puedo darme de alta como autónomo si gano poco dinero?
+
+La obligación de alta en el RETA depende de las características de la actividad y de su realización personal y habitual por cuenta propia.
+
+No existe una exención automática por ingresar menos del salario mínimo interprofesional. La Seguridad Social indica que la obligación se aplica con independencia de los ingresos que genere la actividad.
+
+### ¿Tengo que pagar el Impuesto sobre Actividades Económicas?
+
+No necesariamente. El epígrafe del IAE sirve para clasificar la actividad, pero las personas físicas están exentas, con carácter general, del pago del impuesto. Esto no elimina la obligación de comunicar la actividad mediante el modelo censal correspondiente.
+
+### ¿Qué ocurre si ya he empezado a trabajar y todavía no estoy dado de alta?
+
+Debes regularizar la situación cuanto antes. La Seguridad Social puede considerar el alta fuera de plazo y exigir las cuotas correspondientes, además de aplicar los recargos o consecuencias que procedan.
+
+### ¿Puedo cambiar mi cuota si aumentan o disminuyen mis ingresos?
+
+Sí. Puedes modificar la base de cotización durante el año dentro de los plazos establecidos. Posteriormente, la Seguridad Social puede regularizar las cuotas en función de los rendimientos definitivos.
 
 ### ¿Qué ocurre si voy a contratar trabajadores?
 
 Si vas a contratar personal, tendrás que realizar trámites adicionales como empleador. Entre ellos pueden estar la inscripción de la empresa en la Seguridad Social, la obtención de un código de cuenta de cotización y la gestión de las altas de los trabajadores antes de que comiencen a prestar servicios.
 
-### ¿Tengo que comunicar los cambios en mi actividad?
+## Fuentes oficiales
 
-Sí. Si cambian los datos declarados, las obligaciones fiscales o las circunstancias de tu actividad, debes comunicar las modificaciones a los organismos correspondientes dentro de los plazos establecidos.
+- [Agencia Tributaria: modelo 036](https://sede.agenciatributaria.gob.es/Sede/procedimientos/G322.shtml).
+- [Agencia Tributaria: preguntas frecuentes sobre los modelos 036 y 037](https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/tramites-censales-relacionados-empresarios-profesionales-retenedores/preguntas-frecuentes-modelos-036-037.html).
+- [Agencia Tributaria: plazo para presentar la declaración censal](https://sede.agenciatributaria.gob.es/Sede/censos/plazo-presentacion-modelo-306-037.html).
+- [Seguridad Social: alta en trabajo autónomo](https://portal.seg-social.gob.es/wps/wcm/connect/importass/importass_contenidos/categorias/altas%2C%2Bbajas%2By%2Bmodificaciones/altas%2By%2Bafiliacion%2Bde%2Btrabajadores/alta_trabajo_autonomo).
+- [Seguridad Social: guía de trabajo autónomo](https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/trabajo%2Bautonomo/guia).
+- [Seguridad Social: calculadora de cuotas para autónomos](https://portal.seg-social.gob.es/wps/portal/importass/importass/tramites/simuladorRETAPublico/inicio/).
+- [BOE: Ley 20/2007, del Estatuto del Trabajo Autónomo](https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409).
 
-## Aviso
+## Aviso informativo
 
-Trámite Fácil es un portal informativo independiente y no sustituye a la Agencia Tributaria ni a la Seguridad Social. Los requisitos, procedimientos, cuotas y beneficios pueden cambiar. Comprueba siempre la información vigente en las fuentes oficiales antes de realizar los trámites.
+Trámite Fácil es un portal informativo independiente y no está vinculado a la Agencia Tributaria ni a la Seguridad Social.
+
+Esta guía tiene carácter orientativo y no sustituye al asesoramiento fiscal, laboral o profesional. Los requisitos, cuotas, beneficios y procedimientos pueden cambiar. Comprueba siempre la información vigente en las fuentes oficiales antes de iniciar una actividad.
