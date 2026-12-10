@@ -6,7 +6,7 @@ descripcion: >-
   ayuda con cita previa y fechas de la última campaña.
 categoria: hacienda-impuestos
 fecha_publicacion: 2026-11-06
-fecha_revision: 2026-11-06
+fecha_revision: 2026-12-10
 destacada: false
 borrador: false
 ---
