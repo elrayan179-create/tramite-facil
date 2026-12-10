@@ -7,7 +7,7 @@ descripcion: >-
   Educación, quién puede pedirlas y cómo se solicitan.
 categoria: ayudas-prestaciones
 fecha_publicacion: 2026-10-31
-fecha_revision: 2026-11-28
+fecha_revision: 2026-12-12
 destacada: true
 borrador: false
 ---
