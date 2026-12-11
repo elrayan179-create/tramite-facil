@@ -1,5 +1,7 @@
 ---
-title: "Cambio de titularidad de un vehículo: requisitos y cómo tramitarlo"
+title: >-
+  Cambio de titularidad de un vehículo en Murcia: requisitos, impuestos, precio
+  y pasos
 slug: cambio-titularidad-vehiculo
 descripcion: >-
   Guía para cambiar la titularidad de un coche en la DGT tras una compraventa:
