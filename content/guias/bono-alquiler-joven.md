@@ -8,7 +8,7 @@ descripcion: >-
   autónoma y cómo solicitarlo.
 categoria: ayudas-prestaciones
 fecha_publicacion: 2026-11-11
-fecha_revision: 2026-12-12
+fecha_revision: 2026-12-11
 destacada: false
 borrador: false
 ---
