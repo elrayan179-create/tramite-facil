@@ -10,236 +10,358 @@ fecha_revision: 2026-12-10
 destacada: false
 borrador: false
 ---
-Cuando compras un vehículo de segunda mano a un particular, debes realizar el cambio de titularidad ante la Dirección General de Tráfico (DGT) para que figure a tu nombre en el Registro de Vehículos.
+# Cambio de titularidad de un vehículo en Murcia: requisitos, impuestos, precio y pasos
 
-El comprador es el responsable de realizar este trámite en un plazo máximo de **30 días desde la firma del contrato de compraventa**.
+Comprar un coche o una moto de segunda mano implica algo más que firmar un contrato y entregar el dinero. Para que el vehículo pase a nombre del comprador, hay que liquidar los impuestos correspondientes y tramitar el cambio de titularidad ante la Dirección General de Tráfico (DGT).
 
-Aunque el contrato acredita la operación entre comprador y vendedor, es importante completar la transferencia administrativa. Así se actualizan los datos del vehículo y se evitan problemas relacionados con notificaciones, sanciones y responsabilidades.
+En la Región de Murcia, cuando compras un vehículo usado a un particular, normalmente debes pagar el Impuesto sobre Transmisiones Patrimoniales (ITP) mediante el modelo 620 antes de completar la transferencia.
 
-En esta guía explicamos cómo realizar el cambio de titularidad, qué documentación necesitas, cuánto cuesta y qué debes comprobar antes de comprar un vehículo usado.
+En esta guía explicamos cómo realizar el trámite, qué documentos necesitas, cuánto cuesta y qué debes comprobar para evitar problemas después de la compra.
 
-**Acceso oficial:** [DGT: transferencia o cambio de titularidad de un vehículo](https://sede.dgt.gob.es/es/vehiculos/transferencias-de-vehiculos/).
+**Importante: antes de entregar el dinero, solicita un informe de la DGT.** Puede ayudarte a detectar embargos, precintos, reservas de dominio y otras limitaciones que dificulten la transferencia.
 
-## 1. Requisitos antes de cambiar el titular del vehículo
+## 1. Antes de comprar: comprueba el vehículo
 
-Antes de presentar la solicitud, comprueba que el vehículo puede transferirse.
+Antes de pagar una señal o el precio completo, comprueba que el vehículo puede transmitirse y que no existen problemas administrativos.
 
-La DGT establece varias condiciones:
+La DGT permite consultar la situación de un vehículo mediante sus informes.
 
-- **Alta administrativa:** el vehículo debe estar de alta. Si está de baja temporal, el vendedor debe tramitar el alta antes de realizar la transferencia.
-- **Impuesto de circulación:** debe estar abonado el Impuesto sobre Vehículos de Tracción Mecánica (IVTM) del año anterior.
-- **Sanciones:** deben estar pagadas las sanciones impuestas por infracciones relacionadas con el vehículo que impidan realizar la transferencia.
-- **Reserva de dominio:** debe estar cancelada, salvo que se cumplan las condiciones para la subrogación de la deuda o exista el consentimiento correspondiente de la entidad financiera.
-- **Embargos y precintos:** pueden existir limitaciones que deben comprobarse antes de comprar. En determinados casos es posible transferir el vehículo si el comprador acredita que conoce la situación.
+### Qué debes comprobar
 
-### ¿Cómo comprobar si un vehículo tiene cargas?
+- **Titularidad:** confirma que quien vende el vehículo es su titular o está autorizado para realizar la operación.
+- **Cargas y limitaciones:** revisa si existen embargos, precintos o reservas de dominio.
+- **Impuesto de circulación:** comprueba que está abonado el IVTM del año anterior al de la transferencia.
+- **ITV:** verifica que está vigente y que los datos de la ficha técnica coinciden con el vehículo.
+- **Documentación:** comprueba la matrícula, el permiso de circulación y la tarjeta ITV.
+- **Estado mecánico:** revisa el funcionamiento del vehículo y, si es posible, solicita una inspección independiente.
 
-Antes de cerrar la compraventa, es recomendable solicitar un informe del vehículo a la DGT.
+### Cómo solicitar el informe de la DGT
 
-El informe reducido permite comprobar si existen incidencias administrativas que puedan afectar a la transferencia.
+Puedes consultar los datos administrativos del vehículo desde la Sede Electrónica de la DGT.
 
-Si aparece alguna señal de advertencia, puedes solicitar un informe detallado para conocer el motivo y comprobar las cargas, limitaciones y otros datos del vehículo.
+| Informe | Información |
+| -------- | -------------------------------------------------------------------------------------------- |
+| Reducido | Información básica e incidencias que pueden impedir la transferencia. |
+| Completo | Titularidad, historial de ITV, kilometraje, cargas y otros datos administrativos y técnicos. |
 
-**Acceso:** [DGT: informe de un vehículo](https://sede.dgt.gob.es/es/vehiculos/informacion-de-vehiculos/informe-de-un-vehiculo/).
+El informe reducido es gratuito y el completo tiene un coste de **8,67 €**.
 
-### Diferencia entre embargo, precinto y reserva de dominio
+**Acceso oficial:** [https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/informe-de-un-vehiculo/](https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/informe-de-un-vehiculo/)
 
-No todas las cargas tienen las mismas consecuencias:
+### Lista de comprobación antes de entregar el dinero
 
-- **Embargo:** puede realizarse la transferencia si el comprador firma un documento en el que reconoce que conoce la existencia del embargo, o si queda reflejado claramente en el contrato.
-- **Precinto:** también puede realizarse la transferencia si se acredita que el comprador conoce la situación. Sin embargo, no podrá expedirse el permiso de circulación mientras siga vigente el precinto y no se podrá circular con el vehículo.
-- **Reserva de dominio:** normalmente impide realizar la transferencia hasta que se cancele en el Registro de Bienes Muebles o se tramite la subrogación de la deuda en las condiciones admitidas.
+- He comprobado la identidad del vendedor.
+- He solicitado el informe de la DGT.
+- He revisado si existen embargos, precintos o reservas de dominio.
+- He comprobado el IVTM del año anterior.
+- He revisado la ITV.
+- He comprobado el permiso de circulación y la ficha técnica.
+- Tengo preparado el contrato de compraventa.
 
-No compres un vehículo con cargas sin conocer previamente sus consecuencias.
+Si aparece una carga o limitación, no des por hecho que podrás realizar la transferencia inmediatamente. Averigua cómo se puede resolver antes de continuar con la operación.
 
-## 2. Documentación necesaria
+## 2. Qué impuestos hay que pagar en Murcia
 
-Para realizar una transferencia ordinaria de un vehículo comprado a un particular, normalmente necesitarás:
+El impuesto depende de quién vende el vehículo y del tipo de transmisión.
 
-- DNI, NIE u otro documento oficial de identificación admitido.
-- Contrato de compraventa firmado por comprador y vendedor en todas sus hojas.
-- Justificante del pago, exención o no sujeción del Impuesto sobre Transmisiones Patrimoniales (ITP), mediante el modelo 620 o 621 según corresponda.
+### Compra a un particular: modelo 620
+
+Cuando compras un vehículo usado a una persona particular, la operación está sujeta al Impuesto sobre Transmisiones Patrimoniales (ITP).
+
+En la Región de Murcia, se utiliza el **modelo 620** de la Agencia Tributaria de la Región de Murcia.
+
+Como regla general, el tipo aplicable es del **4 %**.
+
+No obstante, existen cuotas específicas para determinados vehículos con más de doce años de antigüedad.
+
+### Cuotas para vehículos de más de doce años
+
+La normativa murciana establece estas cuotas según la cilindrada:
+
+| Cilindrada | Cuota de ITP |
+| ----------------------------- | ------------ |
+| Hasta 1.000 cc, incluidos | 0 € |
+| Más de 1.000 y hasta 1.500 cc | 30 € |
+| Más de 1.500 y hasta 2.000 cc | 50 € |
+| Más de 2.000 cc | 75 € |
+
+En el supuesto de cuota cero, la normativa establece que no existe obligación de presentar la autoliquidación.
+
+Estas cuotas están reguladas en el artículo 6.10 del Decreto Legislativo 1/2010, de 5 de noviembre, de la Región de Murcia.
+
+**Consulta oficial:**  
+[https://agenciatributaria.carm.es/](https://agenciatributaria.carm.es/)
+
+**Normativa:** [https://www.boe.es/buscar/act.php?id=BOE-A-2011-10542](https://www.boe.es/buscar/act.php?id=BOE-A-2011-10542)
+
+**Importante:** no calcules el impuesto automáticamente sobre el precio anunciado. La base imponible debe determinarse conforme a las reglas fiscales aplicables al vehículo. Comprueba el valor correspondiente antes de realizar el pago.
+
+### Compra a un concesionario o profesional
+
+Si compras el vehículo a una empresa o profesional que actúa dentro de su actividad y la operación está sujeta a IVA, normalmente recibirás una factura y no tendrás que liquidar el ITP por esa misma compraventa.
+
+Conserva la factura para aportarla en el trámite de la DGT.
+
+### Herencias y donaciones
+
+Las herencias y donaciones no son compraventas ordinarias.
+
+En estos casos puede corresponder el Impuesto sobre Sucesiones y Donaciones. También será necesario presentar la documentación que acredite la donación o la adjudicación hereditaria.
+
+No utilices automáticamente el procedimiento del modelo 620 para estos supuestos.
+
+## 3. Qué documentos necesitas
+
+Antes de iniciar la transferencia, prepara la siguiente documentación:
+
+**Del comprador:**
+
+- DNI, NIE o documento de identificación válido.
+- Solicitud oficial de cambio de titularidad.
+- Contrato de compraventa.
+- Justificante del ITP, cuando corresponda.
 - Justificante del pago de la tasa de la DGT.
-- Solicitud oficial de cambio de titularidad cuando se tramite presencialmente.
 
-Si el vendedor es una empresa o un profesional que actúa en el ejercicio de su actividad, normalmente se aportará la factura correspondiente en lugar del contrato de compraventa y no se liquida el ITP propio de una compraventa entre particulares cuando la operación está sujeta a IVA.
+**Del vendedor:**
 
-La documentación puede variar en situaciones especiales, como herencias, donaciones, separaciones o vehículos procedentes del extranjero.
+- Documento de identificación.
+- Firma del contrato de compraventa.
+- Documentación necesaria para acreditar la transmisión.
 
-## 3. Formas de realizar el cambio de titularidad
+**Del vehículo:**
 
-Puedes realizar la transferencia por dos vías principales.
+- Permiso de circulación.
+- Tarjeta de inspección técnica (ficha ITV).
+- Información o justificante necesario para acreditar que el IVTM del año anterior está abonado.
 
-### Opción 1. Por internet
+La DGT puede solicitar documentación adicional según las circunstancias de la operación.
 
-Puedes tramitar el cambio de titularidad desde la sede electrónica de la DGT.
+## 4. Cómo cambiar la titularidad paso a paso
 
-Para acceder necesitarás alguno de los sistemas de identificación admitidos:
+En una compraventa entre particulares en Murcia, el procedimiento habitual consta de dos gestiones: liquidar el impuesto autonómico y solicitar la transferencia en la DGT.
 
-- Certificado digital.
-- DNI electrónico.
-- Cl@ve.
+### Paso 1. Firmar el contrato de compraventa
 
-El procedimiento permite completar la solicitud, adjuntar la documentación y pagar la tasa correspondiente.
+El contrato debe incluir:
 
-Una vez presentada, recibirás un justificante de registro. Si la DGT necesita documentación adicional o alguna aclaración, puede ponerse en contacto contigo para solicitarla.
+- Nombre y apellidos del comprador y del vendedor.
+- DNI, NIE o documento de identificación.
+- Marca y modelo del vehículo.
+- Matrícula y número de bastidor.
+- Precio de compraventa.
+- Fecha y hora de la operación.
+- Firma de ambas partes.
 
-Cuando se compruebe y complete la transferencia, la DGT enviará la documentación del vehículo a tu nombre al domicilio indicado.
+Cada persona debe conservar una copia firmada.
 
-**Acceso:** [Sede electrónica de la DGT](https://sede.dgt.gob.es/es/vehiculos/transferencias-de-vehiculos/).
+Es recomendable dejar constancia del estado del vehículo y de cualquier circunstancia relevante que ambas partes hayan acordado.
 
-### Opción 2. Presencialmente
+### Paso 2. Liquidar el ITP en Murcia
 
-También puedes acudir a una Jefatura u Oficina de Tráfico solicitando cita previa.
+Si compras el vehículo a un particular, accede a la sede electrónica de la Agencia Tributaria de la Región de Murcia y busca el trámite del modelo 620.
 
-Para realizar el trámite necesitarás llevar la documentación correspondiente, incluido el impreso oficial de cambio de titularidad y el justificante del impuesto.
+Generalmente tendrás que:
 
-La atención presencial para este procedimiento está reservada a particulares. Las empresas y personas jurídicas deben realizar sus trámites electrónicamente.
+1. Identificar al comprador y al vendedor.
+2. Introducir los datos del vehículo.
+3. Determinar la base imponible.
+4. Calcular el impuesto correspondiente.
+5. Presentar la autoliquidación y realizar el pago cuando proceda.
+6. Guardar el justificante.
 
-**Acceso:** [Cita previa de la DGT](https://sede.dgt.gob.es/es/otros-tramites/cita-previa/).
+Recuerda que el ITP y la tasa de Tráfico son pagos diferentes.
 
-## 4. Pasos para cambiar la titularidad por internet
+### Paso 3. Pagar la tasa de la DGT
 
-Si dispones de identificación electrónica y tienes preparada la documentación, puedes seguir estos pasos:
+Para una transferencia ordinaria de un vehículo, la tasa de la DGT es de **55,70 €**.
 
-1. **Firma el contrato de compraventa:** comprador y vendedor deben firmarlo en todas sus hojas. Conserva una copia.
-2. **Comprueba el estado del vehículo:** solicita el informe de la DGT y revisa que no existan limitaciones que impidan la transferencia.
-3. **Liquida el ITP:** si compras el vehículo a un particular, presenta el modelo 620 o 621 ante la administración tributaria de tu comunidad autónoma, cuando corresponda.
-4. **Accede a la sede electrónica:** entra en el apartado de transferencias de vehículos de la DGT.
-5. **Identifícate:** utiliza certificado digital, DNI electrónico o Cl@ve.
-6. **Rellena la solicitud:** introduce los datos del comprador, del vendedor y del vehículo.
-7. **Adjunta la documentación:** incorpora el contrato de compraventa y el justificante del pago, exención o no sujeción del ITP.
-8. **Abona la tasa:** paga la tasa correspondiente si todavía no la has adquirido.
-9. **Presenta la solicitud:** comprueba los datos y guarda el justificante de registro.
-10. **Recibe la documentación:** una vez revisada y completada la transferencia, la DGT enviará el permiso de circulación actualizado al domicilio indicado.
+Para los ciclomotores, la tasa es de **27,85 €**.
 
-El nuevo permiso de circulación solamente será válido si el vehículo tiene la ITV en vigor.
+Comprueba el importe actualizado en la sede electrónica antes de realizar el pago.
 
-## 5. Cuánto cuesta cambiar la titularidad en 2026
+### Paso 4. Presentar la solicitud de transferencia
 
-El coste de una transferencia ordinaria suele incluir la tasa de la DGT y, cuando corresponda, el Impuesto sobre Transmisiones Patrimoniales.
+Puedes realizar el cambio de titularidad por internet o presencialmente.
 
-### Tasa de la DGT
+**Por internet:**
 
-&lt;text weight="medium"&gt;Importes de las tasas oficiales consultadas:&lt;/text&gt;
+1. Accede a la Sede Electrónica de la DGT.
+2. Busca el trámite de cambio de titularidad de vehículos.
+3. Identifícate mediante certificado digital, DNI electrónico o Cl@ve.
+4. Rellena la solicitud.
+5. Adjunta el contrato y los justificantes correspondientes.
+6. Envía la solicitud y conserva el resguardo.
 
-| Tipo de vehículo | Tasa | Importe |
-| ------------------------------------ | ---- | ------- |
-| Turismo y otros vehículos ordinarios | 1.5 | 55,70 € |
-| Ciclomotor | 1.2 | 27,85 € |
+**Presencialmente:**
 
-La tasa debe abonarse para completar el procedimiento. Puedes pagarla durante la solicitud electrónica o adquirirla previamente por los canales habilitados.
+1. Solicita cita previa en una Jefatura u Oficina de Tráfico.
+2. Lleva la documentación preparada.
+3. Presenta la solicitud y los justificantes.
+4. Aporta cualquier documento adicional que te soliciten.
 
-### Impuesto sobre Transmisiones Patrimoniales (ITP)
+**Acceso oficial:** [https://sede.dgt.gob.es/](https://sede.dgt.gob.es/)
 
-Cuando compras un vehículo usado a un particular, normalmente debes liquidar el ITP.
+### Paso 5. Comprueba que la transferencia se ha completado
 
-El importe depende de la comunidad autónoma donde resida habitualmente el comprador y de las reglas de valoración aplicables al vehículo.
+Una vez realizado el trámite, comprueba que el cambio de titularidad se ha completado correctamente.
 
-Por ejemplo, en la Región de Murcia la Agencia Tributaria autonómica establece, con carácter general, un tipo del 4 % para transmisiones de vehículos, con cuotas específicas para determinados vehículos de más de 12 años.
+Conserva el justificante de la transferencia, el contrato de compraventa y los documentos fiscales.
 
-En otras comunidades pueden aplicarse tipos y reglas diferentes.
+Antes de circular, comprueba que el vehículo tiene la ITV en vigor y el seguro obligatorio correspondiente.
 
-Si compras el vehículo a una empresa o profesional que actúa en el ejercicio de su actividad, normalmente se aporta la factura correspondiente en lugar de liquidar el ITP de una compraventa entre particulares.
+## 5. Qué debe hacer el vendedor
 
-**Consulta oficial:** [Agencia Tributaria de la Región de Murcia: compraventa de vehículos usados](https://agenciatributaria.carm.es/es/contribuyentes/informacion-tributaria/compraventa-de-vehiculo-usado).
+El vendedor también debe realizar una gestión importante: comunicar la venta del vehículo a la DGT.
 
-Para conocer el importe que te corresponde, consulta siempre la administración tributaria de tu comunidad autónoma.
+La **notificación de venta** permite dejar constancia de que el vehículo se ha transmitido a otra persona. Es recomendable realizarla cuanto antes para evitar problemas si el comprador tarda en completar el cambio de titularidad.
 
-## 6. Plazos para realizar el cambio de titularidad
+Para realizarla, normalmente necesitará:
 
-Estos son los principales plazos que debes tener en cuenta:
+- Identificación del vendedor.
+- Datos del vehículo.
+- Contrato de compraventa o documento que acredite la transmisión.
+- Pago de la tasa correspondiente.
 
-| Gestión | Plazo |
-| -------------------------------------- | ------------------------------------------------------------------- |
-| Cambio de titularidad por el comprador | Máximo de 30 días desde la firma del contrato |
-| Notificación de venta por el vendedor | La DGT recomienda realizarla inmediatamente después de la operación |
-| Envío del nuevo permiso por internet | Después de comprobar y completar la transferencia |
+La tasa de notificación de venta es de **8,67 €**.
 
-No dejes pasar los 30 días aunque ya hayas pagado el vehículo y tengas el contrato firmado.
+La notificación de venta no sustituye al cambio de titularidad: son dos trámites diferentes.
 
-Si la solicitud contiene errores o falta documentación, la DGT puede requerir que se subsane.
+**Consejo:** conserva una copia del contrato y el justificante de la notificación.
 
-## 7. Qué debe hacer el vendedor después de vender el vehículo
+## 6. Qué ocurre si el vehículo tiene embargo, precinto o reserva de dominio
 
-El vendedor también debe tomar precauciones después de entregar el vehículo.
+No todas las incidencias tienen las mismas consecuencias. Por eso es importante comprobarlas antes de comprar.
 
-La DGT recomienda realizar la **notificación de venta inmediatamente después de formalizar la operación**.
+### Embargo
 
-Esta comunicación permite dejar constancia de que el vehículo se ha vendido, especialmente si el comprador todavía no ha completado el cambio de titularidad.
+Un embargo es una medida que afecta al vehículo por una deuda o un procedimiento.
 
-El vendedor debe conservar:
+La existencia de un embargo no impide necesariamente realizar la transferencia. Sin embargo, debe comunicarse al comprador y este debe conocer las consecuencias de adquirir el vehículo en esa situación.
 
-- Una copia del contrato de compraventa.
-- El justificante de la notificación de venta.
-- La documentación relacionada con la operación.
+Antes de continuar, solicita información sobre la deuda y comprueba las condiciones aplicables.
 
-La notificación de venta no sustituye al cambio de titularidad que debe realizar el comprador.
+### Precinto
 
-**Acceso:** [DGT: notificación de venta de un vehículo](https://sede.dgt.gob.es/es/vehiculos/notificacion-de-venta/).
+El precinto es una limitación administrativa o judicial que puede impedir disponer del vehículo.
 
-## 8. Preguntas frecuentes sobre el cambio de titularidad
+La transferencia puede estar sujeta a condiciones especiales. Aunque pueda tramitarse en determinados supuestos, mientras el precinto siga vigente no se expedirá el permiso de circulación y el vehículo no podrá circular.
 
-### ¿Cuánto tiempo tengo para poner el coche a mi nombre?
+Consulta con la DGT antes de cerrar la operación.
 
-El comprador dispone de un plazo máximo de 30 días desde la firma del contrato de compraventa para realizar el cambio de titularidad ante la DGT.
+### Reserva de dominio
 
-### ¿Puedo hacer todo el trámite desde casa?
+La reserva de dominio suele aparecer cuando el vehículo se ha financiado y la entidad financiera mantiene una limitación hasta que se cumplen las condiciones del préstamo.
 
-Sí. La transferencia ordinaria puede realizarse por internet si dispones de un sistema de identificación electrónica admitido y tienes preparada la documentación necesaria.
+Aunque el propietario haya terminado de pagar las cuotas, la reserva puede seguir apareciendo si no se ha cancelado registralmente.
+
+Antes de comprar:
+
+1. Comprueba si aparece una reserva de dominio.
+2. Solicita al vendedor la documentación de cancelación.
+3. Verifica que la cancelación se ha inscrito correctamente.
+4. No des por hecho que la transferencia podrá realizarse hasta que se haya resuelto la limitación.
+
+## 7. Cuánto cuesta cambiar la titularidad en Murcia
+
+El coste depende del tipo de vehículo, de su antigüedad y de la operación realizada.
+
+### Tasas e impuestos habituales
+
+| Concepto | Importe |
+| ------------------------------------------------- | -------------- |
+| Transferencia ordinaria DGT | 55,70 € |
+| Transferencia de ciclomotor | 27,85 € |
+| Informe completo DGT | 8,67 € |
+| Notificación de venta | 8,67 € |
+| ITP general en Murcia | 4 % |
+| ITP para determinados vehículos de más de 12 años | Entre 0 y 75 € |
+
+El informe y la notificación de venta tienen el mismo importe porque corresponden a trámites diferentes con una tasa de 8,67 €.
+
+Los importes de las tasas deben comprobarse de nuevo antes de realizar el pago, por si se han actualizado.
+
+### Ejemplo práctico: comprar un coche por 8.000 €
+
+Imaginemos una compraventa entre particulares en Murcia con estas condiciones:
+
+- Precio del vehículo: 8.000 €.
+- Antigüedad: menos de doce años.
+- Base imponible del ITP: 8.000 €.
+- Tipo aplicable: 4 %.
+- Tasa ordinaria de la DGT: 55,70 €.
+
+El cálculo sería:
+
+| Concepto | Importe |
+| ------------------------------ | -------------- |
+| Precio del coche | 8.000 € |
+| ITP (4 %) | 320 € |
+| Tasa DGT | 55,70 € |
+| **Total de impuestos y tasas** | **375,70 €** |
+| **Coste total de compra** | **8.375,70 €** |
+
+Este ejemplo presupone que los 8.000 € coinciden con la base imponible aplicable. El valor fiscal puede ser distinto del precio pactado.
+
+No incluye seguro, reparaciones, transporte ni posibles gastos de gestoría.
+
+## 8. Plazos que debes tener en cuenta
+
+### Plazo para el cambio de titularidad
+
+El comprador dispone de **30 días desde la firma del contrato** para solicitar el cambio de titularidad ante la DGT.
+
+No conviene esperar al último momento.
+
+### Plazo para liquidar el ITP
+
+El modelo 620 tiene su propio plazo de presentación ante la Agencia Tributaria de la Región de Murcia. Consulta el plazo aplicable en la ficha oficial del procedimiento.
+
+No confundas este plazo con el de la transferencia ante Tráfico.
+
+### Tiempo de resolución
+
+El tiempo que tarda la Administración en completar el trámite puede variar según la documentación presentada y las posibles incidencias.
+
+Si falta algún documento, la transferencia puede retrasarse.
+
+## 9. Preguntas frecuentes
 
 ### ¿Quién paga el cambio de titularidad?
 
-Normalmente, el comprador se encarga de pagar la tasa de la DGT y el ITP cuando corresponda.
+En una compraventa ordinaria entre particulares, el comprador suele encargarse del ITP y de la tasa de transferencia, salvo que ambas partes acuerden otra distribución de los gastos.
 
-No obstante, comprador y vendedor pueden acordar cómo repartir los gastos de la operación.
+### ¿Es obligatorio acudir a una gestoría?
 
-### ¿Qué ocurre si no cambio el titular del vehículo?
+No. El comprador y el vendedor pueden realizar directamente las gestiones ante la Agencia Tributaria de Murcia y la DGT. Contratar una gestoría es opcional.
 
-El vehículo seguirá figurando a nombre del antiguo titular en el Registro de Vehículos de la DGT hasta que se complete la transferencia.
+### ¿Se puede transferir un vehículo con embargo?
 
-Esto puede ocasionar problemas con las notificaciones administrativas y las sanciones relacionadas con el vehículo.
+En determinados casos sí, pero el comprador debe conocer la situación y las consecuencias del embargo. Es recomendable consultar la DGT antes de completar la compra.
 
-El vendedor puede protegerse realizando la notificación de venta, mientras que el comprador debe completar el cambio de titularidad dentro del plazo correspondiente.
+### ¿Qué ocurre si el comprador no cambia el titular?
 
-### ¿Puedo transferir un coche con multas pendientes?
+El vendedor puede seguir teniendo problemas relacionados con el vehículo si no se ha comunicado la venta. Por eso es importante realizar la notificación de venta cuanto antes.
 
-La DGT exige que estén pagadas las posibles sanciones impuestas por infracciones del vehículo que afecten a la transferencia.
+## 10. Enlaces oficiales para realizar el trámite
 
-Conviene comprobar esta circunstancia antes de formalizar la compraventa.
+Consulta siempre los organismos responsables antes de presentar documentación o realizar pagos:
 
-### ¿Puedo transferir un coche con embargo?
+- **DGT:** [https://www.dgt.es/](https://www.dgt.es/)
+- **Cambio de titularidad:** [https://sede.dgt.gob.es/](https://sede.dgt.gob.es/)
+- **Informe de un vehículo:** [https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/informe-de-un-vehiculo/](https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/informe-de-un-vehiculo/)
+- **Agencia Tributaria de la Región de Murcia:** [https://agenciatributaria.carm.es/](https://agenciatributaria.carm.es/)
+- **Normativa tributaria murciana:** [https://www.boe.es/buscar/act.php?id=BOE-A-2011-10542](https://www.boe.es/buscar/act.php?id=BOE-A-2011-10542)
 
-Sí, puede ser posible. El comprador debe acreditar que conoce la existencia del embargo mediante un documento firmado o mediante su inclusión clara en el contrato de compraventa.
+## Conclusión
 
-El embargo continúa existiendo aunque cambie el titular del vehículo.
+Cambiar la titularidad de un vehículo en Murcia requiere comprobar su situación administrativa, liquidar el impuesto correspondiente y presentar la solicitud ante la DGT.
 
-### ¿Puedo transferir un coche con reserva de dominio?
+La mejor forma de evitar problemas es solicitar el informe del vehículo antes de pagar, preparar correctamente el contrato y no dejar pasar los plazos.
 
-Por regla general, no mientras siga vigente la reserva de dominio. Primero debe cancelarse en el Registro de Bienes Muebles o tramitarse la subrogación de la deuda en las condiciones admitidas.
+Si la operación es una compraventa entre particulares, recuerda que el modelo 620 corresponde al ITP y que la tasa de transferencia de la DGT es un pago independiente.
 
-### ¿Puedo transferir un vehículo con precinto?
+---
 
-La DGT permite realizar la transferencia si se acredita que el comprador conoce la existencia del precinto. Sin embargo, no podrá expedirse el permiso de circulación mientras siga vigente y no se podrá circular con el vehículo hasta que se cancele.
+**Última revisión:** diciembre de 2026.
 
-### ¿Puedo cambiar de titular un vehículo heredado o donado?
-
-Sí, pero son procedimientos diferentes de una compraventa ordinaria.
-
-Pueden exigir documentación adicional, como la aceptación de herencia o la escritura de donación. Además, el tratamiento tributario cambia: puede corresponder el Impuesto sobre Sucesiones y Donaciones en lugar del ITP.
-
-## 9. Fuentes oficiales
-
-Para comprobar los requisitos, las tasas y los procedimientos, consulta directamente estos organismos:
-
-- [DGT: transferencia o cambio de titularidad de un vehículo](https://sede.dgt.gob.es/es/vehiculos/transferencias-de-vehiculos/).
-- [DGT: asistente de transferencias](https://sede.dgt.gob.es/es/asistentes/asistente-transferencias/).
-- [DGT: notificación de venta](https://sede.dgt.gob.es/es/vehiculos/notificacion-de-venta/).
-- [DGT: informe de un vehículo](https://sede.dgt.gob.es/es/vehiculos/informacion-de-vehiculos/informe-de-un-vehiculo/).
-- [Agencia Tributaria de la Región de Murcia: compraventa de vehículos usados](https://agenciatributaria.carm.es/es/contribuyentes/informacion-tributaria/compraventa-de-vehiculo-usado).
-
-## Aviso informativo
-
-Trámite Fácil es un portal informativo independiente y no pertenece a la Dirección General de Tráfico ni a ninguna administración pública.
-
-Los requisitos, tasas y procedimientos pueden cambiar según el tipo de vehículo y las circunstancias de la transmisión. Antes de realizar el trámite, consulta siempre la información oficial de la DGT y de la administración tributaria de tu comunidad autónoma.
+**Aviso:** Trámite Fácil es un portal informativo independiente. Esta guía tiene carácter orientativo y no sustituye la información oficial ni el asesoramiento profesional para casos particulares. Los requisitos, importes y procedimientos pueden cambiar. Comprueba siempre las condiciones vigentes antes de realizar el trámite.
