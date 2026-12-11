@@ -31,13 +31,13 @@ Asimismo, los servicios publicitarios de terceros, como Google AdSense, pueden t
 
 ## 3. Responsable del tratamiento
 
-El responsable del tratamiento es la persona física o jurídica que determina los fines y medios del tratamiento de los datos personales.
+Trámite Fácil es un proyecto informativo independiente sobre trámites administrativos en España, desarrollado por un emprendedor independiente.
 
-- **Nombre o razón social:** pendiente de confirmación.
-- **Correo electrónico de contacto:** [conta.tramitefacil@outlook.com](mailto:conta.tramitefacil@outlook.com)
+- **Nombre del proyecto:** Trámite Fácil.
 - **Sitio web:** [https://tramitefacil.me/](https://tramitefacil.me/)
+- **Correo electrónico de contacto:** [conta.tramitefacil@outlook.com](mailto:conta.tramitefacil@outlook.com)
 
-La identificación del responsable deberá completarse antes de publicar esta política como versión definitiva.
+Para cualquier consulta relacionada con la privacidad y la protección de datos, puedes contactar a través del correo electrónico indicado.a.
 
 ## 4. Finalidades y bases jurídicas del tratamiento
 
