@@ -1,7 +1,7 @@
 ---
 title: >-
-  Bono Alquiler Joven 2026: requisitos, cuantía y cómo solicitar la ayuda de 250
-  € al mes
+  Ayuda al alquiler para jóvenes 2026 en Murcia: requisitos, cuantías y
+  solicitud
 slug: bono-alquiler-joven
 descripcion: >-
   Guía del Bono Alquiler Joven: quién puede pedirlo, cuánto da cada comunidad
@@ -12,335 +12,340 @@ fecha_revision: 2026-12-12
 destacada: false
 borrador: false
 ---
-Las ayudas al alquiler para jóvenes facilitan el acceso a una vivienda habitual y permanente mediante subvenciones destinadas a reducir el coste mensual del alquiler.
+Las personas jóvenes que viven de alquiler en la Región de Murcia pueden acceder a nuevas ayudas públicas destinadas a facilitar el pago de una vivienda o habitación y favorecer su emancipación.
 
-En España, el Plan Estatal de Vivienda 2026-2030 incorpora una nueva **ayuda al alquiler para la emancipación de las personas jóvenes**, que puede alcanzar los 300 euros mensuales para una vivienda completa y los 200 euros para una habitación.
+El programa forma parte del **Plan Estatal de Vivienda 2026-2030**, regulado por el Real Decreto 326/2026, de 22 de abril. La ayuda puede alcanzar los **300 euros mensuales para el alquiler de una vivienda completa** y los **200 euros mensuales para una habitación**, siempre que se cumplan los requisitos establecidos.
 
-Esta ayuda no debe confundirse con el antiguo Bono Alquiler Joven, regulado por el Real Decreto 42/2022, que contemplaba una subvención de hasta 250 euros mensuales durante un máximo de 24 meses.
+En la Región de Murcia se han aprobado las bases reguladoras mediante la Orden 6090, publicada en el Boletín Oficial de la Región de Murcia (BORM) número 284, de 10 de diciembre de 2026.
 
-La nueva ayuda está regulada por el Real Decreto 326/2026 y su gestión corresponde a las comunidades autónomas y a las ciudades de Ceuta y Melilla. Por ello, las convocatorias, los procedimientos y los plazos concretos deben consultarse en la administración de vivienda competente.
+Es importante distinguir entre la aprobación de las bases y la apertura del plazo de solicitudes: la orden establece las condiciones generales, mientras que la convocatoria correspondiente deberá concretar cómo y cuándo presentar las solicitudes.
 
-En esta guía explicamos quién puede solicitarla, cuáles son los límites de ingresos y alquiler, cuánto dinero se puede recibir y qué pasos hay que seguir.
+En esta guía explicamos quién puede solicitar la ayuda, cuánto dinero se puede recibir, cuáles son los límites del alquiler y qué documentación conviene preparar.
 
-## ¿En qué consiste la nueva ayuda al alquiler para jóvenes?
+## 1. ¿En qué consiste la ayuda al alquiler para jóvenes?
 
-El Plan Estatal de Vivienda 2026-2030 establece una ayuda específica para facilitar la emancipación de las personas jóvenes.
+Es una subvención destinada a facilitar que las personas jóvenes puedan pagar el alquiler o la cesión de uso de su vivienda habitual y permanente.
 
-Su finalidad es contribuir al pago del alquiler de una vivienda o habitación que constituya la residencia habitual y permanente de la persona beneficiaria.
+La ayuda está regulada a nivel estatal por el Real Decreto 326/2026, de 22 de abril, que establece el Plan Estatal de Vivienda 2026-2030.
 
-Las principales características son:
+Su gestión corresponde a las comunidades autónomas, que publican las convocatorias y concretan los procedimientos de solicitud y pago.
 
-| Concepto | Condiciones |
-| ------------------------------ | ------------------ |
-| Ayuda para vivienda completa | Hasta 300 € al mes |
-| Ayuda para habitación | Hasta 200 € al mes |
-| Porcentaje máximo del alquiler | 60 % |
-| Duración inicial | 2 años |
-| Posible prórroga | Hasta otros 2 años |
-| Edad máxima | 35 años incluidos |
-| Límite general de ingresos | 5 veces el IPREM |
+En la Región de Murcia, las bases reguladoras establecen estas cuantías máximas:
 
-La cantidad concedida no tiene por qué coincidir con el máximo. Se calcula teniendo en cuenta el precio del alquiler y los límites establecidos en la normativa y en la convocatoria correspondiente.
+- **300 euros mensuales** para el alquiler de una vivienda completa.
+- **200 euros mensuales** para el alquiler de una habitación.
 
-## Requisitos para solicitar la ayuda al alquiler para jóvenes
+La subvención puede cubrir hasta el 60 % del alquiler mensual, sin superar los importes máximos anteriores.
 
-El artículo 133 del Real Decreto 326/2026 establece las condiciones generales para acceder a esta subvención.
+La concesión no es automática por cumplir los requisitos: las solicitudes deberán ajustarse a la convocatoria y estarán sujetas al presupuesto disponible.
 
-### 1. Tener entre 18 y 35 años
+## 2. ¿Cuánto dinero se puede recibir?
 
-La persona solicitante debe ser mayor de edad y tener menos de 35 años, incluyendo a quienes tienen exactamente 35 años, en el momento de presentar la solicitud.
+La cantidad depende del precio mensual del alquiler y del tipo de alojamiento.
 
-Por tanto, el requisito general comprende a las personas de entre 18 y 35 años, ambos incluidos.
+La ayuda puede cubrir hasta el 60 % de la renta, con los siguientes límites:
 
-### 2. Tener un contrato de alquiler o estar en condiciones de firmarlo
+| Tipo de alojamiento | Ayuda máxima mensual |
+| ------------------- | -------------------- |
+| Vivienda completa | 300 € |
+| Habitación | 200 € |
 
-La persona solicitante debe ser titular de alguno de estos contratos:
+**Ejemplos orientativos**
+
+- Si una persona paga 400 euros por una vivienda, el 60 % son 240 euros. Podría recibir hasta 240 euros.
+- Si paga 500 euros por una vivienda, el 60 % son 300 euros. Podría recibir hasta 300 euros.
+- Si paga 250 euros por una habitación, el 60 % son 150 euros. Podría recibir hasta 150 euros.
+- Si paga 400 euros por una habitación, el 60 % son 240 euros, pero el máximo de la ayuda sería 200 euros.
+
+Estos ejemplos muestran el cálculo teórico. La cantidad definitiva dependerá de la resolución de concesión y de las condiciones de la convocatoria.
+
+## 3. ¿Quién puede solicitar la ayuda en Murcia?
+
+Las bases reguladoras de la Región de Murcia establecen varios requisitos que deben cumplirse para acceder a la subvención.
+
+### Edad
+
+Ser mayor de edad y tener **35 años o menos** en el momento de presentar la solicitud.
+
+### Nacionalidad o residencia legal
+
+Tener nacionalidad española, de un Estado miembro de la Unión Europea, del Espacio Económico Europeo o de Suiza, o encontrarse en alguno de los supuestos familiares previstos por la normativa.
+
+Las personas extranjeras de países no comunitarios deberán disponer de residencia legal en España.
+
+### Ser titular del contrato de alquiler
+
+La persona solicitante debe figurar como titular de uno de estos contratos:
 
 - Contrato de alquiler de una vivienda.
 - Contrato de cesión de uso de una vivienda.
 - Contrato de alquiler o cesión de uso de una habitación.
 
-También es posible solicitar la ayuda cuando todavía no se ha firmado el contrato, siempre que se esté en condiciones de suscribirlo.
+Este requisito es importante: en las bases murcianas se exige que el contrato ya esté formalizado y que la persona solicitante figure como titular.
 
-En ese supuesto, si se concede la ayuda, el contrato deberá formalizarse en un plazo máximo de dos meses desde la notificación de la concesión.
+No basta con tener intención de alquilar una vivienda o vivir en ella sin aparecer en el contrato.
 
-### 3. Utilizar la vivienda como residencia habitual y permanente
+### Vivienda habitual y permanente
 
-La vivienda o habitación debe convertirse en el domicilio habitual y permanente de la persona beneficiaria.
+La vivienda o habitación debe constituir la residencia habitual y permanente de la persona beneficiaria.
 
-Para acreditarlo se utiliza, con carácter general, un certificado o volante de empadronamiento en el que conste el domicilio.
+En Murcia, esta circunstancia se acredita mediante un certificado o volante de empadronamiento histórico en el que conste el domicilio correspondiente a la fecha de solicitud.
 
-Si todavía no se ha formalizado el alquiler, el empadronamiento deberá aportarse dentro del plazo de dos meses desde la resolución de concesión, de acuerdo con las condiciones previstas en la normativa.
+### Límites de ingresos
 
-No se trata de una ayuda para alquileres vacacionales, estancias temporales o segundas residencias.
+Como norma general, los ingresos anuales de la persona solicitante no pueden superar cinco veces el IPREM.
 
-### 4. No superar el límite de ingresos
-
-El límite general de ingresos anuales es de cinco veces el IPREM.
-
-La normativa contempla determinados límites superiores:
+Existen límites superiores para determinadas situaciones:
 
 | Situación | Límite de ingresos |
-| -------------------------------------------------- | ------------------ |
+| ------------------------------------------------------------------------------------------------ | ------------------ |
 | Requisito general | 5 veces el IPREM |
-| Discapacidad igual o superior al 33 % | 5,5 veces el IPREM |
-| Ser hijo o hija de víctimas de violencia de género | 5,5 veces el IPREM |
-| Discapacidad igual o superior al 65 % | 6 veces el IPREM |
+| Discapacidad reconocida igual o superior al 33 % o ser hijo/a de víctimas de violencia de género | 5,5 veces el IPREM |
+| Discapacidad reconocida igual o superior al 65 % | 6 veces el IPREM |
 
-Para calcular los ingresos también deben tenerse en cuenta las reglas específicas del artículo 133.
+Para calcular los ingresos en Murcia se toma como referencia la suma de la base imponible general y la base imponible del ahorro del ejercicio fiscal cerrado inmediatamente anterior a la fecha de presentación de la solicitud.
 
-La normativa establece que determinadas prestaciones económicas y ayudas de la Ley de Dependencia, así como las pensiones no contributivas de incapacidad o jubilación, se descuentan del cómputo.
+La cantidad resultante se compara con el IPREM referido a 14 pagas correspondiente al periodo evaluado.
 
-Es importante no confundir estos límites con los de otras ayudas generales al alquiler, que pueden utilizar reglas distintas para calcular los ingresos de la unidad de convivencia.
+Además, la normativa contempla que se descuenten determinadas prestaciones económicas y ayudas de la Ley de Dependencia, así como las pensiones no contributivas de incapacidad o jubilación.
 
-### 5. No ser propietario o usufructuario de una vivienda
+### ¿Puedo solicitarla si tengo una vivienda en propiedad?
 
-Como regla general, no puede concederse la ayuda a una persona que sea propietaria o usufructuaria de una vivienda en España.
+Como norma general, no se concede la ayuda a quien sea propietario o usufructuario de una vivienda en España.
 
-Sin embargo, existen excepciones. Por ejemplo, puede admitirse cuando la persona acredita que no puede disponer de esa vivienda por una separación o divorcio, por una causa ajena a su voluntad o porque resulta inaccesible debido a una discapacidad reconocida igual o superior al 33 %.
+Sin embargo, existen excepciones. Por ejemplo:
 
-### 6. No tener determinados vínculos con la persona arrendadora
+- Cuando la persona no puede disponer de la vivienda por separación o divorcio.
+- Cuando no puede habitarla por una causa ajena a su voluntad.
+- Cuando la vivienda resulta inaccesible por razón de una discapacidad reconocida igual o superior al 33 %.
+- Cuando la titularidad corresponde únicamente a una parte de una vivienda obtenida por herencia o transmisión por causa de muerte sin testamento, en los términos establecidos en las bases.
 
-La normativa también impide conceder la ayuda cuando:
+### Parentesco con la persona arrendadora
 
-- La persona solicitante tiene parentesco de primer o segundo grado de consanguinidad o afinidad con la persona arrendadora o cedente.
-- La persona solicitante es socia o partícipe de la persona física o jurídica que actúa como arrendadora o cedente, salvo la excepción prevista para determinadas cooperativas sin ánimo de lucro.
+No se puede recibir la ayuda cuando la persona solicitante tiene parentesco de primer o segundo grado de consanguinidad o afinidad con quien le alquila o cede la vivienda.
 
-Estos requisitos buscan evitar que la subvención se utilice en situaciones expresamente excluidas por la normativa.
+También existen restricciones cuando la persona solicitante es socia o partícipe de quien actúa como arrendador o cedente, con la excepción prevista para determinadas cooperativas de vivienda en cesión de uso sin ánimo de lucro.
 
-## Límites del precio del alquiler
+## 4. ¿Cuál es el alquiler máximo permitido en Murcia?
 
-El Real Decreto 326/2026 establece unos límites máximos para el precio mensual de la vivienda o habitación.
+Para acceder a la ayuda, el precio mensual del alquiler no puede superar determinados límites.
 
-| Tipo de alquiler | Límite general |
-| --------------------------------------------------- | -------------- |
-| Vivienda completa | 1.000 € al mes |
-| Habitación | 600 € al mes |
-| Vivienda en municipios de hasta 10.000 habitantes | 500 € al mes |
-| Habitación en municipios de hasta 10.000 habitantes | 250 € al mes |
+La Orden 6090 establece estos importes para la Región de Murcia:
 
-Estos límites corresponden al precio del alquiler o cesión de uso, no a la cantidad de ayuda que se recibe.
+| Tipo de alojamiento | Límite mensual |
+| ------------------------------------------------------------- | -------------- |
+| Vivienda completa | 1.000 € |
+| Habitación | 400 € |
+| Vivienda en municipios o núcleos de hasta 10.000 habitantes | 500 € |
+| Habitación en municipios o núcleos de hasta 10.000 habitantes | 250 € |
 
-Las comunidades autónomas y las ciudades de Ceuta y Melilla pueden incrementar determinados límites cuando lo justifiquen mediante estudios actualizados del mercado del alquiler y exista el acuerdo correspondiente con el Ministerio de Vivienda y Agenda Urbana.
+Hay una diferencia importante respecto a los límites generales del programa estatal: para las habitaciones, la normativa estatal contempla un máximo general de 600 euros, pero las bases murcianas establecen un límite inferior de 400 euros.
 
-Por eso, antes de solicitar la ayuda, conviene comprobar qué límite aplica la convocatoria de tu comunidad autónoma.
+Por tanto, en Murcia no basta con que una habitación cueste menos de 600 euros: debe respetar el máximo autonómico aplicable.
 
-## ¿Cuánto dinero se puede recibir?
+Antes de presentar la solicitud conviene comprobar el precio que figura en el contrato y el límite correspondiente al municipio.
 
-El artículo 137 del Real Decreto 326/2026 establece dos cuantías máximas.
+## 5. ¿Qué establece la ayuda al alquiler joven en la Región de Murcia?
 
-### Ayuda para alquilar una vivienda completa
+La Región de Murcia aprobó las bases reguladoras mediante la **Orden 6090 de la Consejería de Infraestructuras y Desarrollo Territorial**.
 
-La subvención puede alcanzar los 300 euros mensuales, pero nunca puede superar el 60 % del alquiler que debe pagar la persona beneficiaria.
+La orden se publicó en el BORM número 284, de 10 de diciembre de 2026, y aprueba las bases de la ayuda al alquiler para la emancipación de las personas jóvenes dentro del Plan Estatal de Vivienda 2026-2030.
 
-Por ejemplo:
+Entre sus condiciones principales se encuentran:
 
-| Alquiler mensual | Límite del 60 % | Ayuda máxima aplicable |
-| ---------------- | --------------- | ---------------------- |
-| 400 € | 240 € | 240 € |
-| 500 € | 300 € | 300 € |
-| 650 € | 390 € | 300 € |
-| 800 € | 480 € | 300 € |
+- Hasta 300 euros mensuales para una vivienda completa.
+- Hasta 200 euros mensuales para una habitación.
+- La subvención puede cubrir hasta el 60 % del alquiler.
+- El alquiler debe respetar los límites económicos establecidos.
+- La persona solicitante debe cumplir los requisitos de edad, ingresos y residencia.
+- La persona solicitante debe figurar como titular del contrato.
+- La vivienda o habitación debe ser la residencia habitual y permanente.
+- La concesión tendrá una duración de hasta dos años, conforme a las condiciones de la convocatoria.
 
-### Ayuda para alquilar una habitación
+### ¿Está abierto el plazo para solicitarla?
 
-Cuando se alquila una habitación, la cuantía puede alcanzar los 200 euros mensuales, con el mismo límite del 60 % del precio.
+La publicación de las bases reguladoras no significa que el plazo de solicitudes esté automáticamente abierto.
 
-Por ejemplo:
+El artículo 8 de la Orden 6090 establece que el procedimiento se iniciará mediante la publicación en el BORM del extracto de la convocatoria correspondiente.
 
-| Precio mensual de la habitación | Límite del 60 % | Ayuda máxima aplicable |
-| ------------------------------- | --------------- | ---------------------- |
-| 200 € | 120 € | 120 € |
-| 300 € | 180 € | 180 € |
-| 400 € | 240 € | 200 € |
+Esa convocatoria deberá determinar:
 
-Estos ejemplos muestran los límites máximos previstos por la norma. La cantidad definitiva dependerá de la resolución de la administración competente y de las condiciones de la convocatoria.
+- El plazo de presentación de solicitudes.
+- El procedimiento para presentar la documentación.
+- La forma de acreditar los requisitos.
+- Las condiciones para la concesión y el pago.
+- El presupuesto disponible.
 
-## ¿Durante cuánto tiempo se puede cobrar?
+Por tanto, antes de presentar la solicitud hay que comprobar que se ha publicado la convocatoria específica.
 
-La duración inicial de la ayuda es de dos años.
+**Dónde consultar la información oficial:**
 
-Una vez finalizado ese periodo, la comunidad autónoma o ciudad competente puede acordar una prórroga de hasta otros dos años.
+- [Orden 6090 publicada en el BORM](https://www.borm.es/services/anuncio/846774/pdf)
+- [Sede electrónica de la Comunidad Autónoma de la Región de Murcia](https://sede.carm.es/)
+- [Portal oficial de vivienda de la Comunidad Autónoma](https://www.carm.es/)
 
-Para obtenerla es necesario que se mantengan los requisitos y condiciones exigidos por la normativa.
+## 6. ¿Qué documentación se necesita?
 
-Por tanto, la duración total puede llegar a cuatro años, pero la prórroga no es automática.
+La convocatoria determinará los documentos concretos que deben acompañar a la solicitud.
 
-La persona beneficiaria también debe comunicar cualquier cambio que pueda afectar al derecho a recibir la subvención.
+Mientras tanto, conviene preparar la siguiente documentación, según corresponda:
 
-Por ejemplo, si cambia de domicilio y firma un nuevo contrato dentro de la misma comunidad autónoma, debe comunicarlo al órgano concedente en un plazo máximo de quince días desde la firma del nuevo contrato. Para conservar la ayuda, el nuevo alquiler debe cumplir los requisitos y no debe existir una interrupción temporal entre ambos contratos.
+- DNI, NIE o documentación que acredite la identidad y residencia legal.
+- Contrato de alquiler de la vivienda o habitación.
+- Certificado o volante de empadronamiento histórico.
+- Documentación que permita acreditar los ingresos, si la Administración no puede consultarlos o si existe oposición expresa a esa consulta.
+- Documentación acreditativa de discapacidad u otras circunstancias especiales, cuando corresponda.
+- Datos bancarios de titularidad de la persona beneficiaria.
+- Justificantes de pago del alquiler correspondientes a las mensualidades que deban acreditarse.
 
-## Documentación necesaria
+### Importante: conservar los justificantes de cada mensualidad
 
-La documentación concreta depende de la convocatoria que publique cada comunidad autónoma.
+Las bases murcianas regulan expresamente el procedimiento de pago y justificación de la ayuda.
 
-Con carácter general, conviene preparar:
+El primer pago se realizará cuando se resuelva la concesión. Para cobrar el resto de la subvención será necesario presentar las solicitudes de pago correspondientes y justificar las cantidades recibidas.
 
-- DNI o NIE.
-- Contrato de alquiler o cesión de uso, si ya está firmado.
-- Certificado o volante de empadronamiento.
-- Información o documentación acreditativa de los ingresos.
-- Documentación que acredite circunstancias especiales, cuando corresponda.
-- Datos bancarios para recibir el pago.
-- Formularios y declaraciones responsables que solicite la administración.
+La documentación que determine la convocatoria deberá incluir, como mínimo:
 
-Si todavía no existe contrato, comprueba las condiciones para solicitar la ayuda estando en disposición de firmarlo y los plazos para aportar posteriormente el contrato y el empadronamiento.
+- El importe satisfecho por el alquiler o la cesión.
+- Las mensualidades a las que corresponde el pago, indicando mes y año.
+- La identificación de las personas arrendatarias o cesionarias.
+- La identificación de las personas arrendadoras o cedentes.
+- El IBAN de las personas beneficiarias en el que se realizará el abono de la ayuda.
 
-No todas las administraciones tienen por qué pedir exactamente los mismos documentos. La convocatoria autonómica es la que determina cómo se acredita cada requisito.
+Por eso, es importante conservar los recibos y justificantes bancarios del alquiler durante todo el periodo de la subvención.
 
-## Cómo solicitar la ayuda al alquiler para jóvenes
+**¿Qué ocurre si no justifico una mensualidad?**
 
-No existe un único formulario nacional para presentar todas las solicitudes. La gestión corresponde a las comunidades autónomas y a las ciudades de Ceuta y Melilla.
+La falta de justificación puede provocar la pérdida del derecho al cobro de la ayuda. Además, si no se justifica una mensualidad concreta, se pierde la subvención correspondiente a ese mes.
 
-Estos son los pasos generales:
+## 7. ¿Cómo solicitar la ayuda al alquiler?
 
-### Paso 1. Identifica la administración competente
+El procedimiento definitivo dependerá de la convocatoria publicada por la Región de Murcia.
 
-Busca la consejería u organismo responsable de vivienda de la comunidad autónoma donde se encuentre la vivienda que quieres alquilar.
+Estos son los pasos que conviene seguir:
 
-### Paso 2. Comprueba si existe una convocatoria
+**Paso 1. Comprobar los requisitos**
 
-Busca el procedimiento correspondiente a la ayuda al alquiler para la emancipación de las personas jóvenes del Plan Estatal de Vivienda 2026-2030.
+Revisa tu edad, ingresos, situación de residencia, contrato de alquiler y precio mensual de la vivienda o habitación.
 
-Comprueba si la convocatoria está abierta, qué presupuesto tiene y cuáles son sus condiciones.
+**Paso 2. Consultar la convocatoria oficial**
 
-### Paso 3. Revisa los requisitos
+Comprueba que se ha publicado el extracto de la convocatoria en el BORM. Allí aparecerán el plazo de solicitud, el procedimiento y las condiciones concretas.
 
-Antes de presentar la solicitud, comprueba:
+**Paso 3. Preparar la documentación**
 
-- Edad de la persona solicitante.
-- Límite de ingresos.
-- Precio máximo de la vivienda o habitación.
-- Condiciones del contrato.
-- Requisitos de residencia habitual y permanente.
-- Posibles incompatibilidades con otras ayudas.
+Reúne el contrato, el certificado de empadronamiento y los documentos necesarios para acreditar los requisitos.
 
-### Paso 4. Prepara la documentación
+**Paso 4. Presentar la solicitud**
 
-Reúne los documentos indicados en la convocatoria y comprueba que los datos personales, económicos y bancarios sean correctos.
+Cumplimenta el formulario oficial y presenta la documentación por el medio indicado en la convocatoria.
 
-### Paso 5. Presenta la solicitud
+Conserva el justificante de registro para acreditar la fecha de presentación.
 
-Completa el formulario a través de la sede electrónica o del registro indicado por la administración competente.
+**Paso 5. Consultar el estado de la solicitud**
 
-Sigue las instrucciones específicas de la convocatoria, ya que el procedimiento puede variar entre comunidades autónomas.
+Revisa las notificaciones de la Administración y responde a cualquier requerimiento de documentación dentro del plazo indicado.
 
-### Paso 6. Guarda el justificante
+El plazo máximo establecido en las bases para resolver y notificar es de seis meses desde la presentación de la solicitud. La falta de resolución expresa tendrá carácter desestimatorio.
 
-Una vez presentada la solicitud, descarga y conserva el resguardo.
+**Paso 6. Justificar los pagos posteriores**
 
-Comprueba que la solicitud aparece correctamente registrada y que no se ha quedado en estado de borrador.
+Una vez concedida la ayuda, presenta las solicitudes de pago que correspondan y los justificantes del alquiler en la forma y dentro de los plazos que establezca la convocatoria y la resolución de concesión.
 
-### Paso 7. Consulta las notificaciones
+No basta con recibir la primera cantidad: hay que cumplir las obligaciones de justificación para poder cobrar el resto.
 
-Revisa periódicamente la sede electrónica y las comunicaciones de la administración.
+## 8. ¿Durante cuánto tiempo se puede recibir?
 
-Si se solicita documentación adicional, tendrás que aportarla dentro del plazo indicado.
+Las bases reguladoras de la Región de Murcia establecen que la ayuda podrá concederse por un periodo de **hasta dos años**.
 
-## ¿Cuándo se puede solicitar la nueva ayuda?
+El Real Decreto 326/2026 contempla que, una vez finalizado ese periodo, la ayuda pueda prorrogarse por un plazo adicional igual o inferior a otros dos años.
 
-El artículo 138 del Real Decreto 326/2026 establece que las comunidades autónomas y las ciudades de Ceuta y Melilla realizarán convocatorias abiertas de esta ayuda de forma continuada y permanente.
+Sin embargo, esa posibilidad requiere el acuerdo de la comunidad autónoma y que se sigan cumpliendo los requisitos y condiciones establecidos.
 
-Sin embargo, esto no significa que todas las comunidades tengan necesariamente el procedimiento abierto al mismo tiempo.
+Por tanto:
 
-La concesión está sujeta a las disponibilidades presupuestarias y a las condiciones de cada administración.
+- La duración inicial prevista en las bases murcianas es de hasta dos años.
+- La posible prórroga no es automática.
+- No todas las personas beneficiarias tienen garantizados cuatro años de ayuda.
+- Habrá que comprobar las condiciones aplicables y lo que determine la Administración competente.
 
-Por eso, antes de iniciar el trámite, consulta la página oficial de vivienda de tu comunidad autónoma para comprobar si ya se puede presentar la solicitud.
+## 9. ¿Es compatible con otras ayudas?
 
-## ¿Es compatible con otras ayudas al alquiler?
+La ayuda debe destinarse obligatoriamente al pago del alquiler o de la cesión de uso de la vivienda o habitación habitual y permanente.
 
-Como regla general, la nueva ayuda para la emancipación de jóvenes no se puede combinar con otras ayudas públicas destinadas al pago del alquiler o de la cesión de uso de la vivienda o habitación.
+Como norma general, es incompatible con otras subvenciones públicas destinadas a cubrir ese mismo alquiler.
 
-El artículo 136 contempla excepciones para determinados colectivos especialmente vulnerables, entre ellos:
+Las bases contemplan excepciones para determinadas situaciones de especial vulnerabilidad, entre ellas:
 
 - Víctimas de violencia de género.
 - Víctimas de trata con fines de explotación sexual.
 - Víctimas de violencia sexual.
 - Familias monoparentales o monomarentales.
-- Personas objeto de desahucio de su vivienda habitual.
+- Personas afectadas por un desahucio de su vivienda habitual.
 - Personas en situación de chabolismo, infravivienda o emergencia habitacional.
-- Personas sin hogar.
-- Otras personas especialmente vulnerables.
+- Personas sin hogar y otras personas especialmente vulnerables.
 
-Si ya recibes otra ayuda pública para pagar el alquiler, consulta su compatibilidad antes de presentar una nueva solicitud.
+Si ya recibes otra ayuda para pagar el alquiler, comprueba las condiciones de ambas subvenciones antes de presentar la solicitud.
 
-## ¿Qué diferencia hay entre la nueva ayuda y el antiguo Bono Alquiler Joven?
+## 10. ¿Qué ocurre si comparto piso?
 
-Es importante distinguir ambos programas porque tienen normativa y condiciones diferentes.
+También se puede solicitar la ayuda para alquilar una habitación, siempre que se cumplan los requisitos.
 
-El antiguo Bono Alquiler Joven estaba regulado por el Real Decreto 42/2022, dentro del Plan Estatal para el acceso a la vivienda 2022-2025.
+En ese caso, la subvención puede alcanzar el 60 % del precio mensual de la habitación, con un máximo de 200 euros.
 
-Sus características generales eran:
+Si varias personas figuran como arrendatarias o cesionarias, la ayuda solo se concederá a quienes cumplan individualmente todos los requisitos.
 
-- Hasta 250 euros mensuales.
-- Duración máxima de 24 meses.
-- Límite general de ingresos de tres veces el IPREM, con las particularidades previstas.
-- Límites de alquiler y condiciones establecidos en la normativa y en las convocatorias autonómicas.
+Cuando varias personas sean beneficiarias, la cuantía que corresponda se dividirá entre el número total de personas beneficiarias.
 
-La nueva ayuda para la emancipación de las personas jóvenes forma parte del Plan Estatal de Vivienda 2026-2030 y establece:
+Por tanto, compartir contrato no significa que cada persona vaya a recibir automáticamente los 200 euros máximos.
 
-| Característica | Antiguo Bono Joven | Nueva ayuda |
-| -------------------------- | --------------------------------------- | ------------------ |
-| Vivienda completa | Hasta 250 €/mes | Hasta 300 €/mes |
-| Habitación | Según condiciones del programa anterior | Hasta 200 €/mes |
-| Límite general de ingresos | 3 veces el IPREM | 5 veces el IPREM |
-| Duración inicial | Hasta 24 meses | 2 años |
-| Posible ampliación | Según el programa anterior | Hasta otros 2 años |
+## 11. Errores que conviene evitar
 
-Las condiciones de la nueva ayuda no deben aplicarse retroactivamente a las convocatorias del antiguo Bono Alquiler Joven.
+Antes de presentar la solicitud, revisa estos puntos:
 
-Si presentaste una solicitud en una convocatoria anterior, debes consultar el estado de ese expediente y las condiciones con las que se concedió.
+- **No comprobar el límite del alquiler:** el precio debe estar dentro del máximo permitido para la vivienda o habitación y el municipio.
+- **No figurar en el contrato:** las bases murcianas exigen ser titular del contrato.
+- **No acreditar la residencia habitual:** el empadronamiento debe corresponder a la vivienda o habitación alquilada.
+- **Superar el límite de ingresos:** comprueba cómo se calculan las rentas según el ejercicio fiscal aplicable.
+- **No conservar los justificantes de pago:** son necesarios para justificar las mensualidades y cobrar los pagos posteriores.
+- **Confundir las bases con la convocatoria:** la publicación de las bases no significa que el plazo de solicitud esté abierto.
+- **No revisar las notificaciones:** la Administración puede solicitar documentación adicional o comunicar una resolución.
 
-## Preguntas frecuentes sobre las ayudas al alquiler para jóvenes
+## 12. Preguntas frecuentes
 
-### ¿Quién puede solicitar la nueva ayuda al alquiler para jóvenes?
+### ¿Puedo solicitar la ayuda si tengo 35 años?
 
-Pueden solicitarla las personas mayores de edad que tengan hasta 35 años incluidos y cumplan los requisitos económicos, de residencia, alquiler y demás condiciones del Real Decreto 326/2026.
+Sí. Las bases incluyen a las personas que tienen 35 años en el momento de presentar la solicitud.
 
-### ¿La ayuda es de 300 euros todos los meses?
+### ¿Cuánto dinero puedo recibir?
 
-Puede alcanzar los 300 euros mensuales para una vivienda completa, pero no puede superar el 60 % del alquiler. Para una habitación, el máximo es de 200 euros mensuales, también con el límite del 60 %.
+Hasta 300 euros mensuales por una vivienda completa y hasta 200 euros por una habitación, sin superar el 60 % del alquiler.
 
-### ¿Puedo solicitarla si comparto piso?
+### ¿Puedo solicitarla si alquilo una habitación por 450 euros en Murcia?
 
-Sí. La normativa contempla expresamente el alquiler o cesión de uso de habitaciones en viviendas o alojamientos compartidos. El límite general de precio es de 600 euros al mes, con el límite reducido de 250 euros en municipios de hasta 10.000 habitantes.
+Como norma general, no. El límite establecido para habitaciones en Murcia es de 400 euros mensuales, o de 250 euros en municipios o núcleos de hasta 10.000 habitantes.
 
-### ¿Tengo que tener firmado el contrato antes de solicitarla?
+### ¿Tengo que guardar los recibos del alquiler?
 
-No necesariamente. Puedes solicitarla si estás en condiciones de suscribir el contrato. Si se concede la ayuda en esas condiciones, deberás formalizarlo en un plazo máximo de dos meses desde la notificación de concesión.
+Sí. Las bases establecen que los pagos posteriores deben justificarse y que la falta de justificación de una mensualidad puede provocar la pérdida de la ayuda correspondiente a ese mes.
 
-### ¿Puedo solicitarla si tengo exactamente 35 años?
+### ¿Puedo recibir la ayuda durante cuatro años?
 
-Sí. La normativa incluye expresamente a las personas que tienen 35 años en el momento de solicitar la ayuda.
+No automáticamente. La duración inicial es de hasta dos años. La normativa estatal contempla una posible prórroga de hasta otros dos años, previo acuerdo de la comunidad autónoma y siempre que se mantengan los requisitos.
 
-### ¿Se puede cobrar durante cuatro años?
+## 13. Fuentes oficiales
 
-La duración inicial es de dos años. Puede prorrogarse hasta otros dos años si la administración competente lo acuerda y se siguen cumpliendo todos los requisitos.
+Para consultar las condiciones completas y comprobar posibles cambios, recomendamos acudir directamente a estas fuentes:
 
-### ¿Puedo recibirla si ya tengo otra ayuda para el alquiler?
+- [Orden 6090 de la Región de Murcia, publicada en el BORM el 10 de diciembre de 2026](https://www.borm.es/services/anuncio/846774/pdf)
+- [Real Decreto 326/2026, de 22 de abril, por el que se regula el Plan Estatal de Vivienda 2026-2030 (BOE)](https://www.boe.es/eli/es/rd/2026/04/22/326)
+- [Sede electrónica de la Comunidad Autónoma de la Región de Murcia](https://sede.carm.es/)
+- [Ministerio de Vivienda y Agenda Urbana](https://www.mivau.gob.es/)
 
-Como regla general, no es compatible con otras ayudas públicas destinadas al mismo pago del alquiler. Existen excepciones para determinados colectivos especialmente vulnerables contemplados en el artículo 136.
+## 14. Información importante
 
-### ¿Dónde se solicita la ayuda?
+Esta guía tiene carácter informativo y se ha elaborado a partir de la normativa publicada y de la información disponible a fecha de revisión.
 
-En la administración de vivienda de la comunidad autónoma o ciudad de Ceuta o Melilla donde se encuentre la vivienda. Cada administración publica su convocatoria y establece el procedimiento.
+Trámite Fácil es un portal independiente y no pertenece a ninguna Administración pública ni presta servicios de gestoría.
 
-### ¿Cuándo se abre el plazo de solicitud?
-
-El Real Decreto establece convocatorias abiertas de forma continuada y permanente, pero debes comprobar si tu comunidad autónoma ya ha habilitado el procedimiento y dispone de presupuesto.
-
-## Fuentes oficiales
-
-Para elaborar esta guía se ha consultado la normativa estatal que regula las ayudas al alquiler para jóvenes:
-
-- **BOE:** [Real Decreto 326/2026, de 22 de abril, Plan Estatal de Vivienda 2026-2030](https://www.boe.es/eli/es/rd/2026/04/22/326/con).
-- **BOE:** [Real Decreto 42/2022, antiguo Bono Alquiler Joven y Plan Estatal de Vivienda 2022-2025](https://www.boe.es/eli/es/rd/2022/01/18/42/con).
-- **Ministerio de Vivienda y Agenda Urbana:** [Portal oficial del Ministerio](https://www.mivau.gob.es/).
-
-## Aviso informativo
-
-Trámite Fácil es un portal informativo independiente y no pertenece al Ministerio de Vivienda ni a ninguna administración pública.
-
-No gestionamos solicitudes ni concedemos ayudas. Esta guía tiene carácter orientativo y no sustituye la normativa ni las convocatorias autonómicas.
-
-Los requisitos, límites, plazos y procedimientos pueden depender de la convocatoria de cada comunidad autónoma. Antes de presentar una solicitud, comprueba siempre la información publicada por el organismo oficial competente.
+Los requisitos, plazos, documentos y procedimientos pueden variar según la convocatoria correspondiente. Antes de realizar cualquier trámite, comprueba siempre la información publicada por el organismo competente.
