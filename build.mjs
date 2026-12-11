@@ -124,8 +124,23 @@ for (const f of readDir('content/paginas')) {
 const pageBySlug = Object.fromEntries(pages.map((p) => [p.slug, p]));
 
 /* ---------- plantillas ---------- */
-const NAV = [['/', 'Inicio'], ['/tramites/', 'Trámites'], ['/guias/', 'Guías'], ['/sobre-nosotros/', 'Sobre nosotros'], ['/contacto/', 'Contacto']];
-const FOOT = [['/sobre-nosotros/', 'Sobre nosotros'], ['/contacto/', 'Contacto'], ['/privacidad/', 'Política de privacidad'], ['/cookies/', 'Política de cookies'], ['/aviso-legal/', 'Aviso legal'], ['/fuentes-oficiales/', 'Fuentes oficiales']];
+const NAV = [
+  ['/', 'Inicio'],
+  ['/tramites/', 'Trámites'],
+  ['/guias/', 'Guías'],
+  ['https://calculadoras.tramitefacil.me/', 'Calculadoras'],
+  ['/sobre-nosotros/', 'Sobre nosotros'],
+  ['/contacto/', 'Contacto']
+];
+const FOOT = [
+  ['/sobre-nosotros/', 'Sobre nosotros'],
+  ['/contacto/', 'Contacto'],
+  ['https://calculadoras.tramitefacil.me/', 'Calculadoras gratuitas'],
+  ['/privacidad/', 'Política de privacidad'],
+  ['/cookies/', 'Política de cookies'],
+  ['/aviso-legal/', 'Aviso legal'],
+  ['/fuentes-oficiales/', 'Fuentes oficiales']
+];
 
 function layout({ title, desc, url, main, home = false, ld = [], noindex = false }) {
   const full = home ? `${site.nombre}: ${site.eslogan}` : `${title} | ${site.nombre}`;
@@ -213,6 +228,19 @@ ${searchForm('data-live="inline"')}
 <div class="live" data-search-results aria-live="polite"></div>
 ${featList.length ? `<p class="quick-title">Trámites más consultados</p><ul class="chips">${featList.map((g) => `<li><a href="${g.url}">${esc(g.title)}</a></li>`).join('')}</ul>` : ''}
 </div></section>
+<section class="section">
+  <div class="container">
+    <div class="trust-box">
+      <div>
+        <h2>Calculadoras gratuitas para tus trámites</h2>
+        <p>Utiliza nuestras herramientas para realizar estimaciones orientativas y preparar mejor tus gestiones.</p>
+        <a class="more" href="https://calculadoras.tramitefacil.me/" target="_blank" rel="noopener">
+          Acceder a las calculadoras ${icon('flecha', 16)}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="section"><div class="container"><h2>Elige una categoría</h2>
 <div class="cats">${site.categorias.map((c) => `<a class="cat" href="/categorias/${c.slug}/"><span class="cat-ico">${icon(c.icono, 28)}</span><span><strong>${esc(c.nombre)}</strong><small>${esc(c.descripcion)}</small></span></a>`).join('')}</div></div></section>
 ${featList.length ? `<section class="section alt"><div class="container"><h2>Guías destacadas</h2>${grid(featList)}</div></section>` : ''}
