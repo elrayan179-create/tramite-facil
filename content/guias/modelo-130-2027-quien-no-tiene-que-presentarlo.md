@@ -1,5 +1,7 @@
 ---
-title: "Modelo 130 en 2027: quién no tendrá que presentarlo y requisitos"
+title: >-
+  Modelo 130 en 2027: quién puede dejar de presentarlo y qué cambia para los
+  autónomos
 slug: modelo-130-2027-quien-no-tiene-que-presentarlo
 descripcion: >-
   Descubre qué autónomos podrán dejar de presentar el modelo 130 en 2027, los
@@ -12,238 +14,327 @@ palabras_clave:
 destacada: false
 borrador: false
 ---
-A partir del 1 de enero de 2027, determinados autónomos que tributan en estimación directa podrán quedar exonerados de presentar el modelo 130 del IRPF si cumplen las condiciones establecidas en la nueva normativa.
+A partir de 2027, algunos autónomos que tributan en estimación directa podrán dejar de presentar el modelo 130 del IRPF. Además, se introduce un porcentaje reducido del 19 % para determinados pagos fraccionados y una nueva modalidad que permite a la Agencia Tributaria calcular y domiciliar los importes.
 
-Además, la Agencia Tributaria introduce un sistema alternativo para calcular determinados pagos fraccionados, que permitirá a algunos contribuyentes dejar de presentar formalmente las declaraciones trimestrales, aunque seguirán teniendo que realizar los pagos correspondientes.
+Estos cambios están recogidos en el **Real Decreto-ley 43/2026, de 24 de noviembre**, publicado en el BOE el 25 de noviembre de 2026.
 
-Estas novedades están recogidas en el Real Decreto-ley 43/2026, de 24 de noviembre.
+Pero hay una cuestión importante: el real decreto-ley está en vigor, aunque su continuidad depende de la convalidación del Congreso de los Diputados. Por eso, antes de tomar decisiones fiscales, hay que comprobar si la norma continúa vigente.
 
-En esta guía de Trámite Fácil explicamos qué cambia en 2027, quién puede beneficiarse, qué requisitos debe cumplir y qué obligaciones fiscales siguen vigentes.
+En esta guía explicamos qué cambia, qué requisitos debe cumplir cada autónomo, cómo funcionan los nuevos porcentajes y qué ocurre con el IVA.
 
-## 1. ¿Qué es el modelo 130?
+## 1. Respuesta rápida: ¿qué autónomos pueden beneficiarse?
 
-El modelo 130 es una declaración trimestral utilizada por determinados empresarios y profesionales para realizar pagos fraccionados a cuenta del Impuesto sobre la Renta de las Personas Físicas (IRPF).
+No todos los autónomos tienen las mismas opciones. La normativa establece diferentes medidas según la cifra neta de negocios, el resultado de la declaración de la Renta y el tipo de actividad.
 
-Mediante este modelo, los contribuyentes adelantan parte del impuesto correspondiente a los beneficios obtenidos durante su actividad económica.
+| Situación | Medida prevista para 2027 |
+| ---------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Estimación directa, cifra neta de negocios inferior a 85.000 € y devolución suficiente de los pagos fraccionados | Puede quedar exonerado del modelo 130 |
+| Estimación directa con cifra neta de negocios inferior a 250.000 € | Puede aplicar el porcentaje reducido del 19 % |
+| Contribuyente que cumple los requisitos adicionales de la modalidad específica de cálculo | Puede optar por un porcentaje determinado y por pagos domiciliados por la AEAT |
+| Profesional con al menos el 70 % de sus ingresos sujetos a retención | Puede estar exonerado de efectuar pagos fraccionados por esa actividad mediante la regla general correspondiente |
+| Actividad agrícola, ganadera, forestal o pesquera | No se aplica la nueva exoneración general de 85.000 € ni el nuevo porcentaje del 19 % para estimación directa |
 
-Se utiliza principalmente cuando se tributa mediante estimación directa, normal o simplificada, siempre que exista obligación de realizar estos pagos.
+**Importante:** facturar menos de 85.000 euros no significa automáticamente que puedas dejar de presentar el modelo 130. Hay que cumplir todos los requisitos de la exoneración.
 
-Con carácter general, se presenta durante los siguientes períodos:
+## 2. ¿Qué es el modelo 130?
 
-| Trimestre | Plazo habitual |
+El modelo 130 es una autoliquidación trimestral utilizada por determinados empresarios y profesionales para adelantar parte del Impuesto sobre la Renta de las Personas Físicas (IRPF).
+
+Se utiliza principalmente cuando se tributa mediante estimación directa, tanto normal como simplificada.
+
+Estos pagos no son un impuesto independiente: son anticipos del IRPF que posteriormente se tienen en cuenta en la declaración anual de la Renta.
+
+Con carácter general, los plazos habituales son:
+
+| Trimestre | Plazo de presentación |
 | ----------------- | -------------------------------------- |
 | Primer trimestre | Del 1 al 20 de abril |
 | Segundo trimestre | Del 1 al 20 de julio |
 | Tercer trimestre | Del 1 al 20 de octubre |
 | Cuarto trimestre | Del 1 al 30 de enero del año siguiente |
 
-Los plazos pueden variar cuando el último día sea inhábil o se apruebe alguna modificación.
+Los plazos pueden cambiar cuando el último día sea inhábil o se aprueben modificaciones.
 
-## 2. ¿Qué cambia con el modelo 130 en 2027?
+## 3. Exoneración del modelo 130: requisitos para quienes facturan menos de 85.000 €
 
-Desde el 1 de enero de 2027 se incorporan medidas para simplificar los pagos fraccionados de determinados autónomos que tributan en estimación directa.
+El Real Decreto-ley 43/2026 introduce una exoneración para determinados contribuyentes que desarrollan actividades económicas en estimación directa, normal o simplificada.
 
-Las principales novedades son:
+Para acogerse a ella deben cumplirse simultáneamente estas condiciones:
 
-- Exoneración de pagos fraccionados para determinados contribuyentes con una cifra neta de negocios inferior a 85.000 euros y que cumplan otra condición relacionada con las devoluciones del IRPF.
-- Reducción del porcentaje general del pago fraccionado del 20 % al 19 % para determinados contribuyentes con una cifra neta de negocios inferior a 250.000 euros.
-- Posibilidad de optar por un sistema en el que la Agencia Tributaria calcula los pagos fraccionados y los cobra mediante domiciliación, sin necesidad de presentar formalmente cada modelo 130.
+**1. Cifra neta de negocios inferior a 85.000 euros.**
 
-No son tres formas de quedar automáticamente exento de pagar impuestos. Cada medida tiene sus propios requisitos y consecuencias.
+El importe neto de la cifra de negocios de las actividades económicas incluidas en la medida debe haber sido inferior a 85.000 euros anuales durante el ejercicio de referencia.
 
-## 3. ¿Quién puede dejar de presentar el modelo 130 por tener menos de 85.000 euros?
+Si la actividad comenzó durante ese ejercicio, la cifra se eleva al año para comprobar el límite.
 
-La nueva normativa contempla una exoneración para determinados contribuyentes que desarrollen actividades económicas mediante estimación directa, tanto normal como simplificada.
+**2. Resultado negativo de la declaración de la Renta.**
 
-Se deben cumplir simultáneamente estas condiciones:
+La cuota diferencial del IRPF correspondiente a ese mismo ejercicio debe ser negativa y su importe, en valor absoluto, debe ser igual o superior a todos los pagos fraccionados realizados por esas actividades.
 
-**Primer requisito: cifra neta de negocios inferior a 85.000 euros.**
+En otras palabras, la declaración de la Renta debe haber dado como resultado una devolución que cubra, como mínimo, la totalidad de los pagos fraccionados adelantados.
 
-El importe neto de la cifra de negocios correspondiente a las actividades incluidas en la medida debe ser inferior a 85.000 euros anuales durante el período de referencia.
+**3. Tipo de actividad incluido en la medida.**
 
-**Segundo requisito: devolución de todos los pagos fraccionados.**
+La nueva exoneración general no se aplica a las actividades agrícolas, ganaderas, forestales y pesqueras.
 
-La cuota diferencial de la declaración del IRPF correspondiente a ese mismo período debe ser negativa y su importe, en valor absoluto, debe ser igual o superior a la totalidad de los pagos fraccionados realizados por esas actividades durante dicho período.
+### Ejemplo práctico: cuándo se cumpliría la condición de devolución
 
-En términos prácticos, la medida está pensada para contribuyentes que, atendiendo a sus circunstancias fiscales del ejercicio de referencia, recuperaron mediante la declaración de la Renta la totalidad de los pagos fraccionados realizados.
+Imaginemos dos autónomos con una cifra neta de negocios de 70.000 euros en el ejercicio de referencia.
 
-**También deben tenerse en cuenta estas exclusiones:**
+| Concepto | Autónomo A | Autónomo B |
+| ------------------------------------- | ---------- | ---------- |
+| Cifra neta de negocios | 70.000 € | 70.000 € |
+| Pagos fraccionados realizados | 4.000 € | 4.000 € |
+| Cuota diferencial del IRPF | −5.000 € | −2.000 € |
+| ¿La devolución cubre todos los pagos? | Sí | No |
 
-La exoneración general de los 85.000 euros se refiere a actividades distintas de las agrícolas, ganaderas, forestales y pesqueras.
+En el primer caso, la devolución de 5.000 euros supera los 4.000 euros adelantados mediante pagos fraccionados. Se cumpliría esta condición de la exoneración.
 
-Si la actividad comenzó durante el ejercicio utilizado como referencia, la cifra neta de negocios se elevará al año para comprobar el límite.
+En el segundo caso, la devolución de 2.000 euros no cubre los 4.000 euros adelantados. No se cumpliría la condición.
 
-Por tanto, facturar menos de 85.000 euros no es suficiente por sí solo para dejar de presentar el modelo 130.
+Estos ejemplos solo muestran cómo se compara la cuota diferencial con los pagos fraccionados. Para determinar si existe derecho a la exoneración hay que comprobar también los demás requisitos legales.
 
-## 4. ¿Qué ejercicio se utiliza para comprobar los requisitos en 2027?
+## 4. ¿Qué ejercicio se utiliza para comprobar los requisitos?
 
-La normativa toma como referencia el último período impositivo del IRPF cuya declaración haya terminado su plazo de presentación antes del inicio del plazo del primer pago fraccionado.
+La normativa toma como referencia el último período impositivo cuya declaración del IRPF haya terminado su plazo de presentación antes de comenzar el plazo del primer pago fraccionado del año.
 
-En el caso general de 2027, el ejercicio de referencia será 2025.
+Para los pagos de 2027, el ejercicio de referencia será **2025**.
 
-Esto significa que deben revisarse los datos correspondientes a la declaración de la Renta de 2025:
+Por tanto, el autónomo deberá revisar los datos de su declaración de la Renta de 2025 y comprobar:
 
-- La cifra neta de negocios de las actividades económicas.
+- La cifra neta de negocios de sus actividades económicas.
 - La cuota diferencial de la declaración.
 - Los pagos fraccionados realizados durante ese ejercicio.
+- Si cumple las condiciones correspondientes a su actividad.
 
-No basta con comprobar cuánto se factura durante 2027. La exoneración se determina a partir del período impositivo de referencia establecido por la normativa.
+No basta con comprobar cuánto factura durante 2027: para estas medidas se utilizan los datos del ejercicio de referencia establecido por la normativa.
 
-## 5. ¿Qué ocurre si eres autónomo y facturas menos de 250.000 euros?
+## 5. El porcentaje del modelo 130 baja del 20 % al 19 %
 
-La normativa también introduce una medida diferente para determinados contribuyentes en estimación directa.
+Otra de las novedades es la reducción del porcentaje general del pago fraccionado para determinados contribuyentes que tributan en estimación directa.
 
-Desde 2027, cuando la cifra neta de negocios de la última declaración del IRPF presentada sea inferior a 250.000 euros, el porcentaje general del pago fraccionado aplicable a estas actividades pasa del 20 % al 19 %.
+El porcentaje pasa del 20 % al 19 % cuando se cumple alguna de estas condiciones:
 
-Además, si durante el período de referencia se devolvió la totalidad o parte de los pagos fraccionados, el contribuyente puede optar por un sistema alternativo de cálculo gestionado por la Agencia Tributaria.
+- La cifra neta de negocios del conjunto de las actividades económicas incluidas en la medida fue inferior a 250.000 euros durante el período de referencia.
+- Durante ese período de referencia no se había ejercido ninguna de las actividades económicas incluidas en la medida.
 
-Este sistema tiene características importantes:
+Si la actividad se inició durante el período de referencia, la cifra neta de negocios se eleva al año para comprobar el límite.
 
-- La Agencia Tributaria calcula el importe de los pagos.
-- Se toma como referencia la cuota del IRPF del último ejercicio declarado.
-- La cantidad correspondiente se distribuye en cuatro pagos.
-- Los ingresos se realizan mediante domiciliación bancaria.
-- No es necesario presentar formalmente cada autoliquidación trimestral del modelo 130.
+Las actividades agrícolas, ganaderas, forestales y pesqueras quedan fuera de esta reducción específica.
 
-**Importante:** este sistema no significa que desaparezcan los pagos fraccionados. Cambia la forma de calcularlos y realizarlos.
+### Ejemplo práctico: diferencia entre el 20 % y el 19 %
 
-Para 2027, la normativa establece un plazo extraordinario para ejercer esta opción durante el mes de marzo, mediante el modelo 036.
+Imaginemos que la base de rendimiento neto utilizada para un cálculo es de 20.000 euros.
 
-Consulta las condiciones antes de elegir esta modalidad.
+| Porcentaje | Resultado del cálculo |
+| ---------- | --------------------- |
+| 20 % | 4.000 € |
+| 19 % | 3.800 € |
+| Diferencia | 200 € |
 
-## 6. ¿Qué ocurre con los autónomos profesionales que tienen retenciones?
+La diferencia sería de 200 euros sobre esa base de ejemplo.
 
-Existe otra regla que ya se aplica a determinadas actividades profesionales.
+Esto no significa que el IRPF definitivo se reduzca necesariamente en 200 euros. Los pagos fraccionados son anticipos y la cantidad final del impuesto se determina en la declaración anual, teniendo en cuenta el conjunto de ingresos, gastos, retenciones, deducciones y demás circunstancias.
 
-Los profesionales no estarán obligados a efectuar pagos fraccionados por esas actividades cuando, durante el año natural anterior, al menos el 70 % de sus ingresos profesionales hayan sido objeto de retención o ingreso a cuenta.
+## 6. ¿Existe otra forma de calcular y pagar los fraccionamientos?
 
-Por ejemplo, un profesional cuyos ingresos procedan principalmente de clientes que practican correctamente las retenciones correspondientes podría cumplir esta condición.
+Sí. La normativa contempla una modalidad específica para determinados contribuyentes que cumplen los requisitos del límite de 250.000 euros y que, además, tuvieron una cuota diferencial negativa en el ejercicio de referencia y recibieron la devolución de todos o parte de los pagos fraccionados realizados.
 
-No obstante, hay que comprobar el porcentaje de ingresos sujetos a retención y el resto de condiciones aplicables.
+En ese supuesto pueden optar entre:
 
-Esta regla debe distinguirse de la nueva exoneración vinculada al límite de 85.000 euros.
+- Aplicar el porcentaje del 19 %.
+- Aplicar el porcentaje resultante de sumar los tipos medios de gravamen general estatal y autonómico correspondientes al ejercicio de referencia.
 
-## 7. Ejemplos prácticos: ¿qué puede ocurrir en cada caso?
+Cuando se elige esta segunda modalidad, cada pago fraccionado equivale al 25 % del resultado de aplicar ese porcentaje al rendimiento neto de las actividades correspondientes.
 
-Los siguientes ejemplos son orientativos y sirven para entender las diferencias entre las medidas.
+### ¿Cómo funciona la domiciliación automática?
 
-**Caso 1. Autónomo con 70.000 euros de cifra neta de negocios.**
+La opción se comunica mediante el modelo 036.
 
-Si desarrolla una actividad en estimación directa distinta de las excluidas, tendrá que comprobar también el resultado de su declaración de la Renta de referencia y si todos los pagos fraccionados realizados fueron objeto de devolución.
+Una vez ejercida, el sistema funciona de esta manera:
 
-Si no cumple esa segunda condición, no podrá acogerse a la exoneración de los 85.000 euros por este supuesto.
+1. La persona contribuyente comunica la cuenta bancaria para la domiciliación.
+2. La Agencia Tributaria publica el importe calculado en su sede electrónica durante los primeros cinco días del plazo de presentación.
+3. Si el importe es positivo, se carga automáticamente en la cuenta indicada el último día del plazo.
+4. No es necesario presentar formalmente las autoliquidaciones periódicas de pagos fraccionados correspondientes a esta modalidad.
 
-**Caso 2. Autónomo con 90.000 euros de cifra neta de negocios.**
+La opción se prorroga automáticamente mientras se mantengan los requisitos y no se renuncie a ella.
 
-No cumple el límite inferior a 85.000 euros de la exoneración general.
+**Plazo especial para 2027:** la normativa permite ejercer esta opción hasta marzo de 2027.
 
-Sin embargo, puede estar dentro del límite inferior a 250.000 euros para las medidas relativas al porcentaje del pago fraccionado y al sistema alternativo de cálculo, siempre que reúna las demás condiciones.
+Esta modalidad no significa que desaparezcan los pagos fraccionados: cambia la forma de calcularlos y realizarlos.
 
-**Caso 3. Profesional con el 80 % de sus ingresos sujetos a retención.**
+## 7. ¿Qué ocurre con los profesionales que tienen retenciones?
 
-Si se trata de una actividad profesional y cumple las condiciones legales, puede quedar exonerado de efectuar pagos fraccionados por esas actividades mediante la regla específica del 70 %.
+Existe una regla general que ya se aplicaba antes de estas novedades.
 
-Estos ejemplos no sustituyen el cálculo individual de la situación fiscal de cada contribuyente.
+Los contribuyentes que desarrollan actividades profesionales no están obligados a efectuar pagos fraccionados por esas actividades cuando, durante el año natural anterior, al menos el 70 % de sus ingresos profesionales haya estado sometido a retención o ingreso a cuenta.
 
-## 8. ¿Qué ocurre con el IVA y el modelo 303?
+Por ejemplo, un profesional que factura principalmente a empresas que practican las retenciones correspondientes podría cumplir este requisito.
 
-El modelo 130 y el modelo 303 son declaraciones diferentes.
+Hay que comprobar el porcentaje real de ingresos sujetos a retención y la actividad concreta.
 
-- El modelo 130 corresponde a los pagos fraccionados del IRPF.
-- El modelo 303 corresponde a la autoliquidación del IVA.
+Esta regla no debe confundirse con la nueva exoneración de 85.000 euros: son supuestos distintos.
 
-Por tanto, quedar exonerado de presentar el modelo 130 no significa que también desaparezca la obligación de presentar el modelo 303.
+## 8. ¿Qué cambia en el IVA y en el modelo 303?
 
-Cada impuesto tiene sus propias reglas, condiciones y obligaciones.
+El modelo 130 corresponde al IRPF, mientras que el modelo 303 se utiliza para las autoliquidaciones del IVA.
 
-Además, la normativa de 2027 incorpora un régimen voluntario de declaración anual del IVA para determinados pequeños empresarios y profesionales, con requisitos específicos y pagos a cuenta. Se trata de una medida distinta de la exoneración del modelo 130.
+Por eso, dejar de presentar el modelo 130 no significa que desaparezcan automáticamente las obligaciones relacionadas con el IVA.
 
-## 9. ¿Qué debe comprobar un autónomo antes de dejar de presentar el modelo 130?
+Sin embargo, el Real Decreto-ley 43/2026 introduce otra novedad: el **Régimen Especial de Declaración Anual para pequeños empresarios y profesionales (REDA)**.
 
-Antes de dejar de presentar las declaraciones trimestrales, conviene revisar:
+Se trata de un régimen voluntario que permite sustituir las liquidaciones trimestrales del IVA por una declaración anual, acompañada de tres pagos a cuenta.
 
-1. Si tributa mediante estimación directa normal o simplificada.
-2. Si su actividad está incluida en la medida.
-3. Cuál fue su cifra neta de negocios en el ejercicio de referencia.
-4. Si la cuota diferencial del IRPF fue negativa y cubrió todos los pagos fraccionados realizados, cuando corresponda.
-5. Si cumple la regla específica del 70 % de ingresos sujetos a retención, en el caso de actividades profesionales.
-6. Si le interesa acogerse al sistema alternativo de cálculo de la Agencia Tributaria.
-7. Qué otras obligaciones tributarias debe seguir cumpliendo.
+### ¿Quién puede acogerse al régimen anual del IVA?
 
-La comprobación es importante porque dejar de presentar el modelo sin cumplir los requisitos puede generar obligaciones pendientes y posibles consecuencias tributarias.
+Como regla general, pueden optar los empresarios o profesionales que sean personas físicas y determinadas entidades en régimen de atribución de rentas cuyos integrantes sean personas físicas.
 
-## 10. ¿Dónde consultar la información oficial?
+El volumen de operaciones del año natural anterior no debe haber superado los 85.000 euros.
 
-Puedes comprobar las condiciones y consultar los procedimientos en las siguientes fuentes:
+Si la actividad comenzó durante el año anterior, el volumen de operaciones se eleva al año para comprobar el límite.
 
-- **Agencia Tributaria: pagos fraccionados del IRPF.**  
-[https://sede.agenciatributaria.gob.es/Sede/irpf/retenciones-ingresos-cuenta-pagos-fraccionados/pagos-fraccionados.html](https://sede.agenciatributaria.gob.es/Sede/irpf/retenciones-ingresos-cuenta-pagos-fraccionados/pagos-fraccionados.html)
-- **Agencia Tributaria: cuándo hay que realizar pagos fraccionados.**  
-[https://sede.agenciatributaria.gob.es/Sede/irpf/retenciones-ingresos-cuenta-pagos-fraccionados/pagos-fraccionados/cuando-tienes-que-realizar-pagos-fraccionados.html](https://sede.agenciatributaria.gob.es/Sede/irpf/retenciones-ingresos-cuenta-pagos-fraccionados/pagos-fraccionados/cuando-tienes-que-realizar-pagos-fraccionados.html)
-- **Agencia Tributaria: importe de los pagos fraccionados.**  
-[https://sede.agenciatributaria.gob.es/Sede/irpf/retenciones-ingresos-cuenta-pagos-fraccionados/pagos-fraccionados/importe-pagos-fraccionados.html](https://sede.agenciatributaria.gob.es/Sede/irpf/retenciones-ingresos-cuenta-pagos-fraccionados/pagos-fraccionados/importe-pagos-fraccionados.html)
-- **Agencia Tributaria: presentación del modelo 130.**  
-[https://sede.agenciatributaria.gob.es/Sede/procedimientos/G601.shtml](https://sede.agenciatributaria.gob.es/Sede/procedimientos/G601.shtml)
-- **BOE: Real Decreto-ley 43/2026, de 24 de noviembre.**  
-[https://www.boe.es/eli/es/rdl/2026/11/24/43](https://www.boe.es/eli/es/rdl/2026/11/24/43)
+También existen exclusiones, entre ellas determinados contribuyentes acogidos al régimen simplificado, al régimen del criterio de caja o al sistema de cuenta corriente tributaria.
 
-La norma publicada en el Boletín Oficial del Estado recoge las modificaciones que entran en vigor para estas medidas desde el 1 de enero de 2027.
+### ¿Cómo funciona el régimen anual?
 
-## Preguntas frecuentes sobre el modelo 130 en 2027
+En lugar de presentar autoliquidaciones trimestrales ordinarias, se realizan tres pagos a cuenta y una declaración anual.
 
-### ¿Si facturo menos de 85.000 euros ya no tengo que presentar el modelo 130?
+| Momento | Obligación |
+| ----------------------- | ------------------------- |
+| Abril | Primer pago a cuenta |
+| Julio | Segundo pago a cuenta |
+| Octubre | Tercer pago a cuenta |
+| Enero del año siguiente | Declaración anual del IVA |
 
-No necesariamente. Además de tener una cifra neta de negocios inferior a 85.000 euros, debes cumplir la condición relativa a la cuota diferencial negativa y a la devolución de todos los pagos fraccionados del período de referencia.
+Cada pago a cuenta equivale, con carácter general, a una cuarta parte de la cuota resultante de la autoliquidación anual del ejercicio anterior.
 
-### ¿Qué ocurre si facturo menos de 85.000 euros, pero no me devolvieron todos los pagos fraccionados?
+Si el resultado de referencia no es positivo o se trata de un supuesto de inicio de actividad, el pago a cuenta será cero.
 
-No cumplirías la condición de devolución exigida para esta exoneración concreta. Debes comprobar si existe otra regla aplicable a tu actividad.
+Los pagos se domicilian en la cuenta comunicada a la Agencia Tributaria. La AEAT publica los importes en su sede electrónica antes de realizar el cargo.
 
-### ¿Qué ejercicio se utiliza para comprobar los requisitos de 2027?
+### ¿Cómo se puede elegir el régimen anual para 2027?
 
-En el caso general se utiliza el ejercicio 2025, porque el plazo de presentación de su declaración del IRPF terminó antes del inicio del plazo del primer pago fraccionado de 2027.
+La opción se comunica mediante el modelo 036.
 
-### ¿Qué ocurre si facturo menos de 250.000 euros?
+Para el ejercicio 2027, el plazo extraordinario para elegir este régimen es el mes de marzo de 2027.
 
-Puedes estar dentro del ámbito de las nuevas medidas que reducen el porcentaje del pago fraccionado al 19 % y permiten optar por un sistema alternativo de cálculo, si cumples las condiciones correspondientes.
+La opción debe revisarse antes de presentarla porque existen requisitos y exclusiones. Además, acogerse al régimen puede implicar renunciar a otros regímenes incompatibles.
 
-### ¿Si elige el sistema de cálculo de la Agencia Tributaria tengo que pagar el modelo 130?
+**Importante:** no todos los autónomos que facturan menos de 85.000 euros pasan automáticamente a presentar el IVA una vez al año. Es una opción voluntaria y debe cumplir las condiciones correspondientes.
 
-No tendrás que presentar formalmente las autoliquidaciones trimestrales del modelo 130, pero seguirás realizando los pagos fraccionados calculados por la Agencia Tributaria mediante domiciliación.
+## 9. Lista de comprobación antes de dejar de presentar el modelo 130
 
-### ¿Cuándo puedo solicitar el sistema alternativo en 2027?
+Antes de cambiar la forma de cumplir tus obligaciones fiscales, revisa estos puntos:
 
-La normativa establece un plazo extraordinario durante marzo de 2027 para ejercer la opción mediante el modelo 036.
+- Comprueba si tributas en estimación directa normal o simplificada.
+- Identifica si tu actividad está incluida en las nuevas medidas.
+- Revisa la cifra neta de negocios del ejercicio de referencia.
+- Comprueba el resultado de la cuota diferencial de tu declaración de la Renta.
+- Calcula los pagos fraccionados que realizaste en ese ejercicio.
+- Verifica si cumples la exoneración de 85.000 euros o si únicamente puedes aplicar el porcentaje del 19 %.
+- Comprueba si cumples las condiciones de la modalidad específica de cálculo y domiciliación.
+- Revisa si puedes aplicar la regla general del 70 % de ingresos sujetos a retención.
+- Comprueba por separado tus obligaciones de IVA.
+- Verifica que las medidas siguen vigentes antes de cambiar tus declaraciones.
 
-### ¿Los profesionales con retenciones también pueden quedar exonerados?
+No dejes de presentar una declaración que te corresponda basándote únicamente en una noticia o en esta guía.
 
-Sí. Los profesionales pueden quedar exonerados de efectuar pagos fraccionados por las actividades correspondientes cuando al menos el 70 % de sus ingresos del año natural anterior hayan sido objeto de retención o ingreso a cuenta, conforme a las condiciones legales.
+## 10. Calendario práctico de las novedades de 2027
 
-### ¿Si dejo de presentar el modelo 130 tampoco tengo que presentar el modelo 303?
+Estas son las fechas principales que conviene tener presentes:
 
-No. El modelo 303 corresponde al IVA y tiene obligaciones independientes. La exoneración del modelo 130 no elimina automáticamente la obligación de presentar el IVA.
+| Fecha | Qué debes revisar |
+| ---------------------- | ------------------------------------------------------------------------------------------- |
+| Antes de enero de 2027 | Comprobar la vigencia de la norma y los requisitos aplicables |
+| Marzo de 2027 | Plazo extraordinario para determinadas opciones mediante el modelo 036 |
+| Abril de 2027 | Primer pago fraccionado y primer pago a cuenta del REDA |
+| Julio de 2027 | Segundo pago fraccionado y segundo pago a cuenta del REDA |
+| Octubre de 2027 | Tercer pago fraccionado y tercer pago a cuenta del REDA |
+| Enero de 2028 | Cuarto pago fraccionado ordinario y declaración anual del IVA para quienes estén en el REDA |
 
-### ¿Puedo dejar de presentar el modelo 130 sin consultar mi situación?
+Los vencimientos concretos deben comprobarse en el calendario del contribuyente de la Agencia Tributaria.
 
-No es recomendable hacerlo sin comprobar previamente los requisitos. Si tienes dudas, consulta la información de la Agencia Tributaria o solicita ayuda a un profesional fiscal.
+## 11. ¿Qué pasa si el Congreso no convalida el Real Decreto-ley 43/2026?
 
-## Conclusión
+Esta es una de las cuestiones más importantes de la nueva normativa.
 
-A partir de 2027, determinados autónomos podrán dejar de presentar formalmente el modelo 130 gracias a las nuevas medidas de simplificación tributaria.
+El Real Decreto-ley 43/2026 se publicó en el BOE el 25 de noviembre de 2026 y entró en vigor el día siguiente, según establece su disposición final correspondiente.
 
-Sin embargo, no todos los trabajadores por cuenta propia podrán acogerse a la exoneración. La regla de los 85.000 euros exige cumplir también condiciones relacionadas con los pagos fraccionados y la declaración del IRPF.
+Sin embargo, el artículo 86.2 de la Constitución Española establece que los reales decretos-leyes deben someterse al debate y votación de totalidad del Congreso de los Diputados dentro de los 30 días siguientes a su promulgación.
 
-Además, existe una alternativa para determinados contribuyentes con una cifra neta de negocios inferior a 250.000 euros, que permite que la Agencia Tributaria calcule los pagos y los cobre mediante domiciliación, sin presentar formalmente cada modelo trimestral.
+El Congreso debe decidir si lo convalida o lo deroga.
 
-Antes de dejar de presentar una declaración, comprueba qué supuesto se aplica a tu actividad y qué obligaciones fiscales siguen vigentes.
+### ¿Qué ocurre si se convalida?
 
-**Aviso:** esta guía tiene carácter informativo y no constituye asesoramiento fiscal personalizado. La aplicación de las medidas depende de las circunstancias de cada contribuyente y del cumplimiento de todos los requisitos legales. Consulta siempre la normativa vigente y la información publicada por la Agencia Tributaria.
+Las medidas continúan vigentes, sin perjuicio de las posibles modificaciones legales posteriores.
+
+### ¿Qué ocurre si no se convalida?
+
+Si el Congreso lo deroga, el real decreto-ley deja de estar vigente. Esto puede afectar a las medidas fiscales previstas para 2027.
+
+Por eso, no debe darse por garantizada la continuidad de la exoneración del modelo 130, del porcentaje del 19 % o del nuevo régimen anual del IVA sin comprobar la decisión parlamentaria.
+
+### ¿Está convalidada la norma?
+
+A fecha de revisión de esta guía, 11 de diciembre de 2026, no consta una resolución de convalidación publicada en el BOE.
+
+La situación debe volver a comprobarse en las fuentes oficiales antes de tomar decisiones fiscales.
+
+Puedes consultar:
+
+- [Congreso de los Diputados](https://www.congreso.es/)
+- [Boletín Oficial del Estado](https://www.boe.es/)
+- [Agencia Tributaria: novedades normativas de 2026](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026.html)
+
+**No dejes de presentar el modelo 130 que te corresponda ni cambies tu régimen de IVA basándote únicamente en esta guía.** Comprueba la vigencia de la norma, los requisitos y las instrucciones actualizadas de la Agencia Tributaria.
+
+## 12. Errores que conviene evitar
+
+- **Pensar que facturar menos de 85.000 euros garantiza la exoneración:** también debe cumplirse la condición relativa a la cuota diferencial y a los pagos fraccionados.
+- **Confundir los 85.000 con los 250.000 euros:** el primer límite corresponde a la exoneración y el segundo al porcentaje reducido del 19 %.
+- **Creer que el 19 % reduce el IRPF definitivo:** se trata de un porcentaje para calcular pagos a cuenta.
+- **Confundir el modelo 130 con el 303:** corresponden a impuestos diferentes.
+- **Pensar que el IVA anual es automático:** el REDA es voluntario y tiene requisitos específicos.
+- **Dejar de presentar declaraciones sin comprobar la norma:** la convalidación y las instrucciones oficiales son fundamentales.
+
+## 13. Preguntas frecuentes
+
+### ¿Si facturo menos de 85.000 euros puedo dejar de presentar el modelo 130?
+
+No necesariamente. También debes cumplir la condición de que la cuota diferencial negativa de la declaración de referencia cubra todos los pagos fraccionados realizados por las actividades incluidas.
+
+### ¿Qué ejercicio se utiliza para comprobar los requisitos en 2027?
+
+En el caso general, se utiliza el ejercicio 2025.
+
+### ¿A quién se aplica el porcentaje del 19 %?
+
+A determinados contribuyentes en estimación directa cuya cifra neta de negocios de referencia sea inferior a 250.000 euros, o que no hubieran ejercido esas actividades en el período de referencia, conforme a las condiciones legales.
+
+### ¿El sistema de domiciliación elimina los pagos del modelo 130?
+
+No. Permite que la Agencia Tributaria calcule y domicilie los pagos fraccionados en los supuestos previstos, sin presentar formalmente las autoliquidaciones periódicas correspondientes a esa modalidad.
+
+### ¿El nuevo régimen anual del IVA es obligatorio?
+
+No. Es voluntario y requiere cumplir los requisitos y comunicar la opción mediante el modelo 036.
+
+## 14. Fuentes oficiales
+
+Para comprobar los requisitos y las posibles modificaciones de estas medidas, consulta las siguientes fuentes:
+
+- [Real Decreto-ley 43/2026, de 24 de noviembre (BOE)](https://www.boe.es/eli/es/rdl/2026/11/24/43).
+- [Agencia Tributaria: novedades normativas del IRPF en 2026](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026.html).
+- [Agencia Tributaria: régimen especial de declaración anual del IVA (REDA)](https://sede.agenciatributaria.gob.es/Sede/iva/regimenes-tributacion-iva/regimen-especial-declaracion-anual-pequenos-profesionales.html).
+- [Agencia Tributaria: pagos fraccionados del IRPF](https://sede.agenciatributaria.gob.es/Sede/irpf/retenciones-ingresos-cuenta-pagos-fraccionados/pagos-fraccionados.html).
+- [Agencia Tributaria: presentación del modelo 130](https://sede.agenciatributaria.gob.es/Sede/procedimientos/G601.shtml).
+- [Constitución Española, artículo 86](https://www.boe.es/legislacion/documentos/ConstitucionCASTELLANO.pdf).
+
+## Información importante
+
+Esta guía tiene carácter informativo y no constituye asesoramiento fiscal personalizado. La aplicación de las medidas depende de las circunstancias de cada contribuyente y de la vigencia de la normativa.
 
 Trámite Fácil es un portal informativo independiente. No pertenece a la Agencia Tributaria ni a ningún organismo público y no realiza declaraciones ni trámites fiscales en nombre de los usuarios.
 
-## Fuentes oficiales
-
-- Agencia Tributaria: [Cuándo tienes que realizar pagos fraccionados](https://sede.agenciatributaria.gob.es/Sede/irpf/retenciones-ingresos-cuenta-pagos-fraccionados/pagos-fraccionados/cuando-tienes-que-realizar-pagos-fraccionados.html).
-- Agencia Tributaria: [Importe de los pagos fraccionados](https://sede.agenciatributaria.gob.es/Sede/irpf/retenciones-ingresos-cuenta-pagos-fraccionados/pagos-fraccionados/importe-pagos-fraccionados.html).
-- Agencia Tributaria: [Gestiones del modelo 130](https://sede.agenciatributaria.gob.es/Sede/procedimientos/G601.shtml).
-- BOE: [Real Decreto-ley 43/2026, de 24 de noviembre](https://www.boe.es/eli/es/rdl/2026/11/24/43).
+Antes de modificar tus obligaciones tributarias, comprueba siempre la normativa vigente y las instrucciones oficiales de la Agencia Tributaria.
