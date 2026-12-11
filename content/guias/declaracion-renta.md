@@ -1,5 +1,5 @@
 ---
-title: "Declaración de la renta: cita, Renta Web y plazos"
+title: "Declaración de la Renta 2026: requisitos, límites y cómo presentarla en 2027"
 slug: declaracion-renta
 descripcion: >-
   Cómo funciona la campaña de la Renta: presentación por internet con Renta Web,
